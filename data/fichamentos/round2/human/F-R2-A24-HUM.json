@@ -1,0 +1,281 @@
+{
+  "article_id": "A24",
+  "participant_id": "S06",
+  "consent": "aceito",
+  "elapsed_minutes": 270,
+  "full_name": "Luciana Cristina da Costa",
+  "age": "42",
+  "gender": "Feminino",
+  "program": "Doutorado",
+  "executive_summary": "Em estudo de caso único, foi analisado como a lógica midiática se integrou às práticas e rotinas de uma organização pública(p.6 L269). Apresenta como lacuna, evidente em outros estudos, que o contexto desta “incorporação” deve ser considerado, principalmente o papel e a influência das interpretações locais e dos sistemas de valores (p.2 L086-089) e assim o faz.\nO trabalho apresenta um referencial teórico que desenvolve a noção de tradução e de lógicas institucionais, essas duas vertentes são combinadas, proporcionando uma compreensão das lógicas institucionais como fenômenos enraizados e validados/concretizados localmente. Teorizou sobre o papel das estruturas institucionais na formação dos processos locais de tradução. (p.2 L065-069)\nUsou observações, entrevistas e análise documental para organizar um quadro em torno dos quatro elementos das Instituições, adotando a classificação de Scott/2003 (p.7 L303).\nOs resultados mostraram que o processo de tradução da lógica da mídia, ocorre de maneira desigual. Diferentes grupos profissionais compreendem e interpretam as atividades, rotinas e práticas, incorporadas localmente aos seus sistemas de valores, defendem e buscam preservar concepções distintas, mostrando valores e preferências diferentes dos gestores e profissionais da comunicação. (p.18 L947)\nPrincipais contribuições: 1) As lógicas institucionais são incorporadas aos contextos organizacionais locais por meio de um processo contínuo de tradução, no qual seus elementos são interpretados e \"ressignificados\", influenciando práticas, rotinas e princípios organizacionais. Sendo assim, as lógicas são, sistemas compostos por diferentes elementos, traduzidos de maneiras e intensidades distintas, produzindo configurações locais específicas. 2) Os sistemas de valores e as premissas de diferentes grupos profissionais influenciam neste processo de tradução. Pois as interpretações dos atores... orientam a adaptação, a alteração ou a incorporação seletiva dos elementos das lógicas institucionais nas práticas e nos procedimentos organizacionais. Portanto a conformidade e a variação nas respostas organizacionais, resultam da interação entre as lógicas institucionais e as interpretações dos atores locais. (p.20 L1015)",
+  "research_question": "A questão de pesquisa foi dividida em duas partes:\n1) Como a lógica da mídia é traduzida para o contexto organizacional?\n2) Como essa tradução é moldada pelos sistemas de valores existentes, que são próprios dos diferentes grupos profissionais dentro da organização? (p.3 L097-099)",
+  "theory_verdicts": [
+    {
+      "item_id": "T1",
+      "name": "Lógicas institucionais",
+      "verdict": "uses",
+      "source_refs": [],
+      "quote": "Muitas vezes",
+      "note": ""
+    },
+    {
+      "item_id": "T2",
+      "name": "Teoria da tradução (scandinavian institutionalism)",
+      "verdict": "uses",
+      "source_refs": [],
+      "quote": "Muitas vezes",
+      "note": ""
+    },
+    {
+      "item_id": "T3",
+      "name": "Teoria ator-rede (raízes da tradução)",
+      "verdict": "discusses",
+      "source_refs": [
+        "p.3 L123",
+        "p.3 L127"
+      ],
+      "quote": "Teorias da tradução com suas ráizes baseadas nas ciencias sociais\"their roots in the sociology of science\" e depois as abordagens da teoria ator rede fazem referência a um processo \"nunca concluído\" por meio do qual as instituições são notadas selecionadas e dotadas de significado à medida que transitam por diferentes campos e contextos organizacionais",
+      "note": ""
+    },
+    {
+      "item_id": "T4",
+      "name": "Lógica da mídia / midiatização",
+      "verdict": "uses",
+      "source_refs": [],
+      "quote": "Muitas vezes",
+      "note": ""
+    },
+    {
+      "item_id": "T5",
+      "name": "Elementos/portadores institucionais de Scott",
+      "verdict": "uses",
+      "source_refs": [
+        "p.4 L171"
+      ],
+      "quote": "Resultado principal um quadro construído para demonstrar a construção e sustentação da Logica Intitucional com base na classificação de Scoot 2003 usada para definir a noção de instituições",
+      "note": ""
+    },
+    {
+      "item_id": "T6",
+      "name": "Profissões, jurisdições e sistemas de valores profissionais",
+      "verdict": "discusses",
+      "source_refs": [
+        "p.4 L148",
+        "p.4 L184",
+        "p.20 L1025",
+        "p.20 L1031-1035"
+      ],
+      "quote": "A forma como as lógicas são interpretadas e incorporadas nas organizações textos recentes sobre lógica institucional lógicas não devem ser entendidas como entidades monolíticas demonstrou se que as jurisdições profissionais influenciam as interpretações de lógicas institucionais",
+      "note": ""
+    },
+    {
+      "item_id": "T7",
+      "name": "Complexidade institucional e respostas a lógicas múltiplas",
+      "verdict": "discusses",
+      "source_refs": [
+        "p.4 L144-147",
+        "p.5 L194-195"
+      ],
+      "quote": "Estudos sobre lógicas institucionais passaram a investigar como os atores acessam ativam modificam e mobilizam lógicas em processos de colaboração nas organizações examinam como as organizações e seus membros empregam diferentes conjuntos de respostas a lógicas prevalescentes e/ou emergentes",
+      "note": ""
+    },
+    {
+      "item_id": "T8",
+      "name": "Gerencialismo / ideia geral de management (NPM)",
+      "verdict": "uses",
+      "source_refs": [],
+      "quote": "",
+      "note": ""
+    },
+    {
+      "item_id": "T9",
+      "name": "Institutional work",
+      "verdict": "does_not_use",
+      "source_refs": [],
+      "quote": "",
+      "note": ""
+    },
+    {
+      "item_id": "T10",
+      "name": "Isomorfismo institucional",
+      "verdict": "does_not_use",
+      "source_refs": [],
+      "quote": "",
+      "note": ""
+    },
+    {
+      "item_id": "T11",
+      "name": "Sensemaking (Weick)",
+      "verdict": "does_not_use",
+      "source_refs": [],
+      "quote": "",
+      "note": ""
+    },
+    {
+      "item_id": "T12",
+      "name": "Teoria dos stakeholders",
+      "verdict": "does_not_use",
+      "source_refs": [],
+      "quote": "",
+      "note": ""
+    },
+    {
+      "item_id": "T13",
+      "name": "Teoria da agência",
+      "verdict": "does_not_use",
+      "source_refs": [],
+      "quote": "",
+      "note": ""
+    },
+    {
+      "item_id": "T14",
+      "name": "Teoria da dependência de recursos",
+      "verdict": "does_not_use",
+      "source_refs": [],
+      "quote": "",
+      "note": ""
+    }
+  ],
+  "theories": [],
+  "key_concepts": [
+    {
+      "concept": "Tradução",
+      "definition": "A tradução refere-se à transformação não apenas dos modelos ou práticas institucionais traduzidos  (Reay et al., 2013), mas também das organizações nas quais estes encontram sua relevância, ou seja, o contexto no qual a tradução ocorre (Czarniawska & Sevón, 2005; Waldorff, 2013; Werr & Stjernberg, 2003). (p.3 L130-L133)\n\nA tradução não é apenas um processo de adaptação, ajuste ou interpretação de modelos e práticas institucionais para atender a necessidades e circunstâncias locais. Ela é um processo no qual a organização que traduz a si mesma, se reformula ela própria através de suas interpretações, ajustes, etc como um ciclo de aprendizagem.",
+      "quote": "",
+      "source_refs": [
+        "p.3 L130",
+        "L133"
+      ]
+    },
+    {
+      "concept": "Lógica",
+      "definition": "Lógicas são definidas como conjuntos de práticas materiais e construções simbólicas que constituem princípios norteadores para o comportamento organizacional (Friedland & Alford, 1991, p. 248). (p.4 L142-143)",
+      "quote": "",
+      "source_refs": [
+        "p.4 L142-143"
+      ]
+    },
+    {
+      "concept": "Lógica Institucional de Scott (1995, 2003)",
+      "definition": "As lógicas institucionais são constituídas e sustentadas por 4 elementos:\n1)Artefatos (objetos com especificações, convenções ou normas para diferentes tipos de produtos)\n2) Rotinas (instruções, procedimentos, deveres e roteiros associados a processos organizacionais)\n3) Sistemas simbólicos (regras, leis, valores e categorias) e\n4) Sistemas relacionais (sistemas de governança, poder e autoridade, identidades). (p.4 L172-176)",
+      "quote": "",
+      "source_refs": [
+        "p.4 L172-176"
+      ]
+    },
+    {
+      "concept": "Lógica da Mídia",
+      "definition": "Conjunto de princípios que orienta o jornalismo de notícias para promoção de formas de “ver e interpretar os acontecimentos sociais”. Ela define o que a mídia retratará, quem ela retratará, como os atores serão retratados e como esses componentes são articulados. (p.5 L219-222)",
+      "quote": "",
+      "source_refs": [
+        "p.5 L219-222"
+      ]
+    }
+  ],
+  "methodology": {
+    "study_type": "empírico",
+    "design": "Abordagem etnográfica: estudo de caso único exploratório",
+    "sample_type": "interviews and document analysis;  an analysis of the agency’s policy and  strategy documents; interpersonal and inter organizational linkages, structures, technologies and tools;",
+    "sample_size": null,
+    "sector": "",
+    "period": "April and June 2012 and one week in July 2013  during Almedalen Week – one of Sweden’s major political events",
+    "methods": [
+      "\"used a combination of three data sources: participant  observations of the agency’s media activities; semi-structured interviews with representatives of the  agency commonly working with media-related issues; and the agency’s news material\""
+    ],
+    "analysis_note": "Organização e análise dos dados em 3 eetapas: 1) As transcrições foram analisadas e codificadas em quatro categorias: artefatos, rotinas, sistemas simbólicos e sistemas relacionais (fig1); 2) Os dados foram reorganizados conforme os grupos profissionais, buscando identificar como interpretavam os elementos da lógica midiática (como essas interpretações influenciavam o conteúdo, o formato, o enquadramento e o momento); 3) Construídas categorias que representam os diferentes sistemas de valores envolvidos no processo de tradução da lógica da mídia.",
+    "source_refs": [
+      "p.6 L269"
+    ]
+  },
+  "main_findings": [
+    {
+      "finding": "A centralidade da lógica midiática decorre da constatação de que a mídia se tornou a forma mais importante de comunicação entre atores de diferentes campos (incluindo política, negócios, religião, esportes e cultura), com efeitos decisivos sobre a maneira como esses diferentes atores compreendem o mundo. O que implica em dizer que a imagem midiática de um ator é frequentemente considerada um de seus ativos mais importantes.",
+      "type": "empirical",
+      "quote": "",
+      "source_refs": [
+        "p.5 L234"
+      ]
+    },
+    {
+      "finding": "Os profissionais de comunicação e os gestores seniores viam a mídia sob uma perspectiva estratégica, associanda ao marketing, à construção da identidade institucional e ao fortalecimento das relações externas. Portanto a lógica midiática era entendida como um \"instrumento de gestão\" para aumentar a competitividade, a reputação e a autonomia da agência. Essa concepção resultou na organização das atividades de comunicação conforme os princípios da lógica midiática... especialmente quanto ao conteúdo, formato, enquadramento e momento de divulgação.",
+      "type": "empirical",
+      "quote": "",
+      "source_refs": [
+        "p.16 L734-743"
+      ]
+    },
+    {
+      "finding": "Simplificação da comunicação, pois profissionais da mídia e gestores priorizavam a transformação de artefatos em mensagens e narrativas compreensíveis e atrativas. O planejamento das atividades considerava o momento oportuno, a periodicidade dos principais veículos de comunicação e os artefatos, as rotinas de trabalho e valores relacionais eram adaptados continuamente para atender às convenções da lógica midiática. Enquanto outros grupos profissionais procuravam preservar valores e preferências contrastantes dos defendidos pelos gestores e profissionais de comunicação (resistência e interpretação local - exemplos no quadro fig2)",
+      "type": "empirical",
+      "quote": "p16.",
+      "source_refs": [
+        "L750-764"
+      ]
+    },
+    {
+      "finding": "Duas perspectivas de grupo de profissionais, ou seja, a lógica da midia foi incorporada de maneiras diferentes, interpretada conforme os sistemas de valores dos diferentes grupos profissionais da organização.\n1) Porta-vozes e profissionais científicos: orientavam suas interpretações pela correção científica.\n2) Líderes de projetos e gestores intermediários: orientavam suas interpretações pela utilidade pública (civic utility)",
+      "type": "empirical",
+      "quote": "",
+      "source_refs": [
+        "p.16 L764"
+      ]
+    },
+    {
+      "finding": "Quadro com as análises categorizadas e combinadas em relatos temáticos que representam os quatro tipos (artefatos, rotinas, sistemas simbólicos e sistemas de relações)",
+      "type": "empirical",
+      "quote": "",
+      "source_refs": [
+        "p.9 L383-446"
+      ]
+    },
+    {
+      "finding": "A maior parte do material jornalístico da agência era \"moldada\" e negociada em interações entre diferentes partes da agência, e essas negociações eram baseadas em diferentes práticas, rotinas, ferramentas e compreensão da mídia que grupos específicos aplicavam em seu trabalho",
+      "type": "empirical",
+      "quote": "",
+      "source_refs": [
+        "p.13 L594-597"
+      ]
+    },
+    {
+      "finding": "Lógicas são sistemas compostos por diferentes elementos, que podem ser traduzidos de formas e intensidades distintas, produzindo manifestações específicas em cada organização",
+      "type": "empirical",
+      "quote": "l1016 1029",
+      "source_refs": [
+        "p.20"
+      ]
+    },
+    {
+      "finding": "Os sistemas de valores e pressupostos profissionais influenciam na percepção/tradução das lógicas institucionais, levando grupos a adaptar ou modificar seus elementos conforme suas perspectivas e interesses. Produzindo diferentes respostas à lógica institucional... o que explica tanto a conformidade quanto as variações nas práticas e nos procedimentos organizacionais. Da mesma forma, tanto o contexto quanto as características dos elementos traduzidos... influenciam sua incorporação e transformação nas organizações",
+      "type": "empirical",
+      "quote": "",
+      "source_refs": [
+        "p.20 L1030-1049"
+      ]
+    }
+  ],
+  "contribution": {
+    "theoretical": "O estudo mostrou a importancia do contexto da tradução, mas enfatizou que os moldes e o formato dos elementos institucionais que são traduzidos também o são. Abrindo novas possibilidades, sob luz da teoria da tradução, para explorar como os processos de tradução se desenrolam no interior das organizações e para relacioná-los a estruturas de significado mais amplas, moldadas por sistemas profissionais.",
+    "practical": "Investigar as condições organizacionais e talvez as características de grupos profissionais pelas quais a lógica institucional é interpretada"
+  },
+  "self_assessment": {
+    "executive_summary": 5,
+    "research_question": 6,
+    "theories": 5,
+    "key_concepts": 5,
+    "methodology": 4,
+    "main_findings": 5,
+    "contribution": 5
+  },
+  "reflection_log": {
+    "q1": "Foi cansativo, um pouco repetitivo.",
+    "q2": "Foi mais tranquilo o processo de fichamento, uma vez que ao ler o texto, já sabia o que marcar/registrar para o posterior preenchimento deste formulário.",
+    "q3": "Por hora não sei, talvez após ver lado a lado com o resultado da inteligência, ou a revisitar o texto... sempre encontro defeitos no fichamento.",
+    "q4": "Usei google tradutor para alguns trechos, não maiores que 4 linhas."
+  },
+  "r2_warmup": {
+    "r1_article": "A07",
+    "pair_preference": "A",
+    "learned": "Não sei exatamente o que aprendi. Minha primeira impressão foi a surpresa, não esperava. De fato, são semelhantes.\nApesar de gostar do fichamento realizado pela inteligência: Tem especificações de localização de referências talvez mais precisas do as minhas e textos concisos (já que algumas vezes tenho dificuldade para colocar em portugues o raciocínio \"lido/formado\" durante a leitura em inglês) de certa forma, em profundidade analítica prefiro o meu, pois ao retomar a leitura consigo facilmente lembrar do texto e recuperar a memória os conceitos - considerando também que o espaço de tempo foi pequeno.\nO fichamento da inteligência com certeza foi muito mais rápido do que o que fiz, eu o utilizaria para salvar tempo e energia.",
+    "redo": "Não."
+  }
+}

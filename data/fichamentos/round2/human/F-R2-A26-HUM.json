@@ -1,0 +1,271 @@
+{
+  "article_id": "A26",
+  "participant_id": "S04",
+  "consent": "aceito",
+  "elapsed_minutes": 180,
+  "full_name": "Felipe Stainsack do Rosário",
+  "age": "25",
+  "gender": "Masculino",
+  "program": "Mestrado",
+  "executive_summary": "O artigo investiga o empreendedorismo feminino em Paranaguá, Paraná, com foco nos papéis e na construção da subjetividade das empreendedoras locais (p.3 L107-114). Para isso, o estudo objetiva identificar e descrever as dimensões da subjetividade das empreendedoras (p.26 L934-935).\n\nPautada na literatura da construção da subjetividade e empreendedorismo feminino (p.6 L210), os autores seguem um delineamento de pesquisa de natureza qualitativa, e classificam a metodologia como um estudo de caso (p.10 L325-327). No entanto, o corpus empírico da pesquisa é composto por apenas entrevistas narrativas (p.11 L374) conduzidas com três mulheres empreendedoras (p.10 L346-347) seguindo uma abordagem por conveniência de coleta de dados (p.10 L347-351). A análise dos dados foi realizada de maneira dedutiva utilizando categorias pré-definidas com base no arcabouço teórico da pesquisa (p.12 L407-408), limitando a capacidade de abstração teórica dos dados coletados em campo.\n\nOs achados da pesquisa revelam que, de maneira geral, a experiência das três entrevistadas acerca da construção de suas identidades a partir do empreendedorismo estaria alinhada com outros resultados encontrados na literatura, como o empreendedorismo como um proporcionador de realização e prazer pessoal (p.20 L683-694) que vão além da renda (p.21 L716-718). Assim como as redes de apoio voltadas principalmente no círculo familiar e pessoal próximo (p.21 L732-735) e a sobrecarga de responsabilidades e papeis sociais (p.22L746-764).\n\nA contribuição teórica é evidenciada no processo de construção da identidade das mulheres por meio do empreendedorismo, superando a finalidade financeira do negócio (p.27 L951-956). No tocante das contribuições práticas, os autores destacam a utilização de meios organizados (in)formalmente no fortalecimento da inclusão feminina no empreendedorismo (p.27 L956-958).",
+  "research_question": "O artigo não possui pergunta de pesquisa explícita, no entanto, considerando o objetivo delineado para abordar a problemática, a pesquisa responde à pergunta: \"De que maneira o empreendedorismo atua na construção da identidade e subjetividade de mulheres empreendedoras?\"",
+  "theory_verdicts": [
+    {
+      "item_id": "T1",
+      "name": "Empreendedorismo (processo de criação de valor e inovação)",
+      "verdict": "uses",
+      "source_refs": [
+        "p.4 L150-158"
+      ],
+      "quote": "\"De acordo com o Global Entrepreneurship Monitor Brasil GEM trata se de \"qualquer tentativa de criação de um novo negócio ou empreendimento como uma atividade autônoma uma nova empresa ou a expansão de um empreendimento existente\" GEM 2008 p. 134 .\"",
+      "note": ""
+    },
+    {
+      "item_id": "T2",
+      "name": "Subjetividade (sentidos únicos e construção dinâmica)",
+      "verdict": "uses",
+      "source_refs": [
+        "p.7 L223-226"
+      ],
+      "quote": "\"Segundo Rey 2005 a subjetividade é um processo dinâmico construído a partir de sentidos únicos que vão além de influências externas diretas. Ou seja ela é moldada por experiências pessoais que se acumulam e se transformam ao longo do tempo.\"",
+      "note": ""
+    },
+    {
+      "item_id": "T3",
+      "name": "Identidade e estereótipos de gênero",
+      "verdict": "uses",
+      "source_refs": [
+        "p.7 L229-232"
+      ],
+      "quote": "\"Ferreira e Nogueira 2013 destacam que a identidade de gênero tem um papel importante nessa construção pois a maneira como as mulheres percebem sua jornada no empreendedorismo é diretamente influenciada pelas expectativas sociais em relação ao papel feminino.\"",
+      "note": ""
+    },
+    {
+      "item_id": "T4",
+      "name": "Conflito trabalho-família",
+      "verdict": "uses",
+      "source_refs": [
+        "p.8"
+      ],
+      "quote": "L 279 283 \"Nesse sentido Jonathan 2005 p. 374 destaca que a “multiplicidade de papéis tende a ser considerada uma característica do universo feminino levando ao reconhecimento de um talento nas mulheres para fazer e pensar várias coisas simultaneamente” sendo assim a mulher empreendedora se depara muitas vezes com um atrito na esfera trabalho família.\"",
+      "note": ""
+    },
+    {
+      "item_id": "T5",
+      "name": "Empreendedorismo por necessidade vs. por oportunidade",
+      "verdict": "uses",
+      "source_refs": [
+        "p.6 L195-199"
+      ],
+      "quote": "\"Segundo o estudo de Bandeira Amorim e Oliveira 2020 as empreendedoras brasileiras tendem a se envolver no empreendedorismo por questões de necessidade como enfrentamento do desemprego ao invés de apenas oportunidades de mercado o que é uma realidade mais comum entre os homens.\"",
+      "note": ""
+    },
+    {
+      "item_id": "T6",
+      "name": "Rede de apoio e apoio familiar",
+      "verdict": "uses",
+      "source_refs": [
+        "p.9 L299-305"
+      ],
+      "quote": "\"Quanto ao apoio que as empreendedoras recebem e percebem no círculo familiar Silva Mainardes e Lasso 2016 afirmam que boa parte das mulheres entrevistadas identificam os maridos como principal apoiador para que elas permaneçam em atividade nos negócios. Por penúltimo os amigos foram identificados como minoria no suporte dado a elas. Receber este suporte é extremamente importante para que mulheres empreendedoras tenham bons resultados nos seus empreendimentos Silva Mainardes Lasso 2016 .\"",
+      "note": ""
+    },
+    {
+      "item_id": "T7",
+      "name": "Análise narrativa",
+      "verdict": "uses",
+      "source_refs": [
+        "p.11 L391-395"
+      ],
+      "quote": "\"Após a transcrição das entrevistas a análise narrativa foi realizada para compreender as histórias de vida das empreendedoras. Segundo Gibbs 2009 essa abordagem busca interpretar as experiências dos indivíduos considerando o contexto social e cultural e como eles atribuem significado aos eventos importantes de suas vidas além de organizar os acontecimentos.\"",
+      "note": ""
+    },
+    {
+      "item_id": "T8",
+      "name": "Estudo de caso qualitativo",
+      "verdict": "uses",
+      "source_refs": [
+        "p.10 L325-327"
+      ],
+      "quote": "\"Esta pesquisa é de natureza qualitativa sendo especificamente um estudo de caso pois permite uma análise aprofundada do fenômeno investigado Creswell 2014 .\"",
+      "note": ""
+    },
+    {
+      "item_id": "T9",
+      "name": "Motivações do empreendedorismo feminino",
+      "verdict": "uses",
+      "source_refs": [
+        "p.6 L188-194"
+      ],
+      "quote": "\"Bolson Oliveira e Vale 2018 p. 89 compreendem que: “Empreender é muito mais que investir no mercado de trabalho é muito mais que gastar dinheiro é muito mais que obter sua satisfação pessoal em seu próprio negócio”. Para as mulheres empreender significa igualdade autonomia financeira realização pessoal e crescimento profissional seja como proprietárias de micro e pequenas empresas ocupantes de cargos de gerência ou presidência.\"",
+      "note": ""
+    },
+    {
+      "item_id": "T10",
+      "name": "Capital social (Bourdieu/Putnam)",
+      "verdict": "does_not_use",
+      "source_refs": [],
+      "quote": "",
+      "note": ""
+    },
+    {
+      "item_id": "T11",
+      "name": "Interseccionalidade (Crenshaw)",
+      "verdict": "does_not_use",
+      "source_refs": [],
+      "quote": "",
+      "note": ""
+    },
+    {
+      "item_id": "T12",
+      "name": "Effectuation (Sarasvathy)",
+      "verdict": "does_not_use",
+      "source_refs": [],
+      "quote": "",
+      "note": ""
+    },
+    {
+      "item_id": "T13",
+      "name": "Identidade narrativa / identity work",
+      "verdict": "does_not_use",
+      "source_refs": [],
+      "quote": "",
+      "note": ""
+    },
+    {
+      "item_id": "T14",
+      "name": "Isomorfismo institucional",
+      "verdict": "does_not_use",
+      "source_refs": [],
+      "quote": "",
+      "note": ""
+    },
+    {
+      "item_id": "T15",
+      "name": "Subjetivação foucaultiana / tecnologias do self",
+      "verdict": "does_not_use",
+      "source_refs": [],
+      "quote": "",
+      "note": ""
+    }
+  ],
+  "theories": [],
+  "key_concepts": [
+    {
+      "concept": "Sujeito empreendedor por Dornelas (2008)",
+      "definition": "(p.2 L067-079) \"O empreendedor pode ser compreendido como o sujeito que impulsiona o empreendedorismo, ou seja, aquele que faz as coisas acontecerem, antecipa-se aos fatos e possui uma visão estratégica para o futuro da organização\"",
+      "quote": "",
+      "source_refs": [
+        "p.2 L067-079"
+      ]
+    },
+    {
+      "concept": "Empreendedorismo feminino",
+      "definition": "(p.3 L080-081) \"uma atividade empreendedora liderada por mulheres\"",
+      "quote": "",
+      "source_refs": [
+        "p.3 L080-081"
+      ]
+    },
+    {
+      "concept": "Empreendedorismo de acordo com os autores (sem citação)",
+      "definition": "(p.4 L147-150) \"O empreendedorismo pode ser definido como um processo dinâmico de criação de valor, seja por meio da geração de renda ou pela exploração de oportunidades no mercado, com impactos significativos na economia e na sociedade\"",
+      "quote": "",
+      "source_refs": [
+        "p.4 L147-150"
+      ]
+    },
+    {
+      "concept": "Empreendedorismo de acordo com o GEM",
+      "definition": "(p.4 L151-158) \"qualquer tentativa de criação de um novo negócio ou empreendimento, como uma atividade autônoma, uma nova empresa ou a expansão de um empreendimento existente\"",
+      "quote": "",
+      "source_refs": [
+        "p.4 L151-158"
+      ]
+    },
+    {
+      "concept": "Subjetividade segundo Rey",
+      "definition": "(p.7 L223-226) \"a subjetividade é um processo dinâmico, construído a partir de sentidos únicos que vão além de influências externas diretas. Ou seja, ela é moldada por experiências pessoais que se acumulam e se transformam ao longo do tempo\"",
+      "quote": "",
+      "source_refs": [
+        "p.7 L223-226"
+      ]
+    }
+  ],
+  "methodology": {
+    "study_type": "empírico",
+    "design": "estudo de caso qualitativo",
+    "sample_type": "empreendedoras de Paranaguá com no mínimo quatro anos de atividade",
+    "sample_size": 3,
+    "sector": "setor de beleza, cosméticos e moda",
+    "period": "N/A",
+    "methods": [
+      "entrevistas narrativas",
+      "análise narrativa",
+      "categorias"
+    ],
+    "analysis_note": "",
+    "source_refs": [
+      "p.10 L325-327"
+    ]
+  },
+  "main_findings": [
+    {
+      "finding": "\"Estas motivações, que impulsionaram Vitória, Geovana e Luísa a empreenderem, corroboram com as motivações percebidas no estudo de Jonathan (2011), sendo algumas delas identificadas nas empreendedoras: Vitória buscou independência para tomar suas próprias decisões, Geovana identificou um nicho escasso em sua região, e Luísa queria superar a insatisfação com a liderança masculina.\"",
+      "type": "empirical",
+      "quote": "",
+      "source_refs": [
+        "p.20 L678-683"
+      ]
+    },
+    {
+      "finding": "\"O que se mostrou relevante no momento presente é que suas motivações foram modificadas, tornando o empreendedorismo uma realização e um prazer pessoal, alinhando-se à ideia de Rey (2009) de que o sujeito é transformador da subjetividade. Essa mudança de perspectiva se reflete na gestão dos negócios, com Luísa e Vitória optando por não seguir modelos locais, buscando viver suas próprias experiências sem\ninfluências de terceiros.\"",
+      "type": "empirical",
+      "quote": "",
+      "source_refs": [
+        "p.20 L683-697"
+      ]
+    },
+    {
+      "finding": "Luísa mencionou na entrevista que na época colocava as roupas no carro e postava nas redes sociais, muitas vezes, entregava as peças e esperava as clientes provarem. De forma semelhante, Vitória também começou seu negócio atendendo em casa, ela sonhava em abrir uma grande clínica de estética, mas, enfrentou desafios que a fizeram adaptar suas expectativas. Geovana, começou a vender vestidos de forma online, e observou que, no começo de um empreendimento amador, geralmente não há tantas preocupações. Esse início modesto revela que as motivações para empreender vão além da renda, pois estão focadas na autonomia, na satisfação pessoal e na identificação de nichos promissores (Jonathan, 2011).\"",
+      "type": "empirical",
+      "quote": "",
+      "source_refs": [
+        "p.21 L709-718"
+      ]
+    },
+    {
+      "finding": "Estes relatos contrastam com os resultados da investigação de Silva, Mainardes, Lasso, (2016), ao mencionarem o apoio que as empreendedoras percebem em seu círculo familiar, sendo o do marido o mais recorrente, seguido dos filhos, os pais e por penúltimo os amigos.",
+      "type": "empirical",
+      "quote": "",
+      "source_refs": [
+        "p.21 L732-735"
+      ]
+    }
+  ],
+  "contribution": {
+    "theoretical": "A contribuição teórica é evidenciada no processo de construção da identidade das mulheres por meio do empreendedorismo, superando a finalidade financeira do negócio (p.27 L951-956).",
+    "practical": "No tocante das contribuições práticas, os autores destacam a utilização de meios organizados (in)formalmente no fortalecimento da inclusão feminina no empreendedorismo (p.27 L956-958)."
+  },
+  "self_assessment": {
+    "executive_summary": 7,
+    "research_question": 6,
+    "theories": 7,
+    "key_concepts": 6,
+    "methodology": 7,
+    "main_findings": 7,
+    "contribution": 7
+  },
+  "reflection_log": {
+    "q1": "Apesar do tema ser relevante e contemporâneo, a metodologia e construção teórica é fraca, os autores classificam a pesquisa como um estudo de caso, mas o corpus empírico não sustenta essa taxonomia. A análise narrativa é o ponto forte do artigo, as experiências das empreendedoras detalhadas de forma didática ao longo do artigo, auxiliando a abstração teórica feita na análise, no entanto, a análise de categorias pré-definidas não agregou em nada aos achados e contribuições da pesquisa.",
+    "q2": "A formatação de numeração das páginas e linhas veio com vários defeitos, por vezes a numeração estava muito pequena e por outras não estavam condizentes com as linhas de fato do texto (contavam mais linhas do que haviam de fato em determinado trecho do artigo).",
+    "q3": "Nada",
+    "q4": "Não"
+  },
+  "r2_warmup": {
+    "r1_article": "A11",
+    "pair_preference": "A",
+    "learned": "A estrutura dos dois fichamentos se mostrou muito semelhante, pessoalmente eu interpreto isso como um indicativo de que a preocupação maior está em atender às instruções do modelo de fichamento, e não a qualidade dos fichamentos em si.",
+    "redo": "Não"
+  }
+}
