@@ -1,0 +1,239 @@
+{
+  "article_id": "A29",
+  "participant_id": "S16",
+  "consent": "aceito",
+  "elapsed_minutes": 180,
+  "full_name": "Gianini Scarllat Coelho da Cruz",
+  "age": "27",
+  "gender": "Feminino",
+  "program": "Doutorado",
+  "executive_summary": "O artigo parte da constatação de que a validade é bem estabelecida na pesquisa quantitativa, mas não há critérios universalmente aceitos para a qualitativa, cuja utilidade chega a ser questionada (p.3 L056-061). Os autores argumentam que a validade qualitativa não deve ser um teste único nem uma etapa final, e sim algo construído em todas as fases da pesquisa (p.3 L061-064; p.4 L090-093). Para sustentar isso, percorrem a literatura: o debate sobre abandonar ou manter o termo \"validade\" (p.5 L152-162), a proliferação de vocabulários, com 17 termos, as cinco validades de Maxwell, os quatro critérios de trustworthiness de Lincoln e Guba e os cinco critérios de Paiva, Leão e Mello (p.5 L170-172; p.6 L212-222), e os estudos de métodos mistos, que, segundo eles, não enfrentaram a questão central (p.7 L275-281). Apoiados em Pettigrew, em Mintzberg e na crítica de Morse et al. às verificações apenas post hoc, propõem um modelo de cinco etapas (A–E) recursivas (p.7 L285-287; p.8 L300-304; p.9 L338-355).",
+  "research_question": "O artigo não aponta uma pergunta de pesquisa explicitamente; traz uma pergunta retórica e um objetivo, a partir dos quais reconstruí a questão (implícita). Ela seria: por que um pesquisador qualitativo deveria adotar uma abordagem processual de validade, em vez da abordagem tradicional, em que a validade é produto de um teste ou de uma etapa final? A pergunta retórica aparece em (p.3 L087-089), o objetivo de analisar o aspecto processual da validade em (p.3 L085-086), e a resposta antecipada, de que a validade deve estar em todas as etapas, em (p.4 L090-093).",
+  "theory_verdicts": [
+    {
+      "item_id": "T1",
+      "name": "Trustworthiness (credibilidade, transferibilidade, dependabilidade, confirmabilidade)",
+      "verdict": "discusses",
+      "source_refs": [
+        "p.6 L214-215",
+        "p.8 L298-299"
+      ],
+      "quote": "\"credibility transferability dependability and confirmability\" \"aligned with the definition of trustworthiness stated by Lincoln and Guba 1985 \".",
+      "note": ""
+    },
+    {
+      "item_id": "T2",
+      "name": "Tipologia de validades de Maxwell (descritiva, interpretativa, teórica, generalização, avaliativa)",
+      "verdict": "discusses",
+      "source_refs": [
+        "p.5 L171-172",
+        "p.6 L205-206"
+      ],
+      "quote": "\"Maxwell 1992 identified five different types of validity\" \"descriptive interpretative and theoretical validities\".",
+      "note": ""
+    },
+    {
+      "item_id": "T3",
+      "name": "Abordagem processual / filosofia do processo",
+      "verdict": "uses",
+      "source_refs": [
+        "p.7 L285-286"
+      ],
+      "quote": "\"in qualitative studies it should be processual\" \"A processual approach aims to have a temporal interconnected search for holistic explanations\".",
+      "note": ""
+    },
+    {
+      "item_id": "T4",
+      "name": "Estratégias de verificação durante a pesquisa (Morse et al.)",
+      "verdict": "discusses",
+      "source_refs": [
+        "p.10 L401-402"
+      ],
+      "quote": "\"reliability and validity are actively attained\".",
+      "note": ""
+    },
+    {
+      "item_id": "T5",
+      "name": "Triangulação",
+      "verdict": "uses",
+      "source_refs": [
+        "p.6 L222-223",
+        "p.11 L471-472"
+      ],
+      "quote": "\"Triangulation may be the best known criterion for qualitative researchers\" \"triangulation technique was applied in different aspects\".",
+      "note": ""
+    },
+    {
+      "item_id": "T6",
+      "name": "Saturação de dados",
+      "verdict": "discusses",
+      "source_refs": [
+        "p.6 L241-242",
+        "p.11 L474-475"
+      ],
+      "quote": "\"no new data appear and all concepts in the theory are well developed\" \"reach a certain level of saturation\".",
+      "note": ""
+    },
+    {
+      "item_id": "T7",
+      "name": "Os cinco critérios de Paiva, Leão & Mello",
+      "verdict": "discusses",
+      "source_refs": [
+        "p.6 L219-220"
+      ],
+      "quote": "\"proposed five validity criteria in qualitative research\".",
+      "note": ""
+    },
+    {
+      "item_id": "T8",
+      "name": "Descrição densa (thick description)",
+      "verdict": "discusses",
+      "source_refs": [
+        "p.7 L247-248"
+      ],
+      "quote": "\"provision of a dense description of the phenomenon\".",
+      "note": ""
+    },
+    {
+      "item_id": "T9",
+      "name": "Validade em métodos mistos / framework unificado",
+      "verdict": "discusses",
+      "source_refs": [
+        "p.7 L280-281"
+      ],
+      "quote": "\"the main issue was not discussed\".",
+      "note": ""
+    },
+    {
+      "item_id": "T10",
+      "name": "Reflexividade crítica e o papel do pesquisador",
+      "verdict": "discusses",
+      "source_refs": [
+        "p.11 L452-453"
+      ],
+      "quote": "\"critical reflexivity developed by the researcher serves as a personal strategy\".",
+      "note": ""
+    },
+    {
+      "item_id": "T11",
+      "name": "Peer review como garantia de validade",
+      "verdict": "discusses",
+      "source_refs": [
+        "p.11 L481-482"
+      ],
+      "quote": "\"peer review represents one of the fundamental pillars of science\".",
+      "note": ""
+    },
+    {
+      "item_id": "T12",
+      "name": "Big data e IA na pesquisa qualitativa",
+      "verdict": "does_not_use",
+      "source_refs": [],
+      "quote": "",
+      "note": ""
+    },
+    {
+      "item_id": "T13",
+      "name": "Grounded theory (Glaser & Strauss)",
+      "verdict": "does_not_use",
+      "source_refs": [],
+      "quote": "",
+      "note": ""
+    },
+    {
+      "item_id": "T14",
+      "name": "Metodologia Gioia (estrutura de dados 1ª/2ª ordem)",
+      "verdict": "does_not_use",
+      "source_refs": [],
+      "quote": "",
+      "note": ""
+    },
+    {
+      "item_id": "T15",
+      "name": "Teoria institucional / isomorfismo",
+      "verdict": "does_not_use",
+      "source_refs": [],
+      "quote": "",
+      "note": ""
+    }
+  ],
+  "theories": [],
+  "key_concepts": [
+    {
+      "concept": "Validade Processual",
+      "definition": "Para o artigo, a validade não resulta de um teste ou de medidas preventivas, mas é construída continuamente, do início da pesquisa até a publicação, sem teste único (p.8 L293-299). Evidência: \"validity is something that is being constantly built throughout the research\" (p.8 L325-326).",
+      "quote": "",
+      "source_refs": [
+        "p.8 L293-299",
+        "p.8 L325-326"
+      ]
+    },
+    {
+      "concept": "Etapas A–E e recursividade",
+      "definition": "O modelo tem cinco etapas: projeto, organização da coleta, codificação e análise, análise com múltiplas fontes e discussão com retorno à teoria. O movimento entre elas é cíclico, sobretudo entre B, C e D e entre D, E e A (p.9 L338-355; p.8 L327-335).",
+      "quote": "",
+      "source_refs": [
+        "p.9 L338-355",
+        "p.8 L327-335"
+      ]
+    }
+  ],
+  "methodology": {
+    "study_type": "outro",
+    "design": "Ilustração de um caso único. Tese de doutorado de um coautor, de natureza qualitativa e descritiva (p.10 L384-388).",
+    "sample_type": "Entrevistados da cadeiaa do vinho (45 pessoas) e pbservação com representantes comerciais e lojistas.",
+    "sample_size": null,
+    "sector": "Vitivinicultura",
+    "period": "O artigo não informa o período da coleta. Só informa três meses de observação participante prévia em uma loja de vinhos (p.10 L433-435).",
+    "methods": [
+      "Entrevistas semiestruturadas gravadas",
+      "transcritas e codificadas; observação não participante; observação participante em loja de vinhos; teste piloto em outra vinícola (p.10 L386-390",
+      "L433-435; p.11 L459-462)."
+    ],
+    "analysis_note": "",
+    "source_refs": []
+  },
+  "main_findings": [
+    {
+      "finding": "A validade qualitativa não é produto nem teste único. É um processo contínuo, que deve acompanhar todas as etapas e vai além de uma verificação final.",
+      "type": "proposition",
+      "quote": "\"validity is something that is being constantly built throughout the research\"",
+      "source_refs": [
+        "p.8 L325-326"
+      ]
+    },
+    {
+      "finding": "A literatura é dividida porque há ceticismo sobre o termo, 17 vocabulários e múltiplas tipologias (Maxwell, Lincoln e Guba, Paiva et al.). Os autores concluem que isso mostra a necessidade de novas formas de pensar o tema.",
+      "type": "proposition",
+      "quote": "\"Dellinger and Leech 2007 found seventeen different terms related to the concept of validity\"",
+      "source_refs": [
+        "p.5 L170-171"
+      ]
+    }
+  ],
+  "contribution": {
+    "theoretical": "O artigo direciona a pesquisa qualitativa para outro patamar. Ao invés de ser um teste ou uma checagem no fim do trabalho, ela passa a ser uma atividade espalhada por todas as etapas, com idas e vindas entre elas (p.8 L293-299; p.9 L338-355). Os autores também ligam essa ideia às teorias e ontologias processuais da literatura organizacional (p.12 L503-505). O avanço é conceitual e de síntese: eles organizam debates que já existiam e propõem um modelo, mas não o testam. O próprio texto diz que a abordagem pode exigir novos paradigmas (p.12 L500-502), maas a única base empírica é um caso ilustrativo (p.10 L384-395).",
+    "practical": "O artigo dá ao pesquisador um roteiro de ações de validade para cada fase do trabalho, resumido na Tabela 1: imersão no campo e piloto antes da coleta, triangulações, retorno aos informantes e saturação durante, e evento científico e revisão por pares depois (p.10 L405-432; p.11 L471-489). É um guia que cada pesquisador pode adaptar, especialmente quem faz tese.. Os autores admitem que isso custa tempo e que o modelo não é uma regra fixa (p.12 L513-523)."
+  },
+  "self_assessment": {
+    "executive_summary": 6,
+    "research_question": 5,
+    "theories": 6,
+    "key_concepts": 6,
+    "methodology": 6,
+    "main_findings": 5,
+    "contribution": 5
+  },
+  "reflection_log": {
+    "q1": "Minha dificuldade sempre é a mesma: os artigos são fora da minha área de estudo, então leio no embalo da curiosidade e esqueço de marcar o número de páginas. Outra barreira é o receio por estar sendo \"avaliada\". Isso faz com que eu queira fazer algo muito técnico, a ponto de ser mecânico.",
+    "q2": "Dificuldade em lembrar de anotar os pontos encontrados durante a leitura.",
+    "q3": "Não sei mais. Entre uma etapa e outra usei distintas abordagens de produção, de forma que ficasse mais \"rápido\". Spoiler: não consegui.",
+    "q4": "Não. A única ferramenta foi o \"search\" na aba do PDF para conferir a numeração."
+  },
+  "r2_warmup": {
+    "r1_article": "A14",
+    "pair_preference": "A",
+    "learned": "Que quanto menores e mais diretas as sentenças, mais claro fica o fichamento.",
+    "redo": "Provavelmente seria mais técnica e direta na construção das minhas frases."
+  }
+}

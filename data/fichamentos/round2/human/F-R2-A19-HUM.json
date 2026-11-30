@@ -1,0 +1,291 @@
+{
+  "article_id": "A19",
+  "participant_id": "S08",
+  "consent": "aceito",
+  "elapsed_minutes": 300,
+  "full_name": "Ligia Nauiack",
+  "age": "43",
+  "gender": "Feminino",
+  "program": "PPGADM",
+  "executive_summary": "O artigo propõem uma reflexão sobre o que faz as organizações serem tão simulares (p.2 L023). A proposta constrói o pensamento partindo do conceito inicial de WEBER (1952) e a forma como descreve a burocratização e a racionalização que aprisionam as estruturas (p.2 L032-047). Os autores descrevem e sugerem uma análise do processo de isomorfismo descrito em três tipos: coercitivo, mimético e normativo (p.2 L027-028).\nOs autores do artigo seminal DIMAGGIO e POWEL (1983) usam isomorfismo institucional como base para explicar as relações de dependência e centralização de recursos das organizações. Na prática, as observações trazem uma visão crítica de que as organizações estão se tornando cada vez mais homogêneas e que as elites constantemente conseguem o que querem. Também nos permite compreender a irracionalidade, a frustração do poder e a falta de inovação que são tão comuns na vida organizacional. (p.12 L1317-1325)",
+  "research_question": "O artigo busca responder o que faz as organizações se tornarem similares a medida que crescem (p.2 L023) descrevendo como o processo de isomorfismo (p.2 L027) e suas implicações.",
+  "theory_verdicts": [
+    {
+      "item_id": "T1",
+      "name": "Isomorfismo institucional",
+      "verdict": "uses",
+      "source_refs": [
+        "p.4 L314-317",
+        "p.4 L336-337"
+      ],
+      "quote": "É um processo restritivo que força uma unidade dentro de uma população a assemelhar se a outras unidades que enfrentam o mesmo conjunto de condições ambientais. . Sustentamos que existem dois tipos de isomorfismo: competitivo e institucional .",
+      "note": ""
+    },
+    {
+      "item_id": "T2",
+      "name": "Campo organizacional e sua estruturação",
+      "verdict": "uses",
+      "source_refs": [
+        "p.2 L112-117"
+      ],
+      "quote": "Campos organizacionais altamente estruturados oferecem um contexto no qual os esforços individuais para lidar de maneira racional com a incerteza e as restrições frequentemente conduzem de forma agregada à homogeneidade na estrutura na cultura e nos resultados",
+      "note": ""
+    },
+    {
+      "item_id": "T3",
+      "name": "Racionalização e burocracia weberiana (gaiola de ferro)",
+      "verdict": "uses",
+      "source_refs": [
+        "p.2 L033-040",
+        "p.2 L041-047"
+      ],
+      "quote": "O espírito racionalista inaugurado pelo ascetismo adquiriu uma dinâmica própria e sob o capitalismo a ordem racionalista transformou se em uma \"gaiola de ferro\" na qual a humanidade se encontrava ressalvada a possibilidade de um renascimento profético aprisionada \"talvez até que a última tonelada de carvão fóssil seja queimada\" . Weber retomou esse tema argumentando que a burocracia a manifestação organizacional do espírito racional era um meio tão eficiente e poderoso de controlar homens e mulheres que uma vez estabelecido o ímpeto da burocratização era irreversível",
+      "note": ""
+    },
+    {
+      "item_id": "T4",
+      "name": "Institucionalização como mito e cerimônia",
+      "verdict": "uses",
+      "source_refs": [
+        "p.3 L217-220"
+      ],
+      "quote": "À medida que uma inovação se difunde atinge se um limiar a partir do qual a sua adoção confere legitimidade em vez de melhorar o desempenho",
+      "note": ""
+    },
+    {
+      "item_id": "T5",
+      "name": "Dependência de recursos",
+      "verdict": "uses",
+      "source_refs": [
+        "p.9 L943-949"
+      ],
+      "quote": "Seguindo Thompson 1957 e Pfeffer e Salancik 1978 esta proposição reconhece a maior capacidade das organizações de resistir às demandas daquelas de quem não dependem. Uma situação de dependência conduz a uma mudança isomórfica. Pressões coercitivas estão intrínsecas às relações de troca .",
+      "note": ""
+    },
+    {
+      "item_id": "T6",
+      "name": "Profissionalização",
+      "verdict": "uses",
+      "source_refs": [
+        "p.7 L675-699"
+      ],
+      "quote": "Seguindo Larson 1977 e Collins 1979 interpretamos a profissionalização como a luta coletiva dos membros de uma ocupação para definir as condições e os métodos de seu trabalho para controlar \"a produção de produtores\" Larson 1977:49 52 e para estabelecer uma base cognitiva e uma legitimação para sua autonomia ocupacional. Como aponta Larson o projeto profissional raramente é alcançado com sucesso pleno. Os profissionais precisam fazer concessões a clientes não profissionais chefes ou órgãos reguladores. O crescimento mais expressivo das profissões em tempos recentes tem ocorrido entre os profissionais organizacionais particularmente gestores e pessoal especializado em grandes organizações. A crescente profissionalização de trabalhadores cujos destinos estão intrinsecamente ligados aos rumos das organizações que os empregam tornou obsoleta ou ao menos ultrapassada a dicotomia entre o compromisso organizacional e a lealdade profissional que caracterizava os profissionais tradicionais em organizações de outros tempos Hall 1968",
+      "note": ""
+    },
+    {
+      "item_id": "T7",
+      "name": "Ecologia populacional de organizações",
+      "verdict": "discusses",
+      "source_refs": [
+        "p.12 L1330-1334"
+      ],
+      "quote": "O foco no isomorfismo institucional pode também acrescentar uma perspectiva muito necessária sobre a disputa política por poder e sobrevivência organizacional a qual está ausente em grande parte da ecologia populacional",
+      "note": ""
+    },
+    {
+      "item_id": "T8",
+      "name": "Institucionalismo clássico (infusão de valor)",
+      "verdict": "discusses",
+      "source_refs": [
+        "p.3 L216-217"
+      ],
+      "quote": "Repleto de valor que vai além dos requisitos técnicos da tarefa em questão",
+      "note": ""
+    },
+    {
+      "item_id": "T9",
+      "name": "Racionalidade limitada e teoria comportamental da firma",
+      "verdict": "discusses",
+      "source_refs": [
+        "p.6 L559-564"
+      ],
+      "quote": "As vantagens do comportamento mimético na economia da ação humana são consideráveis quando uma organização enfrenta um problema com causas ambíguas ou soluções pouco claras a busca orientada para a resolução de problemas pode levar a uma solução viável com baixo custo",
+      "note": ""
+    },
+    {
+      "item_id": "T10",
+      "name": "Seleção natural e imitação evolutiva",
+      "verdict": "uses",
+      "source_refs": [
+        "p.6 L565-586"
+      ],
+      "quote": "A modelagem tal como utilizamos o termo é uma resposta à incerteza. A organização que serve de modelo pode desconhecer o fato de estar sendo tomada como referência ou pode não desejar ser copiada ela funciona simplesmente como uma fonte conveniente de práticas que a organização que as adota pode utilizar. Os modelos podem ser difundidos de forma não intencional indiretamente por meio da transferência ou rotatividade de funcionários ou de maneira explícita por organizações como empresas de consultoria ou associações setoriais. Até mesmo a inovação pode ser explicada pela modelagem organizacional. Como observou Alchian 1950 : Embora existam certamente aqueles que inovam de forma consciente há também aqueles que em suas tentativas imperfeitas de imitar outros inovam inconscientemente ao adquirir sem perceber atributos singulares inesperados ou não planejados que dadas as circunstâncias vigentes revelam se parcialmente responsáveis ​​pelo sucesso. Outros por sua vez tentarão copiar essa singularidade e o processo de inovação imitação continua",
+      "note": ""
+    },
+    {
+      "item_id": "T11",
+      "name": "Teorias macrossociais (funcionalismo e marxismo)",
+      "verdict": "uses",
+      "source_refs": [
+        "p.11 L1196-1236"
+      ],
+      "quote": "A comparação entre teorias macrossociais de orientação funcionalista ou marxista e trabalhos teóricos e empíricos no campo dos estudos organizacionais leva a uma conclusão paradoxal. As sociedades ou elites ao que parece são inteligentes enquanto as organizações são \"burras\". As sociedades compreendem instituições que se encaixam de forma harmoniosa seja em prol da eficiência Clark 1962 do sistema de valores dominante Parsons 1951 ou na perspectiva marxista dos interesses dos capitalistas Domhoff 1967 Althusser 1969 . As organizações por outro lado configuram se como anarquias Cohen et al. 1972 federações de partes fracamente acopladas Weick 1976 ou agentes em busca de autonomia Gouldner 1954 operando sob restrições consideráveis tais como a racionalidade limitada March e Simon 1958 objetivos incertos ou contestados Sills 1957 e tecnologias pouco claras March e Cohen 1974 . Apesar das evidências trazidas pela pesquisa organizacional a imagem da sociedade como um conjunto de instituições rigidamente e racionalmente interligadas persiste em grande parte da teoria social moderna. A administração racional suplanta formas não burocráticas escolas adotam a estrutura de ambientes de trabalho a gestão de hospitais e universidades passa a assemelhar se à de empresas com fins lucrativos e a modernização da economia global segue seu curso sem sinais de arrefecimento. Os weberianos apontam para a contínua homogeneização das estruturas organizacionais à medida que a racionalidade formal da burocracia se estende aos limites da vida organizacional contemporânea. Os funcionalistas por sua vez descrevem a adaptação racional das estruturas de empresas escolas e Estados aos valores e necessidades da sociedade moderna Chandler 1977 Parsons 1977 . Os marxistas atribuem as mudanças em organizações como agências de assistência social Pivan e Cloward 1971 e escolas Bowles e Gintis 1976 à lógica do processo de acumulação",
+      "note": ""
+    },
+    {
+      "item_id": "T12",
+      "name": "Poder como definição de premissas e intervenção crítica",
+      "verdict": "does_not_use",
+      "source_refs": [],
+      "quote": "",
+      "note": ""
+    },
+    {
+      "item_id": "T13",
+      "name": "Modelos de limiar e comportamento coletivo",
+      "verdict": "discusses",
+      "source_refs": [
+        "p.4 L312-317"
+      ],
+      "quote": "Organizações em um campo estruturado para parafrasear Schelling 1978:14 respondem a um ambiente que consiste em outras organizações que por sua vez respondem ao seu próprio ambiente o qual é composto por organizações que reagem a um ambiente de respostas de organizações",
+      "note": ""
+    },
+    {
+      "item_id": "T14",
+      "name": "Teoria da contingência estrutural",
+      "verdict": "does_not_use",
+      "source_refs": [],
+      "quote": "",
+      "note": ""
+    },
+    {
+      "item_id": "T15",
+      "name": "Teoria dos stakeholders",
+      "verdict": "does_not_use",
+      "source_refs": [],
+      "quote": "",
+      "note": ""
+    },
+    {
+      "item_id": "T16",
+      "name": "Teoria ator-rede / sociologia da tradução",
+      "verdict": "does_not_use",
+      "source_refs": [],
+      "quote": "",
+      "note": ""
+    },
+    {
+      "item_id": "T17",
+      "name": "Teoria da agência",
+      "verdict": "does_not_use",
+      "source_refs": [],
+      "quote": "",
+      "note": ""
+    }
+  ],
+  "theories": [],
+  "key_concepts": [
+    {
+      "concept": "Isomorfismo",
+      "definition": "O isomorfismo é um processo restritivo que força uma unidade, dentro de uma população, a assemelhar-se a outras unidades que enfrentam o mesmo conjunto de condições ambientais. (p.4 L314-317)",
+      "quote": "",
+      "source_refs": [
+        "p.4 L314-317"
+      ]
+    }
+  ],
+  "methodology": {
+    "study_type": "teórico",
+    "design": "revisão sistemática",
+    "sample_type": "NA",
+    "sample_size": null,
+    "sector": "NA",
+    "period": "",
+    "methods": [],
+    "analysis_note": "",
+    "source_refs": [
+      "p.2 L019-020"
+    ]
+  },
+  "main_findings": [
+    {
+      "finding": "Hipótese A-1: ​​Quanto maior a dependência de uma organização em relação a outra, mais semelhante ela se tornará a essa organização em termos de estrutura, clima e foco comportamental.",
+      "type": "proposition",
+      "quote": "",
+      "source_refs": [
+        "p.9 L939-943"
+      ]
+    },
+    {
+      "finding": "Hipótese A-2: Quanto maior a centralização do suprimento de recursos da organização A, maior será a medida em que a organização A sofrerá uma mudança isomórfica, passando a se assemelhar às organizações das quais depende para obter recursos.",
+      "type": "proposition",
+      "quote": "",
+      "source_refs": [
+        "p.9 L964-968"
+      ]
+    },
+    {
+      "finding": "Hipótese A-3: Quanto mais incerta for a relação entre meios e fins, maior será a medida em que uma organização se moldará a partir de organizações que ela percebe como bem-sucedidas.",
+      "type": "proposition",
+      "quote": "",
+      "source_refs": [
+        "p.9 L983-987"
+      ]
+    },
+    {
+      "finding": "Hipótese A-4: Quanto mais ambíguos forem os objetivos de uma organização, maior será a medida em que ela se moldará a partir de organizações que percebe como bem-sucedidas.",
+      "type": "proposition",
+      "quote": "",
+      "source_refs": [
+        "p.10 L1009-1013"
+      ]
+    },
+    {
+      "finding": "Hipótese A-5: Quanto maior a dependência de credenciais acadêmicas na seleção de pessoal gerencial e de outros níveis, maior será o grau em que uma organização se tornará semelhante a outras organizações em seu campo de atuação.",
+      "type": "proposition",
+      "quote": "",
+      "source_refs": [
+        "p.10 L1037-1041"
+      ]
+    },
+    {
+      "finding": "Hipótese A-5: Quanto maior a participação de gestores organizacionais em associações comerciais e profissionais, maior a probabilidade de a organização ser, ou vir a se tornar, semelhante a outras organizações em seu campo de atuação.",
+      "type": "proposition",
+      "quote": "",
+      "source_refs": [
+        "p.10 L1047-1051"
+      ]
+    },
+    {
+      "finding": "Hipótese B-1: Quanto maior a dependência de um campo organizacional em relação a uma única fonte (ou a várias fontes semelhantes) de recursos vitais, maior será o nível de isomorfismo.",
+      "type": "proposition",
+      "quote": "",
+      "source_refs": [
+        "p.10 L1077-1081"
+      ]
+    },
+    {
+      "finding": "Hipótese B-2: Quanto maior a medida em que as organizações em um campo mantêm transações com órgãos estatais, maior é o grau de isomorfismo no campo como um todo.",
+      "type": "proposition",
+      "quote": "",
+      "source_refs": [
+        "p.10 L1092-1095"
+      ]
+    }
+  ],
+  "contribution": {
+    "theoretical": "O artigo seminal de DiMaggio e Powell de 1983 apresenta da teoria do isomorfismo institucional como base para explicar as relações de dependência e centralização de recursos das organizações.",
+    "practical": "Na prática, as observações trazem uma visão crítica de que as organizações estão se tornando cada vez mais homogêneas e que as elites constantemente conseguem o que querem. Também nos permite compreender a irracionalidade, a frustração do poder e a falta de inovação que são tão comuns na vida organizacional."
+  },
+  "self_assessment": {
+    "executive_summary": 5,
+    "research_question": 3,
+    "theories": 6,
+    "key_concepts": 6,
+    "methodology": 4,
+    "main_findings": 5,
+    "contribution": 6
+  },
+  "reflection_log": {
+    "q1": "Senti falta de ter mais repertório para ler esse artigo. Os autores e conceitos citados não são do meu dominio.",
+    "q2": "Neste artigo senti que o formulário genérico não se aplicou para a especificidade do artigo",
+    "q3": "Usaria outro método para fazer o fichamento. Não usaria o que foi proposto para esse artigo",
+    "q4": "Não usei."
+  },
+  "r2_warmup": {
+    "r1_article": "A04",
+    "pair_preference": "B",
+    "learned": "O fichamento da IA é mais completo, mas é muito extenso. Como modelo de fichamento opto por conteúdo mais sintéticos. A IA foi mais completa e detalhista. Também tive dificuldades para encontrar no texto as teorias abordadas e descrever a metodologia.",
+    "redo": "O que senti que faltou no meu texto repertório para conseguir classificar de forma adequada o as teorias."
+  }
+}

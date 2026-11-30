@@ -1,0 +1,276 @@
+{
+  "article_id": "A21",
+  "participant_id": "S02",
+  "consent": "aceito",
+  "elapsed_minutes": 110,
+  "full_name": "Vanessa Serafim",
+  "age": "24",
+  "gender": "Feminino",
+  "program": "Mestrado",
+  "executive_summary": "O artigo investiga como uma organização cultural, chamada Art&Vida desenvolve a prática do teatro a partir da enculturação das lógicas institucionais (p.1 L007-p.1 L008). Guiado pela abordagem do institucionalismo e considerando as organizações como entidades fluídas, o estudo adota uma etnografia (p.11 L574-p.11 L575), com diário de campo, entrevistas com 22 profissionais do teatro e a análise de narrativa (p.11 L586-p.12 L660). Os achados dessa pesquisa indicam que os atores do Art&Vida enculturam os elementos  institucionais de lógicas específicas do campo do teatro (p.33 L2023-p.33 L2025). Há uma formação de uma lógica híbrida em que elementos de outras lógicas são combinados durante a enculturação. (p.33 L2025-p.33 L2027). Contribuições teóricas dessa pesquisa evidenciam os elementos institucionais enculturados no nível público, bem como os indivíduos internalizam os elementos institucionais por meio do enactment (p.30 L1824-p.30 L1831). Contribuição prática traz a compreensão do teatro como uma prática social compartilhada com o grupo (p.33 L2006-p.33 L2012).",
+  "research_question": "Como uma organização cultural desenvolve a prática teatral a partir do processo recursivo da enculturação das lógicas institucionais. (P.3 L154- P.3 L156)",
+  "theory_verdicts": [
+    {
+      "item_id": "T1",
+      "name": "Lógicas institucionais",
+      "verdict": "uses",
+      "source_refs": [
+        "L118",
+        "L132"
+      ],
+      "quote": "P.2 P.3",
+      "note": ""
+    },
+    {
+      "item_id": "T2",
+      "name": "Enculturação e modelo dual da cultura em ação",
+      "verdict": "uses",
+      "source_refs": [
+        "L133",
+        "L148"
+      ],
+      "quote": "P.3 P.3",
+      "note": ""
+    },
+    {
+      "item_id": "T3",
+      "name": "Tipificação ideal (tipos ideais weberianos)",
+      "verdict": "uses",
+      "source_refs": [
+        "L746",
+        "L755"
+      ],
+      "quote": "P.13 P.13",
+      "note": ""
+    },
+    {
+      "item_id": "T4",
+      "name": "Promulgação (enactment) de elementos institucionais",
+      "verdict": "uses",
+      "source_refs": [
+        "L389",
+        "L396"
+      ],
+      "quote": "P.7 P.7",
+      "note": ""
+    },
+    {
+      "item_id": "T5",
+      "name": "Recursividade entre sociedade, campo e lógicas",
+      "verdict": "uses",
+      "source_refs": [
+        "L167",
+        "L171"
+      ],
+      "quote": "P.3 P.3",
+      "note": ""
+    },
+    {
+      "item_id": "T6",
+      "name": "Teoria da estruturação (Giddens)",
+      "verdict": "discusses",
+      "source_refs": [
+        "L221",
+        "L224"
+      ],
+      "quote": "P4 P4",
+      "note": ""
+    },
+    {
+      "item_id": "T7",
+      "name": "Organizações como entidades fluidas / ontologia relacional",
+      "verdict": "uses",
+      "source_refs": [
+        "L076",
+        "L079"
+      ],
+      "quote": "P.2 P.2",
+      "note": ""
+    },
+    {
+      "item_id": "T8",
+      "name": "Complexidade institucional",
+      "verdict": "uses",
+      "source_refs": [
+        "L389",
+        "L396"
+      ],
+      "quote": "P.7 P.7",
+      "note": ""
+    },
+    {
+      "item_id": "T9",
+      "name": "Construção social da realidade (externalização)",
+      "verdict": "discusses",
+      "source_refs": [
+        "L385",
+        "L388"
+      ],
+      "quote": "P.7 P.7",
+      "note": ""
+    },
+    {
+      "item_id": "T10",
+      "name": "Tipologias históricas das lógicas do teatro brasileiro",
+      "verdict": "uses",
+      "source_refs": [
+        "L756",
+        "L763"
+      ],
+      "quote": "P.13 P.13",
+      "note": ""
+    },
+    {
+      "item_id": "T11",
+      "name": "Teatro do Oprimido (Boal)",
+      "verdict": "discusses",
+      "source_refs": [
+        "L1054",
+        "L1061"
+      ],
+      "quote": "P16. P16.",
+      "note": ""
+    },
+    {
+      "item_id": "T12",
+      "name": "Isomorfismo institucional (DiMaggio & Powell)",
+      "verdict": "does_not_use",
+      "source_refs": [],
+      "quote": "",
+      "note": ""
+    },
+    {
+      "item_id": "T13",
+      "name": "Estratégia como prática (strategy-as-practice)",
+      "verdict": "does_not_use",
+      "source_refs": [],
+      "quote": "",
+      "note": ""
+    },
+    {
+      "item_id": "T14",
+      "name": "Teoria dos stakeholders",
+      "verdict": "does_not_use",
+      "source_refs": [],
+      "quote": "",
+      "note": ""
+    },
+    {
+      "item_id": "T15",
+      "name": "Ecologia populacional de organizações",
+      "verdict": "does_not_use",
+      "source_refs": [],
+      "quote": "",
+      "note": ""
+    }
+  ],
+  "theories": [],
+  "key_concepts": [
+    {
+      "concept": "Lógicas institucionais",
+      "definition": "O estudo seminal de Friedland e Alford (1991) sobre lógicas institucionais, trouxe essa discussão e algumas indagações ao mencionar que os estudos nesta área \ndeveriam considerar a relação, possivelmente recursiva, entre a sociedade e o contexto institucional. (p.3 L128-p.3 L132).",
+      "quote": "",
+      "source_refs": [
+        "p.3 L128",
+        "p.3 L132"
+      ]
+    },
+    {
+      "concept": "Enculturação",
+      "definition": "A enculturação é um processo cognitivo de internalização de elementos culturais que serão codificados, armazenados e, posteriormente, externalizados (Lizardo, 2021). Tal abordagem é plausível para compreender o desenvolvimento da prática do teatro em relação a experimentação de lógicas institucionais. Em outras palavras, ao se deparar com diversas lógicas institucionais, os atores podem internalizar elementos em diferentes níveis analíticos e, posteriormente, podem promulgar elementos institucionais para compor suas práticas (Lizardo, 2017; Lizardo et al., 2016; Reay & Jones 2016). (p.3 L140-p.3 L148).",
+      "quote": "",
+      "source_refs": [
+        "p.3 L140",
+        "p.3 L148"
+      ]
+    },
+    {
+      "concept": "Organizações culturais",
+      "definition": "A partir da virada cultural nos anos de 1990, as organizações culturais passaram a ser conhecidas como indústrias criativas. Em alguns países, formam o denominado setor cultural, que representa parte expressiva da economia local (Segers & Huijgh, 2006). No Brasil, o setor cultural movimenta empregos e contribui para a economia. De acordo com o Instituto Brasileiro de Geografia e Estatísticas (Ibge), no ano de 2019, esse setor apresentou um valor adicionado de 256milhões de reais e empregou 2,8 milhões de pessoas em todo o Brasil. Embora tenha sido afetado pela pandemia da Covid-19, no ano de 2021 o setor contribuiu com 5,7% das vagas de trabalho. Apesar da relevância que as organizações culturais apresentam social e economicamente (Bendassolli, Wood Jr, Kirschbaum & Cunha, 2009), as artes têm sido pouco exploradas nos estudos organizacionais. Santos e Davel (2021) e Santos e Heal (2018) reforçam nosso argumento ao sugerir que os pesquisadores conduzam seus estudos nas organizações culturais de teatro, pois carecem de explicações que considerem o relacionamento e a ação entre a prática teatral, indivíduos, organizações culturais e o contexto institucional.(p.2 L080-p.2 L096)",
+      "quote": "",
+      "source_refs": [
+        "p.2 L080",
+        "p.2 L096"
+      ]
+    },
+    {
+      "concept": "Insitucionalismo sociólogo",
+      "definition": "O institucionalismo sociológico defende que a agência é concebida em uma estrutura social, assim como a proposta de Giddens (2003), em que estrutura e ação são correlacionadas e existe uma relação recursiva. Assim, a agência é a capacidade que os atores possuem para agir. Contudo, não é um individualismo metodológico, pois a agência pertence a uma ordem institucional com uma visão única de racionalidade. (p.4 L221-p.4 L227).",
+      "quote": "",
+      "source_refs": [
+        "p.4 L221",
+        "p.4 L227"
+      ]
+    },
+    {
+      "concept": "Enactment",
+      "definition": "Para compreender como os diferentes tipos em que a cultura se apresenta – declarativa e não declarativa – e como se relacionam com o nível público, é preciso compreender como os atores realizam o enactment, em português promulgação, dos elementos internalizados (Pallas, Fredriksson & Wedlin, 2016; Spyridonidis & Currie, 2015). A promulgação é útil especialmente para compreender a externalização, Berger e Luckmann (2003) explicam que, ao externalizar, os indivíduos irão expressar seus comportamentos em sociedade. (p.7 L381-p.7 L388).",
+      "quote": "",
+      "source_refs": [
+        "p.7 L381",
+        "p.7 L388"
+      ]
+    }
+  ],
+  "methodology": {
+    "study_type": "empírico",
+    "design": "Etnografia",
+    "sample_type": "Profissionais da Art&Vida",
+    "sample_size": null,
+    "sector": "Teatro",
+    "period": "Junho 2021 à agosto 2022",
+    "methods": [
+      "Etnografia; diário de campo; entrevistas; análise documental; análise narrativa"
+    ],
+    "analysis_note": "Estudo abdutivo",
+    "source_refs": [
+      "L529",
+      "L780"
+    ]
+  },
+  "main_findings": [
+    {
+      "finding": "Os achados dessa pesquisa indicam que os atores do Art&Vida enculturam os elementos  institucionais de lógicas específicas do campo do teatro",
+      "type": "empirical",
+      "quote": "",
+      "source_refs": [
+        "p.33 L2023",
+        "p.33 L2025"
+      ]
+    },
+    {
+      "finding": "Há uma formação de uma lógica híbrida em que elementos de outras lógicas são combinados durante a enculturação.",
+      "type": "empirical",
+      "quote": "",
+      "source_refs": [
+        "p.33 L2025",
+        "p.33 L2027"
+      ]
+    }
+  ],
+  "contribution": {
+    "theoretical": "Contribuições teóricas dessa pesquisa evidenciam os elementos institucionais enculturados no nível público, bem como os indivíduos internalizam os elementos institucionais por meio do enactment (p.30 L1824-p.30 L1831).",
+    "practical": "Contribuição prática traz a compreensão do teatro como uma prática social compartilhada com o grupo (p.33 L2006-p.33 L2012)."
+  },
+  "self_assessment": {
+    "executive_summary": 6,
+    "research_question": 7,
+    "theories": 7,
+    "key_concepts": 7,
+    "methodology": 7,
+    "main_findings": 6,
+    "contribution": 6
+  },
+  "reflection_log": {
+    "q1": "Tipo de organização analisada é diferente (teatro). Teorias diferentes, como enculturação, nunca ouvi falar. E outros termos também, como troika",
+    "q2": "A teoria T4 e T8 são a mesma ao meu ver. Algumas partes do PDF, o número é pequeno, atrapalhando o fichamento. A introdução desse artigo é muito longa, socorro. Pelo celular, o link não funciona tão bem, como no computador.",
+    "q3": "Continuar lendo o artigo completo. Pois mesmo o fichamento por IA, ainda não contempla a lógica e a compreensão total do artigo. Mas claro que para um fichamento por IA, está excelente.",
+    "q4": "Não."
+  },
+  "r2_warmup": {
+    "r1_article": "A05",
+    "pair_preference": "B",
+    "learned": "Que os dois fichamentos ficaram bem parecidos. Demonstrando que eu fiz um bom trabalho kkkkk, só que gastando muito mais tempo do que uma IA, e esse tempo poderia ser poupado com alguma outra coisa.\nUma coisa que notei foram os conceitos chaves que deram uma leve mudada, o que me fez escolher o fichamento B, pois achei que fez mais sentido.",
+    "redo": "Não faria nada diferente, pois o fichamento atendeu tudo o que foi solicitado."
+  }
+}
