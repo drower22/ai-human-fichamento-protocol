@@ -71,7 +71,7 @@
           "p.3/L076",
           "p.4/L120",
           "p.5/L151",
-          "p.18/L760"
+          "p.17/L760"
         ],
         "quote": "",
         "note": "SAP estrutura o objetivo, o modelo (Fig. 1) e a conclusão do artigo."
@@ -298,7 +298,8 @@
       ],
       "analysis_note": "As narrativas foram relacionadas aos níveis micro (histórias pessoais/praticantes), micro-meso (histórias genéricas/práxis, textos e sensegiving-sensemaking) e macro (histórias situacionais/práticas). A Figura 2 (processo de análise) e a Tabela 2 aparecem fragmentadas na extração, e as etapas são descritas apenas no que o texto permite ler.",
       "source_refs": [
-        "p.7/L232-285",
+        "p.7/L232-281",
+        "p.8/L283-285",
         "p.8/L286-293",
         "p.8/L326-331",
         "p.9/L333-349",
@@ -388,5 +389,14 @@
     "reviewer_id": "",
     "reviewed_at": null,
     "changes_summary": ""
-  }
+  },
+  "api_repair": [
+    {
+      "round": 1,
+      "model": "anthropic/claude-sonnet-5-5",
+      "errors_before": 2,
+      "at": "2026-12-02T14:27:01.967306+00:00",
+      "output_tokens": 8198
+    }
+  ]
 }

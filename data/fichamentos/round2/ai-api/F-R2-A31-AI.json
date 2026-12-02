@@ -87,7 +87,7 @@
         "name": "Praxis como síntese dialética micro-macro (Sztompka)",
         "verdict": "uses",
         "source_refs": [
-          "p.9/L221-235"
+          "p.9/L223-235"
         ],
         "quote": "",
         "note": "A definição de praxis de Sztompka fundamenta os níveis micro/meso/macro da tipologia."
@@ -97,7 +97,8 @@
         "name": "Pesquisa de processo em estratégia (process tradition)",
         "verdict": "discusses",
         "source_refs": [
-          "p.4/L88-96",
+          "p.4/L88-93",
+          "p.5/L94-96",
           "p.19/L575-579"
         ],
         "quote": "",
@@ -244,7 +245,7 @@
         "quote": "practices are a complex bundle involving social, material and embodied ways of doing, that are interrelated and not always articulated or conscious to the actor involved in doing",
         "source_refs": [
           "p.22/L654-662",
-          "p.23/L670-671"
+          "p.23/L671"
         ]
       },
       {
@@ -326,8 +327,9 @@
         "type": "empirical",
         "quote": "Perhaps the most common approach to practices is grounded within the linguistic turn in practice theory",
         "source_refs": [
-          "p.22/L668-671",
-          "p.23/L673-703",
+          "p.22/L668-669",
+          "p.23/L671-701",
+          "p.24/L702-703",
           "p.25/L754-758"
         ]
       },
@@ -336,7 +338,8 @@
         "type": "empirical",
         "quote": "few studies have set out empirically to examine practice bundles in a systematic way",
         "source_refs": [
-          "p.24/L704-736",
+          "p.24/L704-734",
+          "p.25/L735-736",
           "p.25/L737-744"
         ]
       },
@@ -357,7 +360,7 @@
         "quote": "the single-case generative mechanisms method and comparative methods that seek to explain variance arising from those mechanisms",
         "source_refs": [
           "p.26/L772-786",
-          "p.31/L983-987"
+          "p.32/L983-987"
         ]
       },
       {
@@ -380,5 +383,14 @@
     "reviewer_id": "",
     "reviewed_at": null,
     "changes_summary": ""
-  }
+  },
+  "api_repair": [
+    {
+      "round": 1,
+      "model": "anthropic/claude-sonnet-5-5",
+      "errors_before": 8,
+      "at": "2026-12-02T14:37:14.213595+00:00",
+      "output_tokens": 8714
+    }
+  ]
 }

@@ -94,7 +94,8 @@
         "source_refs": [
           "p.4/L134-146",
           "p.5/L150-172",
-          "p.5/L179-192",
+          "p.5/L179-185",
+          "p.6/L186-192",
           "p.7/L231-237"
         ],
         "quote": "",
@@ -286,8 +287,7 @@
         "type": "empirical",
         "quote": "A ausência de políticas efetivas para a modalidade resultou na formação de um oligopólio no ensino superior EaD",
         "source_refs": [
-          "p.17/L611",
-          "p.17/L614"
+          "p.17/L611-614"
         ]
       },
       {
@@ -295,8 +295,7 @@
         "type": "empirical",
         "quote": "Em suma, a legislação estudada demonstra baixo poder regulador e sua função foi legitimar a modalidade que já era aceita pela sociedade, possibilitando às organizações privadas a livre atuação.",
         "source_refs": [
-          "p.21/L772",
-          "p.21/L775"
+          "p.21/L772-781"
         ]
       },
       {
@@ -304,8 +303,7 @@
         "type": "empirical",
         "quote": "reforçando o papel do Estado como facilitador e o papel das organizações privadas como operacionalizadoras da modalidade",
         "source_refs": [
-          "p.21/L764",
-          "p.21/L769"
+          "p.21/L764-771"
         ]
       },
       {
@@ -313,10 +311,10 @@
         "type": "empirical",
         "quote": "O documento incentiva a qualidade, mas não constitui obrigatoriedade e controle",
         "source_refs": [
-          "p.18/L675",
-          "p.19/L714",
-          "p.20/L719",
-          "p.20/L741"
+          "p.18/L675-676",
+          "p.19/L714-716",
+          "p.20/L719-721",
+          "p.20/L741-744"
         ]
       },
       {
@@ -324,7 +322,7 @@
         "type": "empirical",
         "quote": "o sancionamento da EaD só reforçou a legitimidade da modalidade",
         "source_refs": [
-          "p.21/L779"
+          "p.21/L779-781"
         ]
       },
       {
@@ -332,8 +330,8 @@
         "type": "model",
         "quote": "não devem ser vistas como estágios separados de um método sequencial",
         "source_refs": [
-          "p.8/L274",
-          "p.11/L373"
+          "p.8/L274-279",
+          "p.11/L373-374"
         ]
       },
       {
@@ -341,9 +339,8 @@
         "type": "proposition",
         "quote": "Para mitigar as limitações do internalismo e do reducionismo sugerimos abordagens complementares",
         "source_refs": [
-          "p.21/L789",
-          "p.22/L795",
-          "p.22/L803"
+          "p.21/L789-791",
+          "p.22/L795-806"
         ]
       },
       {
@@ -351,8 +348,7 @@
         "type": "proposition",
         "quote": "uma investigação coerente não pode seguir sem observar o que o autor denominou de interpretação da doxa",
         "source_refs": [
-          "p.22/L807",
-          "p.22/L814"
+          "p.22/L807-817"
         ]
       }
     ],
@@ -366,5 +362,14 @@
     "reviewer_id": "",
     "reviewed_at": null,
     "changes_summary": ""
-  }
+  },
+  "api_repair": [
+    {
+      "round": 1,
+      "model": "anthropic/claude-sonnet-5-5",
+      "errors_before": 9,
+      "at": "2026-12-02T14:29:38.824156+00:00",
+      "output_tokens": 8505
+    }
+  ]
 }

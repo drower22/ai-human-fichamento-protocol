@@ -32,7 +32,7 @@
           "p.2/L041-047",
           "p.2/L078-079",
           "p.4/L153-156",
-          "p.5/L170-172"
+          "p.4/L170-172"
         ],
         "quote": "",
         "note": "O engajamento (seis itens do censo Press Ganey) é o construto central. A associação entre percepção de diversidade e engajamento sustenta a conclusão do artigo."
@@ -76,7 +76,8 @@
         "verdict": "discusses",
         "source_refs": [
           "p.1/L021-025",
-          "p.4/L193-298"
+          "p.4/L193-194",
+          "p.6/L293-298"
         ],
         "quote": "",
         "note": "O artigo menciona cultura tóxica e saudável e a liga a DEI e à retenção, mas sem estruturá-la como teoria. Ela contextualiza e embasa a conclusão sobre políticas culturais."
@@ -313,5 +314,14 @@
     "reviewer_id": "",
     "reviewed_at": null,
     "changes_summary": ""
-  }
+  },
+  "api_repair": [
+    {
+      "round": 1,
+      "model": "anthropic/claude-sonnet-5-5",
+      "errors_before": 2,
+      "at": "2026-12-02T14:30:12.626054+00:00",
+      "output_tokens": 7145
+    }
+  ]
 }

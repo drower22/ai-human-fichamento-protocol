@@ -76,7 +76,7 @@
           "p.3/L140",
           "p.6/L341",
           "p.7/L354",
-          "p.29/L1719"
+          "p.28/L1719"
         ],
         "quote": "",
         "note": "A enculturação e o modelo dual declarado/não declarado estruturam a pergunta de pesquisa e a análise."
@@ -173,7 +173,7 @@
         "source_refs": [
           "p.14/L794",
           "p.15/L963",
-          "p.9/L444"
+          "p.8/L444"
         ],
         "quote": "",
         "note": "As lógicas históricas do teatro e as fases da prática teatral estruturam a análise."
@@ -285,7 +285,7 @@
         "p.11",
         "p.12",
         "p.13",
-        "p.30/L1998-2005"
+        "p.33/L1998-2005"
       ]
     },
     "main_findings": [
@@ -386,5 +386,14 @@
     "reviewer_id": "",
     "reviewed_at": null,
     "changes_summary": ""
-  }
+  },
+  "api_repair": [
+    {
+      "round": 1,
+      "model": "anthropic/claude-sonnet-5-5",
+      "errors_before": 3,
+      "at": "2026-12-02T14:28:56.058092+00:00",
+      "output_tokens": 7845
+    }
+  ]
 }

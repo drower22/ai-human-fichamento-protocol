@@ -106,7 +106,7 @@
         "source_refs": [
           "p.2/L032",
           "p.2/L054",
-          "p.12/L1398"
+          "p.13/L1398"
         ],
         "quote": "",
         "note": "A gaiola de ferro de Weber enquadra o argumento, que revisa as causas da burocratização."
@@ -140,7 +140,7 @@
         "name": "Profissionalização",
         "verdict": "uses",
         "source_refs": [
-          "p.6/L672",
+          "p.7/L672",
           "p.7/L675",
           "p.11/L1148"
         ],
@@ -413,5 +413,14 @@
     "reviewer_id": "",
     "reviewed_at": null,
     "changes_summary": ""
-  }
+  },
+  "api_repair": [
+    {
+      "round": 1,
+      "model": "anthropic/claude-sonnet-5-5",
+      "errors_before": 2,
+      "at": "2026-12-02T14:27:40.975479+00:00",
+      "output_tokens": 7912
+    }
+  ]
 }

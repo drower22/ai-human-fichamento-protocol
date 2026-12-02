@@ -70,7 +70,8 @@
         "source_refs": [
           "p.1/L009",
           "p.2/L058-066",
-          "p.4/L318-344"
+          "p.4/L318-324",
+          "p.5/L325-344"
         ],
         "quote": "",
         "note": "Estratégia como prática social é o eixo central do artigo."
@@ -93,7 +94,8 @@
         "verdict": "uses",
         "source_refs": [
           "p.3/L144-181",
-          "p.2/L120-129"
+          "p.2/L120-126",
+          "p.3/L127-129"
         ],
         "quote": "",
         "note": "A segunda transformação de Toulmin e o 'após o modernismo' estruturam o argumento."
@@ -116,8 +118,9 @@
         "verdict": "uses",
         "source_refs": [
           "p.5/L373-374",
-          "p.5/L386-429",
-          "p.7/L512-519"
+          "p.5/L386-425",
+          "p.6/L426-429",
+          "p.6/L512-519"
         ],
         "quote": "",
         "note": "É uma das três tradições sociológicas que estruturam as duas agendas."
@@ -330,7 +333,7 @@
       {
         "finding": "A agenda sociológica propõe estudar as elites da estratégia (formação, carreira, papéis e redes, variações no tempo e no espaço), o trabalho e as habilidades estratégicas (da transição do planejamento centralizado para o disperso) e as tecnologias da estratégia (desenvolvimento, uso e dimensão política das ferramentas).",
         "type": "model",
-        "quote": "Pode-se construir também uma agenda equivalente para o processo de se fazer estratégia.",
+        "quote": "Pose-se construir também uma agenda equivalente para o processo de se fazer estratégia.",
         "source_refs": [
           "p.5",
           "p.6"
@@ -373,5 +376,14 @@
     "reviewer_id": "",
     "reviewed_at": null,
     "changes_summary": ""
-  }
+  },
+  "api_repair": [
+    {
+      "round": 1,
+      "model": "anthropic/claude-sonnet-5-5",
+      "errors_before": 5,
+      "at": "2026-12-02T14:28:18.248575+00:00",
+      "output_tokens": 7838
+    }
+  ]
 }

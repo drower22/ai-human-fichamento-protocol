@@ -92,7 +92,7 @@
         "source_refs": [
           "p.4/L169",
           "p.4/L170",
-          "p.8/L565",
+          "p.9/L565",
           "p.9/L573"
         ],
         "quote": "",
@@ -128,7 +128,7 @@
         "verdict": "uses",
         "source_refs": [
           "p.4/L173",
-          "p.8/L561",
+          "p.9/L561",
           "p.9/L565"
         ],
         "quote": "",
@@ -349,9 +349,9 @@
       {
         "finding": "No contexto brasileiro, os fatores monetários (câmbio, legislação tributária, transações financeiras) e de risco-país (instabilidade política e econômica, intervenção governamental, burocracia, ambiente institucional) receberam maior ênfase. Os riscos comerciais e interculturais foram identificados, mas com menor influência nas estratégias e decisões. Os autores afirmam que, em born globals de países emergentes, os riscos monetário e país diferem dos de empresas de países desenvolvidos, citando estudos anteriores.",
         "type": "empirical",
-        "quote": "maior ênfase é dada aos fatores de risco monetários, tais como flutuação cambial, legislação tributária, transações financeiras e fatores de risco país",
+        "quote": "maior ênfase é dada aos fatores de risco monetários, tais como flutuação cambial, legislação",
         "source_refs": [
-          "p.13/L763-766",
+          "p.13/L763-765",
           "p.14/L766-779"
         ]
       },
@@ -375,5 +375,14 @@
     "reviewer_id": "",
     "reviewed_at": null,
     "changes_summary": ""
-  }
+  },
+  "api_repair": [
+    {
+      "round": 1,
+      "model": "anthropic/claude-sonnet-5-5",
+      "errors_before": 4,
+      "at": "2026-12-02T14:36:29.667726+00:00",
+      "output_tokens": 8955
+    }
+  ]
 }

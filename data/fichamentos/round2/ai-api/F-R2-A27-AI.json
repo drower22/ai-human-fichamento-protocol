@@ -92,7 +92,8 @@
         "name": "Padrões ostensivos coexistentes e performance seletiva",
         "verdict": "uses",
         "source_refs": [
-          "p.4/L217-252",
+          "p.3/L217-218",
+          "p.4/L219-252",
           "p.19/L2181-2230"
         ],
         "quote": "",
@@ -103,8 +104,8 @@
         "name": "Interdependência, ecologias e embeddedness de rotinas",
         "verdict": "uses",
         "source_refs": [
-          "p.4/L304-340",
-          "p.5/L341-391",
+          "p.4/L304-334",
+          "p.5/L335-391",
           "p.20/L2282-2309"
         ],
         "quote": "",
@@ -117,7 +118,8 @@
         "source_refs": [
           "p.4/L253-286",
           "p.7/L614-640",
-          "p.20/L2350-2377"
+          "p.20/L2350-2371",
+          "p.21/L2372-2377"
         ],
         "quote": "",
         "note": "Rating sheet como artefato central e artefatos suplementares compõem a estrutura analítica."
@@ -234,7 +236,7 @@
       {
         "concept": "Rotinas que se cruzam (interseções obrigatórias e discricionárias)",
         "definition": "Rotinas interdependentes da rotina focal (corretagem, modelagem, reunião com cliente, planejamento de negócios). No ponto de interseção, cada uma amplifica a pressão para um dos padrões ostensivos e dá um impulso que orienta o profissional. As interseções podem ser obrigatórias ou discricionárias e são apoiadas por artefatos suplementares.",
-        "quote": "Specifically, each intersecting routine amplifies pressure toward one or the other ostensive pattern",
+        "quote": "each intersecting routine ampliﬁes pressure toward one or the other ostensive pattern",
         "source_refs": [
           "p.7",
           "p.17",
@@ -296,7 +298,7 @@
       {
         "finding": "As rotinas que se cruzam com a DAR amplificam a pressão para um dos padrões ostensivos e funcionam como impulso que orienta o subscritor para performances padronizadoras ou customizadoras. A mesma rotina pode exercer pressões diferentes em estágios distintos. Por exemplo, a corretagem amplifica a flexibilidade no início e a consistência no fim.",
         "type": "empirical",
-        "quote": "the simultaneous enactment of coexisting ostensive patterns is coordinated by intersecting routines, each of which amplifies pressure toward one or the other ostensive pattern",
+        "quote": "the simultaneous enactment of coexisting ostensive patterns is coordinated by intersecting routines, each of which ampliﬁes pressure toward one or the other ostensive pattern",
         "source_refs": [
           "p.16",
           "p.17"
@@ -305,7 +307,7 @@
       {
         "finding": "As interseções podem ser obrigatórias ou discricionárias. A natureza da interseção não determina se a pressão é por consistência ou por flexibilidade. O que importa é a habilidade profissional de tornar saliente cada pressão em momentos específicos.",
         "type": "empirical",
-        "quote": "an intersection with interdependent routines may be either discretionary or mandatory",
+        "quote": "the mandatory or discretionary nature of the intersection does not determine whether it ampliﬁes pressures toward consistency or ﬂexibility",
         "source_refs": [
           "p.16",
           "p.17"
@@ -314,7 +316,7 @@
       {
         "finding": "Os subscritores reconhecem o impulso da rotina que se cruza e depois se reorientam para o padrão oposto. Por exemplo, padronizam dados na modelagem e depois customizam as ponderações dos modelos com seu julgamento. Isso reequilibra os padrões coexistentes dentro da rotina focal.",
         "type": "empirical",
-        "quote": "underwriters pay attention to impulses from intersecting routines, but then counteract their amplified pressure by reorienting their performances within the DAR",
+        "quote": "underwriters pay attention to impulses from intersecting routines, but then counteract their ampliﬁed pressure by reorienting their performances within the DAR",
         "source_refs": [
           "p.17",
           "p.18"
@@ -341,7 +343,7 @@
       {
         "finding": "Os autores propõem um arcabouço conceitual dinâmico (Figura 1) para o equilíbrio de padrões ostensivos concorrentes no momento. As rotinas que se cruzam amplificam a pressão e orientam. A realização habilidosa, esforçada e seletiva, reorienta para o outro padrão. O resultado é a complementaridade entre os padrões, com menor tendência de um dominar ou de os dois entrarem em conflito.",
         "type": "model",
-        "quote": "Taken together, these elements of our conceptual framework provide a dynamic view of how complementarity between coexisting ostensive patterns is enabled, while minimizing the tendency for one or the other pattern to dominate, or for the two to come into conflict.",
+        "quote": "Taken together, these elements of our conceptual framework provide a dynamic view of how complementarity between coexisting ostensive patterns is enabled, while minimizing the tendency for one or the other pattern to dominate, or for the two to come into conﬂict.",
         "source_refs": [
           "p.19"
         ]
@@ -357,5 +359,14 @@
     "reviewer_id": "",
     "reviewed_at": null,
     "changes_summary": ""
-  }
+  },
+  "api_repair": [
+    {
+      "round": 1,
+      "model": "anthropic/claude-sonnet-5-5",
+      "errors_before": 8,
+      "at": "2026-12-02T14:33:24.997493+00:00",
+      "output_tokens": 12186
+    }
+  ]
 }

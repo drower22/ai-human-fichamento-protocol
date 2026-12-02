@@ -72,7 +72,7 @@
           "p.7/L223",
           "p.8/L267",
           "p.20/L693",
-          "p.25/L833"
+          "p.24/L833"
         ],
         "quote": "",
         "note": "A subjetividade (Rey) é o construto central do título, do objetivo e da análise."
@@ -314,7 +314,8 @@
         "quote": "Ela também conta com um quadro de colaboradoras de sua loja, o que lhe permite mais tempo com a família e reduz os conflitos entre trabalho e vida pessoal.",
         "source_refs": [
           "p.23/L780-793",
-          "p.14-15"
+          "p.14/L501-502",
+          "p.15/L508-511"
         ]
       },
       {
@@ -337,10 +338,10 @@
       {
         "finding": "Com ou sem apoio externo, as empreendedoras buscam motivações internas para seguir em frente, e o suporte externo fortalece a resiliência. Elas demonstraram flexibilidade, inovação e criatividade para superar desafios.",
         "type": "empirical",
-        "quote": "A pesquisa demonstrou que, com ou sem apoio externo, as empreendedoras buscam motivações internas para seguir em frente, sendo que o suporte externo fortalece a resiliência.",
+        "quote": "A pesquisa demonstrou que, com ou sem apoio externo, as empreendedoras buscam motivações internas para seguir em frente",
         "source_refs": [
-          "p.26/L940-947",
-          "p.27/L947-951"
+          "p.26/L940-941",
+          "p.27/L947-949"
         ]
       }
     ],
@@ -354,5 +355,14 @@
     "reviewer_id": "",
     "reviewed_at": null,
     "changes_summary": ""
-  }
+  },
+  "api_repair": [
+    {
+      "round": 1,
+      "model": "anthropic/claude-sonnet-5-5",
+      "errors_before": 4,
+      "at": "2026-12-02T14:32:17.545402+00:00",
+      "output_tokens": 7447
+    }
+  ]
 }

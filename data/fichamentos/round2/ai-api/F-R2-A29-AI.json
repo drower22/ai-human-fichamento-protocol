@@ -128,7 +128,8 @@
         "verdict": "discusses",
         "source_refs": [
           "p.6/L219-225",
-          "p.7/L235-269"
+          "p.6/L235-242",
+          "p.7/L245-269"
         ],
         "quote": "",
         "note": "Os cinco critérios são expostos um a um; a ilustração prática usa vários deles (triangulação, saturação, descrição, feedback), mas o modelo não se estrutura neles."
@@ -349,5 +350,14 @@
     "reviewer_id": "",
     "reviewed_at": null,
     "changes_summary": ""
-  }
+  },
+  "api_repair": [
+    {
+      "round": 1,
+      "model": "anthropic/claude-sonnet-5-5",
+      "errors_before": 1,
+      "at": "2026-12-02T14:35:46.155200+00:00",
+      "output_tokens": 7217
+    }
+  ]
 }

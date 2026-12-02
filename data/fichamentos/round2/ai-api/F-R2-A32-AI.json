@@ -62,7 +62,8 @@
         "source_refs": [
           "p.2/L055-074",
           "p.8/L342-349",
-          "p.17/L789-804"
+          "p.17/L789-794",
+          "p.18/L796-804"
         ],
         "quote": "",
         "note": "Os modelos ambientais são contrastados (pressupostos de homogeneidade e mobilidade) e tratados como complementares ao modelo de recursos."
@@ -84,7 +85,8 @@
         "name": "Ambiguidade causal",
         "verdict": "uses",
         "source_refs": [
-          "p.10/L460-470",
+          "p.10/L460-467",
+          "p.11/L468-470",
           "p.11/L471-510",
           "p.14/L647"
         ],
@@ -97,7 +99,8 @@
         "verdict": "uses",
         "source_refs": [
           "p.9/L401-403",
-          "p.9/L407-422",
+          "p.9/L407-418",
+          "p.10/L420-422",
           "p.10/L431-439"
         ],
         "quote": "",
@@ -143,7 +146,7 @@
         "source_refs": [
           "p.19/L858-862",
           "p.2/L070-074",
-          "p.15/L722"
+          "p.16/L722"
         ],
         "quote": "",
         "note": "O argumento dos mercados de fatores aparece na conclusão e nos pressupostos de mobilidade. Barney cita seu próprio trabalho sobre mercados de fatores estratégicos."
@@ -230,7 +233,8 @@
         "definition": "Quatro indicadores empíricos do grau de heterogeneidade e imobilidade dos recursos de uma firma e, portanto, de seu potencial para gerar vantagem competitiva sustentada: o recurso deve ser valioso, raro, imperfeitamente imitável e sem substitutos estratégicos equivalentes que sejam valiosos mas não raros ou imitáveis.",
         "quote": "To have this potential, a firm resource must have four attributes",
         "source_refs": [
-          "p.7/L315-329",
+          "p.7/L315-323",
+          "p.8/L324-329",
           "p.8/L331-349",
           "p.13/L568-585"
         ]
@@ -241,7 +245,8 @@
         "quote": "be imperfectly imitable for one or a combination of three reasons",
         "source_refs": [
           "p.9/L397-406",
-          "p.10/L460-470",
+          "p.10/L460-467",
+          "p.11/L468-470",
           "p.12/L528-547"
         ]
       }
@@ -274,7 +279,8 @@
         "type": "proposition",
         "quote": "in this kind of industry, it is not possible for firms to enjoy a sustained competitive",
         "source_refs": [
-          "p.6/L222-238"
+          "p.5/L222-227",
+          "p.6/L228-238"
         ]
       },
       {
@@ -291,7 +297,8 @@
         "type": "model",
         "quote": "To have this potential, a firm resource must have four attributes",
         "source_refs": [
-          "p.7/L315-329",
+          "p.7/L315-323",
+          "p.8/L324-329",
           "p.14/L625-634"
         ]
       },
@@ -309,7 +316,8 @@
         "quote": "valuable firm resources possessed by large numbers of competing or potentially competing firms cannot be sources of either a competitive advantage or a sustained competitive advantage",
         "source_refs": [
           "p.8/L350-366",
-          "p.9/L367-376"
+          "p.8/L367-371",
+          "p.9/L372-376"
         ]
       },
       {
@@ -318,8 +326,10 @@
         "quote": "must be faced with the same level of causal ambiguity",
         "source_refs": [
           "p.9/L397-406",
-          "p.10/L407-452",
-          "p.11/L460-510",
+          "p.9/L407-419",
+          "p.10/L420-452",
+          "p.10/L460-467",
+          "p.11/L468-510",
           "p.12/L528-555"
         ]
       },
@@ -337,8 +347,9 @@
         "type": "proposition",
         "quote": "formal strategic planning by itself is not likely to be a source of sustained",
         "source_refs": [
-          "p.15/L641-683",
-          "p.15/L684-712",
+          "p.14/L641-654",
+          "p.15/L655-683",
+          "p.15/L684-703",
           "p.16/L704-712"
         ]
       },
@@ -365,7 +376,8 @@
         "type": "proposition",
         "quote": "the higher levels of performance that accrue to a firm with resource advantages are due to the efficiency of these firms",
         "source_refs": [
-          "p.17/L789-804",
+          "p.17/L789-794",
+          "p.18/L796-804",
           "p.18/L805-816"
         ]
       },
@@ -397,5 +409,14 @@
     "reviewer_id": "",
     "reviewed_at": null,
     "changes_summary": ""
-  }
+  },
+  "api_repair": [
+    {
+      "round": 1,
+      "model": "anthropic/claude-sonnet-5-5",
+      "errors_before": 18,
+      "at": "2026-12-02T14:38:18.917574+00:00",
+      "output_tokens": 12096
+    }
+  ]
 }

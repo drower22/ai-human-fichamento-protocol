@@ -52,7 +52,7 @@
         "name": "Sociologia da tradução (os quatro momentos de Callon)",
         "verdict": "uses",
         "source_refs": [
-          "p.4/L131",
+          "p.3/L131",
           "p.4/L151",
           "p.5/L203"
         ],
@@ -102,8 +102,8 @@
         "verdict": "discusses",
         "source_refs": [
           "p.7/L373",
-          "p.4/L118",
-          "p.13/L736",
+          "p.3/L118",
+          "p.12/L736",
           "p.8/L443"
         ],
         "quote": "",
@@ -114,8 +114,8 @@
         "name": "Três correntes da tradução nos estudos organizacionais (TAR, knowledge-based, institucionalismo escandinavo)",
         "verdict": "discusses",
         "source_refs": [
-          "p.4/L124",
-          "p.4/L125"
+          "p.3/L124",
+          "p.3/L125"
         ],
         "quote": "",
         "note": "A tipologia de Wæraas e Nielsen é apresentada para situar o enfoque na TAR, e os três sentidos da tradução são detalhados."
@@ -194,7 +194,7 @@
       {
         "concept": "Desinteressamento (disinteressement)",
         "definition": "Processo teórico proposto pelos autores, oposto ao interessamento. Nele o atuante não humano resiste às ofensivas de atores humanos que tentam lhe impor papéis e identidades, de modo que o interessamento para a mobilização nunca é alcançado. Desdobra-se em quatro movimentos: subjugação, domesticação, acomodação e incorporação (embodiment).",
-        "quote": "Actants resist the offensives of another (set of) actant(s) attempting to impose them specific roles or identities.",
+        "quote": "the virus relationally resisted the offensives of human actors in an attempt to impose roles and identities to it",
         "source_refs": [
           "p.2/L81-84",
           "p.11/L624-626",
@@ -204,7 +204,7 @@
       {
         "concept": "Interessamento (interessement)",
         "definition": "Segundo momento da tradução em Callon (1986). O ator busca estabilizar os papéis dos demais, testando, ajustando ou refutando o cenário relacional pré-planejado na problematização. Envolve tentativas de convencer outros de que os benefícios definidos para eles se alinham aos seus próprios.",
-        "quote": "The second moment of translation refers to the interessement (Callon, 1986), in which the aim is to stabilize the actors’ roles.",
+        "quote": "in which the aim is to stabilize the actors’ roles",
         "source_refs": [
           "p.4/L151-162"
         ]
@@ -327,5 +327,14 @@
     "reviewer_id": "",
     "reviewed_at": null,
     "changes_summary": ""
-  }
+  },
+  "api_repair": [
+    {
+      "round": 1,
+      "model": "anthropic/claude-sonnet-5-5",
+      "errors_before": 7,
+      "at": "2026-12-02T14:31:41.385270+00:00",
+      "output_tokens": 7869
+    }
+  ]
 }
