@@ -1,0 +1,358 @@
+{
+  "schema_version": "1.0.0",
+  "fichamento_id": "F-R2-A26-AI",
+  "article_id": "A26",
+  "round": 2,
+  "source": "ai",
+  "generator": {
+    "kind": "ai",
+    "provider": "anthropic",
+    "model": "anthropic/claude-sonnet-5-5",
+    "prompt_version": "1.1.0-calibrated",
+    "temperature": 1.0,
+    "seed": null,
+    "generated_at": "2026-12-02T13:35:25.391354Z",
+    "input_tokens": 61820,
+    "output_tokens": 15298,
+    "latency_s": 98.29,
+    "md_sha256": "01197597da09bba6641216beccd0eb1e1bf6c0534200f9548c33c69ec9e5da2f",
+    "forced": false,
+    "verdicts_prompt_version": "1.1.0-theory-verdicts"
+  },
+  "content": {
+    "executive_summary": "O artigo analisa a subjetividade de mulheres empreendedoras e os papéis que desempenham, com foco no empreendedorismo feminino em Paranaguá (PR). Parte da ideia de que a subjetividade feminina vai além do sucesso financeiro e envolve a construção de uma identidade que desafia estereótipos de gênero. O texto não formula uma questão de pesquisa explícita. Seus objetivos declarados são analisar como as experiências de vida influenciam a construção dessa subjetividade e identificar e descrever suas dimensões. O referencial aborda o empreendedorismo feminino (motivações, necessidade versus oportunidade, barreiras), a construção da subjetividade (Rey, 2005; Ferreira e Nogueira, 2013) e o contexto familiar, com o conflito trabalho-família (Jonathan; Vilela; Hall; Shelton) e as redes de apoio. A pesquisa é qualitativa, do tipo estudo de caso. Foram entrevistadas três empreendedoras com pelo menos quatro anos de atividade na cidade, selecionadas por proximidade das pesquisadoras e por divulgarem sua jornada em redes sociais. Usou-se entrevista narrativa individual, presencial e gravada, com nomes fictícios. As entrevistas foram transcritas e submetidas à análise narrativa, estruturada em categorias predefinidas: motivação empreendedora, rede de apoio, equilíbrio entre vida pessoal e profissional e perspectiva de futuro. Os achados indicam que duas participantes empreenderam por necessidade e uma por oportunidade, e que as motivações se transformaram em realização pessoal. Houve falta de apoio nas fases iniciais, o que contrasta com a literatura. Maternidade e trabalho geraram sobrecarga e conflito, mitigados por apoio do marido, delegação e colaboradoras. As participantes valorizam a gestão financeira prudente e desejam deixar legado, inspirando outras mulheres e transmitindo os negócios aos filhos. O estudo contribui com evidência qualitativa sobre a subjetividade feminina na literatura brasileira, sem pretensão de generalização, e sugere subsídios a políticas públicas, programas de apoio e instituições financeiras.",
+    "research_question": "O artigo não formula uma questão de pesquisa explícita. O objetivo declarado é analisar como as experiências de vida influenciam a construção da subjetividade das mulheres empreendedoras do litoral paranaense (com foco nos papéis e na construção da subjetividade das empreendedoras de Paranaguá). Nas considerações finais, o objetivo é descrito como identificar e descrever as dimensões da subjetividade das empreendedoras.",
+    "theories": [
+      {
+        "name": "Subjetividade como processo dinâmico de sentidos subjetivos (Rey)",
+        "tradition": "Abordagem da subjetividade na pesquisa qualitativa, citada a partir de Rey (2005; 2009)",
+        "role": "Fundamenta a compreensão da subjetividade das empreendedoras como processo dinâmico, construído a partir de sentidos únicos e de experiências pessoais acumuladas. Também sustenta a ideia de que o sujeito é transformador da subjetividade.",
+        "source_refs": [
+          "p.7/L223-228",
+          "p.20/L693-694"
+        ]
+      },
+      {
+        "name": "Conflito trabalho-família e estratégias de enfrentamento de conflito de papéis",
+        "tradition": "Literatura sobre conflito trabalho-família (Hall, 1972; Shelton, 2006; Jonathan, 2005; Vilela, 2018; Greenhaus e Beutell, 1985)",
+        "role": "Embasa a análise do equilíbrio entre vida pessoal e profissional e das ações que as mulheres podem adotar para atenuar os conflitos. Essas ações são descritas como eliminar, minimizar ou compartilhar os fatores geradores do conflito.",
+        "source_refs": [
+          "p.9/L289-310",
+          "p.23/L780-793"
+        ]
+      },
+      {
+        "name": "Análise narrativa",
+        "tradition": "Abordagem qualitativa de análise de narrativas (Gibbs, 2009; Boje, 2001; Riessman, 2008)",
+        "role": "Orienta a interpretação das histórias de vida das empreendedoras, considerando o contexto social e cultural e os significados atribuídos aos eventos de suas vidas.",
+        "source_refs": [
+          "p.11/L391-395",
+          "p.12/L401-406"
+        ]
+      }
+    ],
+    "theory_verdicts": [
+      {
+        "item_id": "T1",
+        "name": "Empreendedorismo (processo de criação de valor e inovação)",
+        "verdict": "discusses",
+        "source_refs": [
+          "p.4/L147",
+          "p.5/L159",
+          "p.5/L166"
+        ],
+        "quote": "",
+        "note": "Define empreendedorismo como processo de criação de valor e cita Schumpeter, mas o argumento central é a subjetividade e os papéis das mulheres."
+      },
+      {
+        "item_id": "T2",
+        "name": "Subjetividade (sentidos únicos e construção dinâmica)",
+        "verdict": "uses",
+        "source_refs": [
+          "p.7/L223",
+          "p.8/L267",
+          "p.20/L693",
+          "p.25/L833"
+        ],
+        "quote": "",
+        "note": "A subjetividade (Rey) é o construto central do título, do objetivo e da análise."
+      },
+      {
+        "item_id": "T3",
+        "name": "Identidade e estereótipos de gênero",
+        "verdict": "discusses",
+        "source_refs": [
+          "p.7/L229",
+          "p.9/L289",
+          "p.3/L103"
+        ],
+        "quote": "",
+        "note": "Identidade de gênero, expectativas sociais e contexto machista são mobilizados no referencial, mas sem estruturar a análise de forma explícita."
+      },
+      {
+        "item_id": "T4",
+        "name": "Conflito trabalho-família",
+        "verdict": "uses",
+        "source_refs": [
+          "p.8/L273",
+          "p.9/L306",
+          "p.22/L745",
+          "p.23/L780",
+          "p.23/L791"
+        ],
+        "quote": "",
+        "note": "O conflito trabalho-família e as ações de Hall e Shelton estruturam a categoria de equilíbrio e a análise."
+      },
+      {
+        "item_id": "T5",
+        "name": "Empreendedorismo por necessidade vs. por oportunidade",
+        "verdict": "discusses",
+        "source_refs": [
+          "p.6/L195",
+          "p.19/L661",
+          "p.20/L674"
+        ],
+        "quote": "",
+        "note": "A distinção necessidade/oportunidade é usada para classificar as entrevistadas."
+      },
+      {
+        "item_id": "T6",
+        "name": "Rede de apoio e apoio familiar",
+        "verdict": "uses",
+        "source_refs": [
+          "p.9/L299",
+          "p.13/L438",
+          "p.21/L719",
+          "p.21/L732"
+        ],
+        "quote": "",
+        "note": "A rede de apoio é uma categoria de análise e é contrastada com Silva et al. (2016)."
+      },
+      {
+        "item_id": "T7",
+        "name": "Análise narrativa",
+        "verdict": "uses",
+        "source_refs": [
+          "p.11/L374",
+          "p.11/L391",
+          "p.12/L401"
+        ],
+        "quote": "",
+        "note": "Análise narrativa e entrevista narrativa constituem o método central."
+      },
+      {
+        "item_id": "T8",
+        "name": "Estudo de caso qualitativo",
+        "verdict": "discusses",
+        "source_refs": [
+          "p.10/L325",
+          "p.10/L334"
+        ],
+        "quote": "",
+        "note": "O estudo de caso qualitativo é justificado na metodologia, com Creswell, Yin e Michel."
+      },
+      {
+        "item_id": "T9",
+        "name": "Motivações do empreendedorismo feminino",
+        "verdict": "uses",
+        "source_refs": [
+          "p.5/L179",
+          "p.13/L431",
+          "p.20/L678",
+          "p.21/L716"
+        ],
+        "quote": "",
+        "note": "A motivação empreendedora é uma categoria de análise, discutida com Jonathan (2011)."
+      },
+      {
+        "item_id": "T10",
+        "name": "Capital social (Bourdieu/Putnam)",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": "Há rede de apoio, mas sem o construto de capital social."
+      },
+      {
+        "item_id": "T11",
+        "name": "Interseccionalidade (Crenshaw)",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": "Não há menção à interseccionalidade."
+      },
+      {
+        "item_id": "T12",
+        "name": "Effectuation (Sarasvathy)",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": "Não há menção a effectuation."
+      },
+      {
+        "item_id": "T13",
+        "name": "Identidade narrativa / identity work",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": "Há menções a identidade e a narrativas, mas sem o construto de identity work."
+      },
+      {
+        "item_id": "T14",
+        "name": "Isomorfismo institucional",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": "Ausente."
+      },
+      {
+        "item_id": "T15",
+        "name": "Subjetivação foucaultiana / tecnologias do self",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": "Ausente; a subjetividade vem de Rey, não de Foucault."
+      }
+    ],
+    "key_concepts": [
+      {
+        "concept": "Subjetividade feminina no empreendedorismo",
+        "definition": "Formada por sentidos subjetivos associados às trajetórias, ao contexto atual e à cultura em que a atividade se desenvolve. Não envolve apenas o sucesso financeiro, mas também a construção de uma identidade que desafia estereótipos de gênero.",
+        "quote": "Esse campo de estudo está ligado à subjetividade das mulheres empreendedoras, que é formada por sentidos subjetivos associados às suas trajetórias, ao contexto atual e à cultura dentro da qual a atividade é desenvolvida",
+        "source_refs": [
+          "p.3/L100-106"
+        ]
+      },
+      {
+        "concept": "Empreendedorismo feminino",
+        "definition": "Definido pelo SEBRAE como atividade empreendedora liderada por mulheres. No texto, é associado a motivações como independência financeira, autonomia e realização pessoal, e a desafios específicos de natureza histórica e cultural.",
+        "quote": "uma atividade empreendedora liderada por mulheres",
+        "source_refs": [
+          "p.3/L78-83",
+          "p.5/L169-176"
+        ]
+      },
+      {
+        "concept": "Conflito/equilíbrio trabalho-família (vida pessoal e profissional)",
+        "definition": "Tensão decorrente da conciliação de múltiplos papéis (mãe, esposa, gestora) e das responsabilidades familiares e profissionais, intensificada pelas expectativas sociais e pelos papéis de gênero. Corresponde a uma das dimensões de análise do estudo.",
+        "quote": "Equilibrar as responsabilidades pessoais e profissionais é uma constante nos conflitos relacionados entre o trabalho e a família.",
+        "source_refs": [
+          "p.8/L274-283",
+          "p.9/L306-310",
+          "p.13"
+        ]
+      },
+      {
+        "concept": "Rede de apoio",
+        "definition": "Relacionamentos que oferecem suporte emocional, financeiro e prático às empreendedoras. O marido é apontado na literatura como principal apoiador. Constitui uma das dimensões de análise.",
+        "quote": "A rede de apoio inclui relacionamentos que oferecem suporte emocional, financeiro e prático às empreendedoras.",
+        "source_refs": [
+          "p.13/L438-442"
+        ]
+      }
+    ],
+    "methodology": {
+      "study_type": "empírico (qualitativo)",
+      "design": "Estudo de caso qualitativo com três empreendedoras de Paranaguá (PR). Etapas descritas: (1) seleção das participantes, com no mínimo quatro anos de atividade na cidade, por proximidade das pesquisadoras, uso prévio de seus serviços e produtos e divulgação da jornada em redes sociais; (2) entrevistas narrativas individuais, presenciais, no ambiente de trabalho, com áudio gravado mediante consentimento e roteiro de perguntas que coubessem em uma página, voltadas à história de vida e à construção profissional; (3) sigilo, com nomes fictícios para as empreendedoras e suas empresas; (4) transcrição literal, desconsiderando vícios de linguagem e reescrevendo frases pouco compreensíveis com base no contexto; (5) análise narrativa com categorias predefinidas (Quadro 1: motivação empreendedora, rede de apoio, equilíbrio entre vida pessoal e profissional, perspectiva de futuro), identificadas como padrões recorrentes; (6) contraste das narrativas com as definições da literatura (Quadro 2). A maternidade emergiu como experiência comum a algumas participantes, mas não foi incluída no quadro de dimensões por não ser recorrente em todas as entrevistas.",
+      "sample_type": "Intencional/por conveniência: seleção por proximidade das pesquisadoras, uso prévio dos serviços e produtos, divulgação em redes sociais e critério mínimo de quatro anos de atividade",
+      "sample_size": 3,
+      "sector": "Serviços e comércio local em Paranaguá (PR): clínica de estética, loja e ateliê de moda (Floratta) e loja de vestuário feminino (Maya Modas)",
+      "period": "Não informado no artigo (o texto não indica o período de coleta de dados; informa apenas que as participantes têm no mínimo quatro anos de atividade)",
+      "methods": [
+        "Estudo de caso qualitativo",
+        "Entrevista narrativa individual, presencial, com gravação de áudio",
+        "Transcrição literal com ajustes de coesão",
+        "Análise narrativa com categorias predefinidas"
+      ],
+      "analysis_note": "A análise integra a subjetividade das histórias à identificação de padrões a partir de categorias predefinidas. Os autores declaram que a pesquisa não visa generalizar.",
+      "source_refs": [
+        "p.10/L325-363",
+        "p.11/L369-395",
+        "p.12/L407-422",
+        "p.13",
+        "p.27/L951-953"
+      ]
+    },
+    "main_findings": [
+      {
+        "finding": "Geovana e Luísa iniciaram seus negócios por necessidade, motivadas por circunstâncias incertas. Vitória foi a única a empreender por oportunidade, ao usar o seguro-desemprego para abrir a clínica.",
+        "type": "empirical",
+        "quote": "Enquanto Vitória, foi a única que empreendeu por oportunidade, ela aproveitou a saída do seguro-desemprego para abrir uma clínica de estética",
+        "source_refs": [
+          "p.19/L661-663",
+          "p.20/L674-677"
+        ]
+      },
+      {
+        "finding": "As motivações iniciais (independência, nicho escasso, insatisfação com a liderança masculina) corroboram Jonathan (2011). Com o tempo, as motivações se modificaram, e o empreendedorismo passou a representar realização e prazer pessoal.",
+        "type": "empirical",
+        "quote": "suas motivações foram modificadas, tornando o empreendedorismo uma realização e um prazer pessoal",
+        "source_refs": [
+          "p.20/L678-694"
+        ]
+      },
+      {
+        "finding": "As três empreendedoras sentiram falta de apoio nas etapas iniciais. Vitória não teve a aprovação dos pais no início, Geovana relatou ausência de apoio de amigos e familiares, e Luísa contou apenas com marido e sogra. Esses relatos contrastam com Silva, Mainardes e Lasso (2016), que apontam o marido como principal apoiador, seguido de filhos, pais e, por último, amigos.",
+        "type": "empirical",
+        "quote": "as empreendedoras também sentiram a falta de apoio nas etapas iniciais de suas jornadas",
+        "source_refs": [
+          "p.21/L719-735"
+        ]
+      },
+      {
+        "finding": "A maternidade intensificou o conflito entre trabalho e família em Luísa e Geovana, com sobrecarga, sacrifício de momentos com os filhos e filhos levados à loja. No caso de Geovana, houve burnout em 2022/2023 e eventos pessoais adversos em 2024. Os autores relacionam esses resultados à literatura sobre o papel social das mulheres como cuidadoras.",
+        "type": "empirical",
+        "quote": "Essa sobrecarga refletiu diretamente na vida destas duas mães empreendedoras, que enfrentam o desafio de equilibrar suas responsabilidades profissionais e pessoais.",
+        "source_refs": [
+          "p.16/L564-567",
+          "p.22/L741-759",
+          "p.23/L776-779"
+        ]
+      },
+      {
+        "finding": "As participantes adotaram estratégias para atenuar os conflitos, compatíveis com as ações sugeridas por Hall (1972) e Shelton (2006). Luísa divide tarefas com o marido, conta com a sogra e tem colaboradoras. Vitória aprendeu a delegar e planeja reduzir sua carga horária.",
+        "type": "empirical",
+        "quote": "Ela também conta com um quadro de colaboradoras de sua loja, o que lhe permite mais tempo com a família e reduz os conflitos entre trabalho e vida pessoal.",
+        "source_refs": [
+          "p.23/L780-793",
+          "p.14-15"
+        ]
+      },
+      {
+        "finding": "Vitória e Luísa destacam a gestão financeira sólida, destinando os lucros a investimentos e evitando dívidas para impulsionar o crescimento.",
+        "type": "empirical",
+        "quote": "Vitória e Luísa destacam a importância de uma gestão financeira sólida, elas afirmaram que destinam os lucros exclusivamente a investimentos, evitando dívidas e impulsionando o crescimento das empresas.",
+        "source_refs": [
+          "p.24/L813-815"
+        ]
+      },
+      {
+        "finding": "Quanto à perspectiva de futuro, Geovana e Luísa desejam que os filhos deem continuidade aos negócios. Vitória considera missão ensinar e apoiar outras mulheres, buscando ser mentora e exemplo.",
+        "type": "empirical",
+        "quote": "Geovana e Luísa almejam que seus filhos deem sequência aos negócios que construíram.",
+        "source_refs": [
+          "p.24/L819-827",
+          "p.26/L908-920"
+        ]
+      },
+      {
+        "finding": "Com ou sem apoio externo, as empreendedoras buscam motivações internas para seguir em frente, e o suporte externo fortalece a resiliência. Elas demonstraram flexibilidade, inovação e criatividade para superar desafios.",
+        "type": "empirical",
+        "quote": "A pesquisa demonstrou que, com ou sem apoio externo, as empreendedoras buscam motivações internas para seguir em frente, sendo que o suporte externo fortalece a resiliência.",
+        "source_refs": [
+          "p.26/L940-947",
+          "p.27/L947-951"
+        ]
+      }
+    ],
+    "contribution": {
+      "theoretical": "Os autores afirmam que o estudo enriquece as ciências sociais aplicadas ao examinar o impacto das experiências individuais na formação das subjetividades. Aponta ainda uma carência de estudos sobre subjetividade feminina na literatura brasileira. Ao confrontar as narrativas com a literatura, mostra como a identidade de cada empreendedora se forma por meio de suas experiências, sem pretensão de generalização.",
+      "practical": "Segundo os autores, os resultados podem orientar políticas públicas, programas de apoio e práticas de instituições financeiras, além de fortalecer a inclusão de gênero no mercado. Eles destacam a importância do apoio emocional e familiar e da gestão financeira. Sugerem pesquisas futuras sobre empreendedoras mães, em outras regiões e com análises comparativas, incluindo redes de apoio e pandemia."
+    }
+  },
+  "human_review": {
+    "reviewed": false,
+    "reviewer_id": "",
+    "reviewed_at": null,
+    "changes_summary": ""
+  }
+}

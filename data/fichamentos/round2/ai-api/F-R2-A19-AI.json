@@ -1,0 +1,417 @@
+{
+  "schema_version": "1.0.0",
+  "fichamento_id": "F-R2-A19-AI",
+  "article_id": "A19",
+  "round": 2,
+  "source": "ai",
+  "generator": {
+    "kind": "ai",
+    "provider": "anthropic",
+    "model": "anthropic/claude-sonnet-5-5",
+    "prompt_version": "1.1.0-calibrated",
+    "temperature": 1.0,
+    "seed": null,
+    "generated_at": "2026-12-02T14:11:16.818697Z",
+    "input_tokens": 67625,
+    "output_tokens": 15853,
+    "latency_s": 106.97,
+    "md_sha256": "c3bb64140d2b8673b5e88e2787d9e00eaf2aba65c8cacf9d0741455d5578d1cf",
+    "forced": false,
+    "verdicts_prompt_version": "1.1.0-theory-verdicts"
+  },
+  "content": {
+    "executive_summary": "DiMaggio e Powell (1983) partem da pergunta \"O que torna as organizações tão semelhantes?\". Seu ponto de partida é que a teoria organizacional costuma explicar a variação entre organizações, e não a homogeneidade. Retomando a imagem weberiana da \"gaiola de ferro\", os autores sustentam que o motor da racionalização e da burocratização deixou de ser o mercado competitivo e passou a ser o Estado e as profissões. Quando um conjunto de organizações se constitui como campo organizacional, surge um paradoxo: atores racionais, ao tentarem mudar suas organizações, tornam-nas cada vez mais parecidas. O campo é definido como o conjunto de organizações que constitui uma área reconhecida da vida institucional, e seu processo de estruturação tem quatro partes. Os autores distinguem o isomorfismo competitivo (ecologia de populações) do institucional. Este último ocorre por três mecanismos: coercitivo (pressões políticas e problema de legitimidade), mimético (respostas-padrão à incerteza) e normativo (associado à profissionalização). Os autores descrevem a tipologia como analítica, pois os tipos nem sempre são empiricamente distintos. O trabalho é teórico e conceitual, com exemplos extraídos de literatura secundária. Os autores formulam doze hipóteses, seis no nível organizacional (dependência, centralização de recursos, incerteza, ambiguidade de metas, credenciais acadêmicas e participação em associações) e seis no nível do campo, e ressaltam que o teste empírico foge ao escopo do artigo. Na discussão, argumentam que nem a seleção natural nem o controle por elites bastam para explicar a crescente semelhança estrutural. Propõem que a teoria do isomorfismo institucional complementa a ecologia de populações, ao incluir a luta política por poder e legitimidade, e o institucionalismo de Meyer, ao perguntar como surgem os modelos legitimados. A contribuição teórica é deslocar o foco para a homogeneidade e para a gênese dos modelos legitimados. A contribuição prática diz respeito à política pública: quem defende o pluralismo deve considerar o efeito de seus programas sobre a estrutura dos campos como um todo.",
+    "research_question": "O artigo formula uma pergunta de forma explícita: \"What makes organizations so similar?\" (O que torna as organizações tão semelhantes?). O objetivo declarado é explicar a homogeneidade, e não a variação, das formas e práticas organizacionais, identificando os processos isomórficos (coercitivo, mimético e normativo), especificando hipóteses sobre seus preditores e sugerindo implicações para as teorias das organizações e da mudança social.",
+    "theories": [
+      {
+        "name": "Ecologia de populações das organizações",
+        "tradition": "Ecologia organizacional / seleção (Hannan e Freeman; Hawley)",
+        "role": "Teoria de contraste. Os autores a associam ao isomorfismo competitivo, baseado em seleção, competição de mercado e aptidão, e a consideram adequada a campos de competição livre e à adoção inicial de inovações. Defendem que ela precisa ser complementada por uma visão institucional, que incorpore poder político e legitimidade.",
+        "source_refs": [
+          "p.4/L312-334",
+          "p.4/L335-343",
+          "p.5/L371-391",
+          "p.12/L1330-1334"
+        ]
+      },
+      {
+        "name": "Dependência de recursos",
+        "tradition": "Perspectiva de controle externo das organizações (Pfeffer e Salancik; Thompson)",
+        "role": "Fundamenta as hipóteses sobre isomorfismo coercitivo (A-1, A-2 e B-1), segundo as quais a dependência e a centralização de recursos levam as organizações a se parecerem com aquelas de que dependem.",
+        "source_refs": [
+          "p.5/L466-479",
+          "p.9/L939-979",
+          "p.10/L1077-1091"
+        ]
+      },
+      {
+        "name": "Institucionalismo organizacional (mito e cerimônia)",
+        "tradition": "Sociologia institucional (Meyer e Rowan; John Meyer e alunos)",
+        "role": "Base para a ideia de que as estruturas organizacionais refletem regras institucionalizadas e legitimadas pelo Estado e são adotadas ritualmente. Os autores divergem de Meyer e Rowan quanto ao acoplamento frouxo entre práticas externas e comportamento interno. Criticam também o fato de a abordagem não perguntar como os modelos surgem nem a quais interesses servem.",
+        "source_refs": [
+          "p.3/L215-221",
+          "p.5/L480-497",
+          "p.9/L992-1008",
+          "p.12/L1334-1341"
+        ]
+      },
+      {
+        "name": "Burocracia e racionalização weberianas (gaiola de ferro)",
+        "tradition": "Sociologia clássica (Weber)",
+        "role": "Ponto de partida do argumento. Os autores aceitam que a burocratização continua avançando, mas sustentam que suas causas mudaram: do mercado competitivo para o Estado e as profissões.",
+        "source_refs": [
+          "p.2/L32-47",
+          "p.2/L52-117"
+        ]
+      },
+      {
+        "name": "Estruturação (structuration)",
+        "tradition": "Teoria social (Giddens)",
+        "role": "Referência do conceito de estruturação dos campos organizacionais, processo do qual emergem a burocratização e outras formas de homogeneização.",
+        "source_refs": [
+          "p.2/L105-108",
+          "p.3/L185-200"
+        ]
+      }
+    ],
+    "theory_verdicts": [
+      {
+        "item_id": "T1",
+        "name": "Isomorfismo institucional",
+        "verdict": "uses",
+        "source_refs": [
+          "p.2/L027",
+          "p.4/L312",
+          "p.5/L396"
+        ],
+        "quote": "",
+        "note": "Tese central: os três mecanismos de isomorfismo institucional."
+      },
+      {
+        "item_id": "T2",
+        "name": "Campo organizacional e sua estruturação",
+        "verdict": "uses",
+        "source_refs": [
+          "p.3/L165",
+          "p.3/L189",
+          "p.11/L1156"
+        ],
+        "quote": "",
+        "note": "Campo e estruturação definem a unidade de análise e a hipótese B-6."
+      },
+      {
+        "item_id": "T3",
+        "name": "Racionalização e burocracia weberiana (gaiola de ferro)",
+        "verdict": "uses",
+        "source_refs": [
+          "p.2/L032",
+          "p.2/L054",
+          "p.12/L1398"
+        ],
+        "quote": "",
+        "note": "A gaiola de ferro de Weber enquadra o argumento, que revisa as causas da burocratização."
+      },
+      {
+        "item_id": "T4",
+        "name": "Institucionalização como mito e cerimônia",
+        "verdict": "uses",
+        "source_refs": [
+          "p.3/L218",
+          "p.5/L480",
+          "p.12/L1334"
+        ],
+        "quote": "",
+        "note": "Meyer e Rowan: legitimidade, cerimônia e acoplamento frouxo são mobilizados e contrastados."
+      },
+      {
+        "item_id": "T5",
+        "name": "Dependência de recursos",
+        "verdict": "uses",
+        "source_refs": [
+          "p.9/L939",
+          "p.9/L964",
+          "p.10/L1077"
+        ],
+        "quote": "",
+        "note": "Hipóteses A-1, A-2 e B-1 sobre dependência baseiam-se em Pfeffer e Salancik."
+      },
+      {
+        "item_id": "T6",
+        "name": "Profissionalização",
+        "verdict": "uses",
+        "source_refs": [
+          "p.6/L672",
+          "p.7/L675",
+          "p.11/L1148"
+        ],
+        "quote": "",
+        "note": "A profissionalização sustenta o isomorfismo normativo e as hipóteses A-5 e B-5."
+      },
+      {
+        "item_id": "T7",
+        "name": "Ecologia populacional de organizações",
+        "verdict": "uses",
+        "source_refs": [
+          "p.3/L171",
+          "p.4/L326",
+          "p.10/L1000",
+          "p.10/L1020"
+        ],
+        "quote": "",
+        "note": "A ecologia populacional é contraposta ponto a ponto e serve de contraste do argumento."
+      },
+      {
+        "item_id": "T8",
+        "name": "Institucionalismo clássico (infusão de valor)",
+        "verdict": "discusses",
+        "source_refs": [
+          "p.3/L212"
+        ],
+        "quote": "",
+        "note": "A citação de Selznick sobre infusão de valor é usada para explicar a institucionalização das práticas."
+      },
+      {
+        "item_id": "T9",
+        "name": "Racionalidade limitada e teoria comportamental da firma",
+        "verdict": "discusses",
+        "source_refs": [
+          "p.6/L550",
+          "p.6/L562",
+          "p.11/L1207"
+        ],
+        "quote": "",
+        "note": "Busca problemística e racionalidade limitada são mobilizadas no mecanismo mimético e no contraste com o macrossocial."
+      },
+      {
+        "item_id": "T10",
+        "name": "Seleção natural e imitação evolutiva",
+        "verdict": "discusses",
+        "source_refs": [
+          "p.6/L574",
+          "p.12/L1246",
+          "p.12/L1264"
+        ],
+        "quote": "",
+        "note": "Alchian sobre inovação por imitação e Nelson e Winter são discutidos; a seleção natural é debatida e rejeitada como insuficiente."
+      },
+      {
+        "item_id": "T11",
+        "name": "Teorias macrossociais (funcionalismo e marxismo)",
+        "verdict": "uses",
+        "source_refs": [
+          "p.11/L1196",
+          "p.11/L1225",
+          "p.12/L1268"
+        ],
+        "quote": "",
+        "note": "O paradoxo macrossocial funcionalista/marxista versus organizações estrutura a seção de implicações."
+      },
+      {
+        "item_id": "T12",
+        "name": "Poder como definição de premissas e intervenção crítica",
+        "verdict": "discusses",
+        "source_refs": [
+          "p.12/L1346",
+          "p.12/L1352",
+          "p.12/L1356"
+        ],
+        "quote": "",
+        "note": "A visão bifocal do poder é desenvolvida como implicação, mas não estrutura as hipóteses."
+      },
+      {
+        "item_id": "T13",
+        "name": "Modelos de limiar e comportamento coletivo",
+        "verdict": "discusses",
+        "source_refs": [
+          "p.11/L1119"
+        ],
+        "quote": "",
+        "note": "A hipótese B-3 invoca o limiar e o ponto de inflexão com base em Granovetter."
+      },
+      {
+        "item_id": "T14",
+        "name": "Teoria da contingência estrutural",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T15",
+        "name": "Teoria dos stakeholders",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T16",
+        "name": "Teoria ator-rede / sociologia da tradução",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T17",
+        "name": "Teoria da agência",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      }
+    ],
+    "key_concepts": [
+      {
+        "concept": "Campo organizacional",
+        "definition": "Conjunto de organizações que, em agregado, constitui uma área reconhecida da vida institucional: fornecedores-chave, consumidores de recursos e produtos, agências reguladoras e outras organizações que produzem serviços ou produtos semelhantes. Dirige a atenção à totalidade dos atores relevantes, e não apenas aos concorrentes ou às redes que de fato interagem.",
+        "quote": "By organizational field,-we mean those organizations that, in the aggregate, constitute a recognized area of institutional life: key suppliers, resource and product consumers, regulatory agencies, and other organizations that produce similar services or products.",
+        "source_refs": [
+          "p.3"
+        ]
+      },
+      {
+        "concept": "Isomorfismo institucional",
+        "definition": "Processo de homogeneização, derivado de Hawley, que força uma unidade de uma população a se assemelhar às demais que enfrentam as mesmas condições ambientais. Os autores o distinguem do isomorfismo competitivo (mercado, nicho, aptidão) e o associam à luta por poder político e legitimidade institucional.",
+        "quote": "The concept that best captures the process of homogenization is isomorphism.",
+        "source_refs": [
+          "p.4",
+          "p.5"
+        ]
+      },
+      {
+        "concept": "Mecanismos coercitivo, mimético e normativo",
+        "definition": "Tipologia analítica de três mecanismos do isomorfismo institucional: coercitivo (influência política e problema de legitimidade), mimético (respostas-padrão à incerteza) e normativo (associado à profissionalização). Os tipos nem sempre são empiricamente distintos, embora derivem de condições diferentes.",
+        "quote": "1) coercive isomorphism that stems from political influence and the problem of legitimacy; 2) mimetic isomorphism resulting from standard responses to uncertainty; and 3) normative isomorphism, associated with professionalization.",
+        "source_refs": [
+          "p.5"
+        ]
+      },
+      {
+        "concept": "Estruturação de um campo organizacional",
+        "definition": "Processo de definição institucional dos campos, composto de quatro partes: aumento da interação entre as organizações, surgimento de estruturas interorganizacionais de dominação e padrões de coalizão, aumento da carga de informação e desenvolvimento de consciência mútua de participação em um empreendimento comum.",
+        "quote": "The process of institutional definition, or \"structuration,\" consists of four parts:",
+        "source_refs": [
+          "p.3"
+        ]
+      }
+    ],
+    "methodology": {
+      "study_type": "teórico",
+      "design": "Ensaio teórico-conceitual sem coleta de dados primários. Os autores constroem o argumento de que o isomorfismo institucional explica a homogeneização dos campos. Propõem uma tipologia analítica de três mecanismos, ilustrada com exemplos de literatura secundária (publicação de livros, educação jurídica, hospitais, escolas, rádio, reforma do serviço civil, entre outros). Formulam então doze hipóteses (seis no nível organizacional e seis no nível do campo) e discutem implicações para a teoria social e para a política pública. O artigo afirma expressamente que um teste empírico das hipóteses está além de seu escopo. Não há N claro.",
+      "sample_type": "Não se aplica: estudo teórico, sem amostra própria. Os exemplos vêm de estudos e fontes de terceiros.",
+      "sample_size": null,
+      "sector": "Não delimitado a um setor. Os exemplos abrangem vários campos organizacionais, como edição de livros, educação jurídica, hospitais, escolas públicas, rádio, televisão pública, artes e governo.",
+      "period": "Não se aplica: não há coleta de dados. Os exemplos históricos citados vão do final do século XIX à época da publicação (1983).",
+      "methods": [
+        "Revisão e crítica da literatura organizacional (ecologia de populações, institucionalismo, dependência de recursos) e da teoria social macro (funcionalista e marxista)",
+        "Construção de uma tipologia analítica dos mecanismos de isomorfismo institucional: coercitivo, mimético e normativo",
+        "Ilustração por casos e estudos de terceiros",
+        "Formulação de doze hipóteses (A-1 a A-6 no nível organizacional; B-1 a B-6 no nível do campo), com indicações de possíveis medidas, como desvio padrão de indicadores, razões de concentração, estudos reputacionais e dados de rede",
+        "Discussão das implicações para a teoria social e para a política pública"
+      ],
+      "analysis_note": "Não há análise de dados. Os autores indicam que as hipóteses poderiam ser testadas com dados sobre características das organizações de um campo, em corte transversal ou, de preferência, ao longo do tempo, e que a homogeneização seria indicada por menor variação nos indicadores. Apontam também que não discutiram não linearidades e efeitos-teto, nem a questão dos indicadores de homogeneidade.",
+      "source_refs": [
+        "p.5/L406-416",
+        "p.9/L910-927",
+        "p.10/L1060-1076",
+        "p.11/L1170-1194"
+      ]
+    },
+    "main_findings": [
+      {
+        "finding": "Os autores propõem que o motor da racionalização e da burocratização se deslocou do mercado competitivo para o Estado e as profissões.",
+        "type": "proposition",
+        "quote": "We contend that the engine of rationalization and bureaucratization has moved from the competitive marketplace to the state and the professions.",
+        "source_refs": [
+          "p.2/L23-25"
+        ]
+      },
+      {
+        "finding": "Uma vez estruturado o campo, surge um paradoxo: atores racionais, ao tentarem mudar suas organizações, acabam tornando-as mais semelhantes, e a mudança estrutural pode ocorrer sem tornar as organizações mais eficientes.",
+        "type": "proposition",
+        "quote": "rational actors make their organizations increasingly similar as they try to change them.",
+        "source_refs": [
+          "p.2/L25-27",
+          "p.2/L98-105"
+        ]
+      },
+      {
+        "finding": "O isomorfismo institucional ocorre por três mecanismos, cada um com antecedentes próprios: coercitivo, mimético e normativo. A tipologia é analítica, pois os tipos se misturam empiricamente.",
+        "type": "model",
+        "quote": "This typology is an analytic one: the types are not always empirically distinct.",
+        "source_refs": [
+          "p.5/L398-416"
+        ]
+      },
+      {
+        "finding": "Ao se difundir, uma inovação atinge um limiar a partir do qual sua adoção confere legitimidade em vez de melhorar o desempenho. Os autores citam evidências de outros estudos, como a adoção da reforma do serviço civil (Zucker e Tolbert), em que a adoção tardia deixa de ser prevista por características das cidades.",
+        "type": "empirical",
+        "quote": "As an innovation spreads, a threshold is reached beyond which adoption provides legitimacy rather than improves performance (Meyer and Rowan, 1977).",
+        "source_refs": [
+          "p.3/L217-221",
+          "p.4/L253-264"
+        ]
+      },
+      {
+        "finding": "Os processos isomórficos institucionais podem avançar sem evidência de que aumentem a eficiência interna. Quando a efetividade aumenta, é frequentemente porque as organizações são recompensadas por se assemelharem às outras do campo.",
+        "type": "proposition",
+        "quote": "each of the institutional isomorphic processes can be expected to proceed in the absence of evidence that they increase internal organizational efficiency.",
+        "source_refs": [
+          "p.8/L856-870",
+          "p.9/L871-873"
+        ]
+      },
+      {
+        "finding": "Nível organizacional: a dependência de outra organização (A-1) e a centralização do suprimento de recursos (A-2) ampliam a semelhança com as organizações de que se depende. A incerteza entre meios e fins (A-3) e a ambiguidade de metas (A-4) aumentam a imitação de organizações percebidas como bem-sucedidas. O recurso a credenciais acadêmicas e a participação em associações profissionais aumentam a semelhança com o campo (as duas hipóteses aparecem numeradas como A-5 no texto).",
+        "type": "proposition",
+        "quote": "Hypothesis A-1: The greater the dependence of an organization on another organization, the more similar it will become to that organization in structure, climate, and behavioral focus.",
+        "source_refs": [
+          "p.9/L939-979",
+          "p.9/L983-986",
+          "p.10/L1009-1012",
+          "p.10/L1037-1051"
+        ]
+      },
+      {
+        "finding": "Nível do campo: maior dependência de uma única fonte de recursos (B-1), maior transação com o Estado (B-2), menos modelos alternativos visíveis (B-3), maior incerteza tecnológica ou ambiguidade de metas (B-4), maior profissionalização (B-5) e maior estruturação (B-6) elevam o grau ou a velocidade do isomorfismo. Há uma ressalva sobre B-3: o próprio texto diz que suas previsões são menos específicas e exigem refinamento.",
+        "type": "proposition",
+        "quote": "Hypothesis B-1: The greater the extent to which an organizational field is dependent upon a single (or several similar) source of support for vital resources, the higher the level of isomorphism.",
+        "source_refs": [
+          "p.10/L1077-1081",
+          "p.10/L1092-1095",
+          "p.10/L1112-1115",
+          "p.11/L1126-1128",
+          "p.11/L1148-1150",
+          "p.11/L1156-1158"
+        ]
+      },
+      {
+        "finding": "Nem a seleção natural nem o controle por elites bastam para explicar o grau de semelhança estrutural das organizações. Os autores não rejeitam os dois argumentos, mas defendem que a teoria do isomorfismo institucional ajuda a explicar a homogeneização, o poder das elites e a irracionalidade e a falta de inovação comuns na vida organizacional.",
+        "type": "proposition",
+        "quote": "But we contend that neither of these processes is sufficient to explain the extent to which organizations have become structurally more similar.",
+        "source_refs": [
+          "p.12/L1310-1329"
+        ]
+      },
+      {
+        "finding": "Para a política pública, quem valoriza o pluralismo deve buscar formas de coordenação intersetorial que estimulem a diversificação, considerando o impacto dos programas sobre a estrutura dos campos organizacionais como um todo.",
+        "type": "proposition",
+        "quote": "Policy makers concerned with pluralism should consider the impact of their programs on the structure of organizational fields as a whole, and not simply on the programs of individual organizations.",
+        "source_refs": [
+          "p.13/L1370-1386"
+        ]
+      }
+    ],
+    "contribution": {
+      "theoretical": "Desloca o foco da explicação da variação para a explicação da homogeneidade organizacional e propõe o campo organizacional como unidade de análise. Apresenta a tipologia do isomorfismo institucional (coercitivo, mimético, normativo) e doze hipóteses testáveis. Complementa a ecologia de populações ao incluir a luta política por poder e legitimidade. Complementa o institucionalismo de Meyer ao perguntar como os modelos legitimados surgem e a quais interesses servem. Oferece ainda uma alternativa às explicações funcionalistas e de controle por elites.",
+      "practical": "Para formuladores de política pública, o artigo propõe compreender como os campos se homogeneízam. Essa compreensão evitaria confundir o desaparecimento de uma forma organizacional com seu fracasso substantivo. O artigo recomenda também avaliar o impacto dos programas sobre a estrutura dos campos como um todo e buscar formas de coordenação intersetorial que favoreçam a diversificação. O texto não traz recomendações gerenciais explícitas além dessas."
+    }
+  },
+  "human_review": {
+    "reviewed": false,
+    "reviewer_id": "",
+    "reviewed_at": null,
+    "changes_summary": ""
+  }
+}

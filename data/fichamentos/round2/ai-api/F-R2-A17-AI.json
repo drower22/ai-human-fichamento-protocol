@@ -1,0 +1,386 @@
+{
+  "schema_version": "1.0.0",
+  "fichamento_id": "F-R2-A17-AI",
+  "article_id": "A17",
+  "round": 2,
+  "source": "ai",
+  "generator": {
+    "kind": "ai",
+    "provider": "anthropic",
+    "model": "anthropic/claude-sonnet-5-5",
+    "prompt_version": "1.1.0-calibrated",
+    "temperature": 1.0,
+    "seed": null,
+    "generated_at": "2026-12-02T14:09:29.845268Z",
+    "input_tokens": 41364,
+    "output_tokens": 8085,
+    "latency_s": 54.45,
+    "md_sha256": "09d2d28130f14c276103125bfa3e9cb4d67a8fe944c1a33c88c23a04baa81bbc",
+    "forced": false,
+    "verdicts_prompt_version": "1.1.0-theory-verdicts"
+  },
+  "content": {
+    "executive_summary": "O artigo analisa, a partir da perspectiva da estratégia como prática social (SAP), como ocorreu o processo de sensegiving nas narrativas da Samarco após o rompimento da barragem de Fundão, em 5 de novembro de 2015. As autoras partem da ideia de que o desastre desfez a licença social da empresa e a deixou inoperante. Com isso, seu strategizing perdeu o lastro operacional e passou a se concentrar em um exercício discursivo de sensegiving. Argumenta-se que, nesse contexto, a narrativa é uma prática estratégica performativa, ligada ao esforço de legitimação social. O referencial articula SAP (práxis, prática, strategizing), sensemaking e sensegiving (Weick; Gioia e Chittipeddi; Maitlis e Lawrence), perspectiva narrativa (Fisher; Vaara, Sonenshein e Boje) e legitimação (Vaara e Monin; Luckmann). A pesquisa é qualitativa e usa dados secundários, coletados de 5/11/2015 a agosto/2017: 307 arquivos no site da Samarco, 297 no site da Fundação Renova e 52 vídeos no YouTube. Uma análise de conteúdo no Atlas.ti, com leitura flutuante, levou à inferência de seis momentos narrativos. Seis narrativas emblemáticas foram então analisadas com a abordagem interacional narrativa de Shuman (2012). Os momentos são: transparência e comprometimento; discurso responsivo ('Nós estamos agindo'); renascimento com a Fundação Renova; discurso defensivo ('Ainda há muito a ser feito'); impactos econômicos da paralisação; e 'Queremos voltar a operar'. Compõe-se uma grande narrativa que posiciona a Samarco como herói e vítima de uma injustiça e orienta o sentido para a volta das operações. Observam-se ainda a ausência de espaço para o sensemaking de outros atores, a atribuição de culpa a terceiros e o uso do termo 'acidente'. Como contribuições teóricas, as autoras apontam o sensegiving como prática proeminente no strategizing de organizações em crise, a abertura da estratégia sob pressão e a discussão ético-moral da práxis. Há ainda uma contribuição metodológica: o uso de narrativas para apreender sensegiving e performatividade.",
+    "research_question": "O artigo não formula uma questão de pesquisa explícita. O objetivo declarado é 'analisar como ocorreu o processo de sensegiving nas narrativas da Samarco como uma prática estratégica após o rompimento na barragem de Fundão'.",
+    "theories": [
+      {
+        "name": "Estratégia como prática social (Strategy as Practice – SAP)",
+        "tradition": "Estudos de estratégia / perspectiva da prática social",
+        "role": "Perspectiva central do estudo. Entende a estratégia como realização humana socialmente imersa, com praticantes internos e externos, e opera com os conceitos de práxis, prática e strategizing.",
+        "source_refs": [
+          "p.2/L54-58",
+          "p.4/L147-169",
+          "p.5/L188-195"
+        ]
+      },
+      {
+        "name": "Sensemaking e sensegiving",
+        "tradition": "Estudos organizacionais / construção de sentido",
+        "role": "Sustenta o argumento de que, em momentos de ruptura, a organização busca influenciar o sentido atribuído à sua estratégia. O sensegiving é o foco analítico do artigo.",
+        "source_refs": [
+          "p.6/L234-277",
+          "p.3/L97-106"
+        ]
+      },
+      {
+        "name": "Perspectiva narrativa (virada narrativa; homo narrans)",
+        "tradition": "Estudos organizacionais / análise narrativa",
+        "role": "Fundamenta a escolha das narrativas como forma de apreender o sensegiving, com base em Fisher (homo narrans) e nas seis características das narrativas organizacionais de Vaara, Sonenshein e Boje (2016). Atribui às narrativas um papel performativo.",
+        "source_refs": [
+          "p.3/L127-135",
+          "p.7/L296-334"
+        ]
+      },
+      {
+        "name": "Legitimação discursiva",
+        "tradition": "Sociologia / estudos organizacionais",
+        "role": "Explica por que a estratégia pós-desastre depende de um 'senso de adequação socialmente construído', reconhecido pela sociedade, e não apenas decidido pela organização.",
+        "source_refs": [
+          "p.3/L112-126",
+          "p.17/L777-778"
+        ]
+      },
+      {
+        "name": "Construção social da realidade / intersubjetividade",
+        "tradition": "Sociologia do conhecimento (Berger e Luckmann)",
+        "role": "Sustenta a visão da estratégia como construção intersubjetiva, em que a linguagem permite a negociação de significados.",
+        "source_refs": [
+          "p.5/L188-195"
+        ]
+      }
+    ],
+    "theory_verdicts": [
+      {
+        "item_id": "T1",
+        "name": "Estratégia como prática social (strategy-as-practice, SAP)",
+        "verdict": "uses",
+        "source_refs": [
+          "p.2/L054",
+          "p.3/L107",
+          "p.4/L147",
+          "p.5/L208"
+        ],
+        "quote": "",
+        "note": "A SAP é o enquadramento central do artigo."
+      },
+      {
+        "item_id": "T2",
+        "name": "Strategizing",
+        "verdict": "uses",
+        "source_refs": [
+          "p.4/L161",
+          "p.11/L533",
+          "p.11/L535",
+          "p.19/L879"
+        ],
+        "quote": "",
+        "note": "O argumento central é o sensegiving como prática inerente ao strategizing."
+      },
+      {
+        "item_id": "T3",
+        "name": "Sensegiving",
+        "verdict": "uses",
+        "source_refs": [
+          "p.1/L021",
+          "p.6/L244",
+          "p.11/L516",
+          "p.19/L879"
+        ],
+        "quote": "",
+        "note": "Sensegiving é o construto analítico principal."
+      },
+      {
+        "item_id": "T4",
+        "name": "Sensemaking",
+        "verdict": "discusses",
+        "source_refs": [
+          "p.6/L236",
+          "p.6/L239",
+          "p.6/L271",
+          "p.19/L869"
+        ],
+        "quote": "",
+        "note": "O sensemaking é conceituado com Weick e usado para contraste, mas o foco empírico é o sensegiving."
+      },
+      {
+        "item_id": "T5",
+        "name": "Narrativas organizacionais (virada narrativa)",
+        "verdict": "uses",
+        "source_refs": [
+          "p.5/L204",
+          "p.7/L297",
+          "p.9/L386",
+          "p.19/L884"
+        ],
+        "quote": "",
+        "note": "A abordagem narrativa estrutura a análise, com as seis características de Vaara et al. e o método de Shuman."
+      },
+      {
+        "item_id": "T6",
+        "name": "Legitimação discursiva / legitimidade organizacional",
+        "verdict": "uses",
+        "source_refs": [
+          "p.3/L112",
+          "p.3/L119",
+          "p.5/L222",
+          "p.19/L883"
+        ],
+        "quote": "",
+        "note": "A legitimação discursiva (Vaara & Monin, Luckmann) sustenta o argumento e a análise."
+      },
+      {
+        "item_id": "T7",
+        "name": "Open strategy (estratégia aberta)",
+        "verdict": "discusses",
+        "source_refs": [
+          "p.11/L514",
+          "p.11/L519",
+          "p.19/L892"
+        ],
+        "quote": "",
+        "note": "Hautz et al. são mobilizados para a abertura da estratégia, com transparência e inclusão, como segunda contribuição teórica."
+      },
+      {
+        "item_id": "T8",
+        "name": "Teorias da prática social",
+        "verdict": "discusses",
+        "source_refs": [
+          "p.4/L150",
+          "p.4/L153",
+          "p.4/L173"
+        ],
+        "quote": "",
+        "note": "Reckwitz, Giddens, Bourdieu, Schatzki e De Certeau são mobilizados para definir prática e práxis, sem estruturar a análise."
+      },
+      {
+        "item_id": "T9",
+        "name": "Dimensão ético-moral da estratégia (ética das virtudes, práxis)",
+        "verdict": "discusses",
+        "source_refs": [
+          "p.3/L093",
+          "p.5/L186",
+          "p.20/L903",
+          "p.20/L913"
+        ],
+        "quote": "",
+        "note": "A proposta de Tsoukas fundamenta a terceira contribuição teórica, mas não estrutura a análise empírica."
+      },
+      {
+        "item_id": "T10",
+        "name": "Homo narrans (paradigma narrativo)",
+        "verdict": "discusses",
+        "source_refs": [
+          "p.3/L127",
+          "p.3/L130",
+          "p.19/L887"
+        ],
+        "quote": "",
+        "note": "A metáfora do homo narrans de Fisher é explicada e retomada na conclusão como suporte da perspectiva narrativa."
+      },
+      {
+        "item_id": "T11",
+        "name": "Licença social para operar (social license to operate)",
+        "verdict": "discusses",
+        "source_refs": [
+          "p.2/L063",
+          "p.2/L076",
+          "p.2/L085",
+          "p.11/L535"
+        ],
+        "quote": "",
+        "note": "A licença social é definida em nota e usada como condição: sua perda explica por que o strategizing perde o lastro operacional."
+      },
+      {
+        "item_id": "T12",
+        "name": "Teoria dos stakeholders",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": "'Stakeholders' aparece apenas como palavra, sem a teoria."
+      },
+      {
+        "item_id": "T13",
+        "name": "Isomorfismo institucional",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T14",
+        "name": "Teoria do reparo de imagem (image repair)",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": "Valdebenito (2013) é citado de passagem, sem mobilizar a tipologia."
+      }
+    ],
+    "key_concepts": [
+      {
+        "concept": "Strategizing",
+        "definition": "Processo recursivo entre práticas e práxis, realizado por múltiplos praticantes, que compreende ações, interações e negociações de sentido. No caso estudado, o strategizing da Samarco perde o lastro operacional e se concentra em um exercício discursivo de sensegiving.",
+        "quote": "o strategizing comporta todas as ações, interações e negociações de sentido a partir das quais as práticas organizacionais se estabelecem",
+        "source_refs": [
+          "p.11"
+        ]
+      },
+      {
+        "concept": "Sensegiving",
+        "definition": "Processo de influência sobre a construção de significados do outro, em direção a uma redefinição preferível da realidade organizacional. É tratado como prática estratégica, desencadeada por rupturas e mudanças.",
+        "quote": "processo de influência sobre a construção de significados (sensemaking) do outro em direção a uma redefinição preferível da realidade organizacional",
+        "source_refs": [
+          "p.6"
+        ]
+      },
+      {
+        "concept": "Narrativas organizacionais (performatividade)",
+        "definition": "Construções discursivas temporais que servem de meio para o sensemaking e o sensegiving. Têm papel performativo, pois não apenas descrevem: 'agem' em favor de um curso de ação e de estabilidade ou mudança.",
+        "quote": "construções discursivas temporais que promovem um meio para o sensemaking e o sensegiving individual",
+        "source_refs": [
+          "p.5",
+          "p.9"
+        ]
+      },
+      {
+        "concept": "Legitimidade e licença social",
+        "definition": "A legitimidade é entendida como um senso de adequação socialmente construído. A licença social é a aprovação da comunidade local para que a empresa opere, de natureza cultural-cognitiva. Sua perda após o rompimento torna a estratégia da Samarco objeto de legitimação social.",
+        "quote": "senso de adequação socialmente construído",
+        "source_refs": [
+          "p.2",
+          "p.3"
+        ]
+      }
+    ],
+    "methodology": {
+      "study_type": "empírico (qualitativo)",
+      "design": "Pesquisa qualitativa baseada em dados secundários, com nível de análise organizacional e unidade de análise as narrativas organizacionais. Etapas descritas no texto: (1) coleta dos dados divulgados pela Samarco e pela Fundação Renova de 5/11/2015 a agosto/2017; (2) análise de conteúdo, com leitura flutuante, no Atlas.ti, extraindo tipo do documento, tema geral e mensagem geral; (3) construção de uma linha do tempo dos direcionamentos de conteúdo, em que se observou mudança significativa de temas a cada três ou quatro meses; (4) inferência de seis momentos narrativos; (5) seleção das narrativas mais emblemáticas de cada momento; (6) análise narrativa pela abordagem interacional de Shuman (2012), seguindo a estrutura do Quadro 2, em ordem cronológica; (7) reconstrução, pelas autoras, de uma 'grande narrativa'. Não se informa um N único de participantes: são documentos de três fontes, e a análise aprofundada recai sobre seis narrativas.",
+      "sample_type": "Documentos e vídeos públicos (dados secundários) disponíveis nos sites da Samarco e da Fundação Renova e no canal do YouTube Samarco Mineração. A seleção das seis narrativas analisadas em profundidade seguiu o critério de serem as mais emblemáticas dos momentos narrativos.",
+      "sample_size": null,
+      "sector": "Mineração (Samarco; rompimento da barragem de Fundão, Mariana/MG)",
+      "period": "5 de novembro de 2015 a agosto de 2017 (período de coleta)",
+      "methods": [
+        "Coleta de dados secundários: site da Samarco (307 arquivos, 893 págs.), site da Fundação Renova (297 arquivos, 647 págs.) e canal do YouTube (52 vídeos, 191 min)",
+        "Análise de conteúdo (Saldaña, 2011) com apoio do Atlas.ti e leitura flutuante",
+        "Construção de linha do tempo e inferência de seis momentos narrativos",
+        "Análise narrativa pela abordagem interacional narrativa de Shuman (2012), com os pontos tellability, propriedade e posicionamento, pronome pessoal e formato de texto, intertextualidade e narrativa dialógica, categoria social-política e mote narrativo",
+        "Análise cronológica das narrativas e reconstrução da grande narrativa"
+      ],
+      "analysis_note": "O texto reconhece que a própria pesquisa constitui uma versão, isto é, uma narrativa sobre os dados secundários analisados. Os autores destacam o caminho metodológico, que usa os momentos narrativos para identificar a performatividade, como parte das contribuições do trabalho.",
+      "source_refs": [
+        "p.1",
+        "p.4/L138-142",
+        "p.8/L335-372",
+        "p.9/L380-437",
+        "p.10/L449-452"
+      ]
+    },
+    "main_findings": [
+      {
+        "finding": "A análise de conteúdo permitiu inferir seis momentos narrativos que compõem uma estratégia discursiva pós-rompimento, orientada ao slogan 'fazer o que tem que ser feito' e à retomada das operações: (1) transparência e comprometimento; (2) discurso responsivo ('Nós estamos agindo'); (3) renascimento com a Fundação Renova; (4) discurso defensivo ('Ainda há muito a ser feito'); (5) impactos econômicos da paralisação; (6) 'Queremos voltar a operar'.",
+        "type": "empirical",
+        "quote": "infere-se a construção de uma narrativa baseada em seis momentos",
+        "source_refs": [
+          "p.10",
+          "p.11"
+        ]
+      },
+      {
+        "finding": "No primeiro momento, o desastre é chamado de 'acidente' pelos CEOs da Vale e da BHP, o que suaviza o evento. A narrativa não traz informações concretas sobre o ocorrido, o que, segundo as autoras, omite a responsabilidade da empresa e dos acionistas.",
+        "type": "empirical",
+        "quote": "Veja que o desastre corporativo é caracterizado como um “acidente”, o que remete a uma influência de sentido que busca suavizar o que aconteceu.",
+        "source_refs": [
+          "p.12",
+          "p.13"
+        ]
+      },
+      {
+        "finding": "Com o rompimento, o strategizing da Samarco perde o lastro operacional e passa a concentrar um exercício discursivo de sensegiving. A estratégia se torna um assunto 'aberto', discutido pela sociedade e por órgãos de controle.",
+        "type": "empirical",
+        "quote": "seu strategizing perde seu lastro operacional e sua atividade estratégica concentra um exercício discursivo de sensegiving",
+        "source_refs": [
+          "p.11"
+        ]
+      },
+      {
+        "finding": "No quinto momento, a empresa destaca o impacto econômico da própria inoperação, com a estimativa de cerca de 20 mil empregos em risco. Dá voz a um estudo de consultoria, de modo que a culpa recairia sobre quem impede a volta das operações.",
+        "type": "empirical",
+        "quote": "a culpa – caso as demissões sejam concretizadas – recai em quem ou no que não permitiu que a empresa voltasse a operar",
+        "source_refs": [
+          "p.16",
+          "p.17"
+        ]
+      },
+      {
+        "finding": "A grande narrativa posiciona a Samarco como herói e vítima de uma injustiça, indispensável ao desenvolvimento local, regional e nacional. Sugere que não há outra saída senão permitir a retomada das operações.",
+        "type": "empirical",
+        "quote": "Toda a construção dessa narrativa posiciona a Samarco como herói e vítima de uma injustiça",
+        "source_refs": [
+          "p.19"
+        ]
+      },
+      {
+        "finding": "Apesar da negociação de vozes entre Vale/BHP, Samarco, Fundação Renova e novamente Samarco, não há espaço para o sensemaking de outros atores. As publicações respondem a questionamentos que não são explicitados e só expõem a versão da empresa.",
+        "type": "empirical",
+        "quote": "fica explícita a ausência de um espaço para sensemaking",
+        "source_refs": [
+          "p.19"
+        ]
+      },
+      {
+        "finding": "As narrativas atuam de forma performativa: infundem sentido às ações da empresa e buscam legitimá-las. As autoras apontam como indício o endosso do enredo em comentários de pessoas que acompanham as notícias, em reportagens de mídia e em depoimentos que desejam a volta da operação.",
+        "type": "empirical",
+        "quote": "A performatividade dessas narrativas se faz ver ainda à medida que o enredo dessas narrativas é endossado em comentários elaborados por pessoas que acompanham a notícia",
+        "source_refs": [
+          "p.11"
+        ]
+      },
+      {
+        "finding": "Proposição teórica: o sensegiving é uma prática estratégica proeminente no strategizing de organizações em crise, e as narrativas funcionam como recurso performativo de estabilidade e mudança.",
+        "type": "proposition",
+        "quote": "o sensegiving se constitui como uma prática estratégica proeminente no strategizing de organizações em crise",
+        "source_refs": [
+          "p.19"
+        ]
+      },
+      {
+        "finding": "Proposição teórica: em crises, as organizações são pressionadas a abrir a estratégia. O grau de transparência e inclusão parece ser proporcional ao tamanho da crise, desastre ou necessidade reputacional.",
+        "type": "proposition",
+        "quote": "O grau de transparência e inclusão necessário nesse processo de abertura parece ser proporcional ao tamanho da crise, desastre ou necessidade reputacional.",
+        "source_refs": [
+          "p.19",
+          "p.20"
+        ]
+      }
+    ],
+    "contribution": {
+      "theoretical": "As autoras apontam três contribuições teóricas: (1) o sensegiving como prática estratégica proeminente no strategizing de organizações em crise, com as narrativas como recurso performativo de estabilidade e mudança; (2) a evidência de que, em crises, a estratégia é pressionada a se abrir (open strategy) e fica mais socialmente imersa, com graus de transparência e inclusão que parecem proporcionais ao tamanho da crise; (3) o diálogo com Tsoukas, Seidl e Whittington e Vaara e Whittington sobre a dimensão ético-moral da práxis. Propõem tratar a práxis como realizada por seres reflexivos e capazes de agir eticamente. Apontam ainda uma contribuição metodológica: o uso de momentos narrativos para apreender o sensegiving e a performatividade sob a SAP.",
+      "practical": "O artigo não formula contribuições práticas explícitas para gestores. Em suas considerações finais, indica a implicação de que gestores não possam mais ser apresentados como pessoas sem rosto e sem responsabilidade, escondidos atrás de processos, regras e hierarquias."
+    }
+  },
+  "human_review": {
+    "reviewed": false,
+    "reviewer_id": "",
+    "reviewed_at": null,
+    "changes_summary": ""
+  }
+}

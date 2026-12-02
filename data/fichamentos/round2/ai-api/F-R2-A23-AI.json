@@ -1,0 +1,317 @@
+{
+  "schema_version": "1.0.0",
+  "fichamento_id": "F-R2-A23-AI",
+  "article_id": "A23",
+  "round": 2,
+  "source": "ai",
+  "generator": {
+    "kind": "ai",
+    "provider": "anthropic",
+    "model": "anthropic/claude-sonnet-5-5",
+    "prompt_version": "1.1.0-calibrated",
+    "temperature": 1.0,
+    "seed": null,
+    "generated_at": "2026-12-02T14:14:38.554004Z",
+    "input_tokens": 29150,
+    "output_tokens": 15040,
+    "latency_s": 100.66,
+    "md_sha256": "df2c678accba46df7fa1808a34089118d605b77fd1992a65a6d6c252be7fe9d4",
+    "forced": false,
+    "verdicts_prompt_version": "1.1.0-theory-verdicts"
+  },
+  "content": {
+    "executive_summary": "O artigo parte da constatação de que pode haver um descompasso entre as iniciativas de Diversidade, Equidade e Inclusão (DEI) adotadas pelas organizações e a percepção que os funcionários têm delas. Cita-se uma pesquisa Gallup de 2022, segundo a qual 97% dos líderes de RH relatavam mudanças de DEI, mas apenas 37% dos funcionários percebiam mudança positiva forte. Os autores, da Press Ganey, criaram em 2019 o Diversity Module, um conjunto de itens que mede o desempenho das organizações em diversidade na perspectiva dos funcionários. Clientes temiam que a pontuação dependesse da composição demográfica do local, de modo que organizações menos diversas teriam notas artificialmente mais altas. O estudo examina duas questões: se organizações mais homogêneas têm desempenho inflado no módulo e se uma força de trabalho demograficamente mais diversa afeta as percepções de DEI (um possível efeito halo). O texto não ancora o estudo em uma teoria formal. O método é quantitativo, em organizações de saúde dos EUA. O módulo foi validado em 2019 com 91.956 respondentes de 25 organizações, por análise de componentes principais, alfa de Cronbach e validade convergente e discriminante. Em 2022, analisaram-se 43 organizações, 505 unidades e 106.711 respondentes. As unidades foram divididas em quartis de desempenho no módulo e tiveram a heterogeneidade de sexo, raça e etnia calculada por um Índice de Blau ajustado. Os testes foram ANOVA, qui-quadrado e correlações de Pearson. O módulo apresentou boa consistência interna (alfa de 0,855). Não houve diferença significativa de heterogeneidade demográfica entre os quartis, e o índice não se correlacionou com as métricas padrão da empresa. Em contrapartida, houve forte associação entre o módulo e as métricas de engajamento e segurança. Os autores concluem que contratar uma força de trabalho diversa, isoladamente, não melhora as percepções de DEI. São necessárias políticas e práticas culturais que façam todos se sentirem incluídos, valorizados e ouvidos. A contribuição é empírica e prática, com implicações específicas para a saúde.",
+    "research_question": "O artigo formula duas questões de pesquisa explícitas: (1) organizações mais homogêneas têm desempenho artificialmente inflado no Diversity Module? (2) a presença de uma força de trabalho demograficamente mais diversa impacta as percepções de DEI refletidas no desempenho do módulo (possível 'efeito halo')? O objetivo declarado no resumo é determinar se as experiências dos funcionários em organizações de saúde dependiam da composição demográfica de suas populações de funcionários.",
+    "theories": [],
+    "theory_verdicts": [
+      {
+        "item_id": "T1",
+        "name": "Employee engagement",
+        "verdict": "uses",
+        "source_refs": [
+          "p.2/L041-047",
+          "p.2/L078-079",
+          "p.4/L153-156",
+          "p.5/L170-172"
+        ],
+        "quote": "",
+        "note": "O engajamento (seis itens do censo Press Ganey) é o construto central. A associação entre percepção de diversidade e engajamento sustenta a conclusão do artigo."
+      },
+      {
+        "item_id": "T2",
+        "name": "Heterogeneidade demográfica (Índice de Blau)",
+        "verdict": "uses",
+        "source_refs": [
+          "p.3/L103-119",
+          "p.4/L165-169"
+        ],
+        "quote": "",
+        "note": "O índice de Blau ajustado é a medida de heterogeneidade usada nos testes das questões de pesquisa."
+      },
+      {
+        "item_id": "T3",
+        "name": "Tokenismo",
+        "verdict": "discusses",
+        "source_refs": [
+          "p.1/L013-014",
+          "p.4/L189-191"
+        ],
+        "quote": "",
+        "note": "O tokenismo aparece como palavra-chave e como conclusão: contratar uma força de trabalho diversa não basta sem mudanças culturais. O artigo não desenvolve a teoria formalmente."
+      },
+      {
+        "item_id": "T4",
+        "name": "Efeito halo (na percepção de equidade)",
+        "verdict": "uses",
+        "source_refs": [
+          "p.2/L065-067",
+          "p.4/L178-182"
+        ],
+        "quote": "",
+        "note": "O 'efeito halo' é a hipótese da segunda questão de pesquisa, testada e rejeitada na discussão."
+      },
+      {
+        "item_id": "T5",
+        "name": "Cultura organizacional saudável / cultura tóxica",
+        "verdict": "discusses",
+        "source_refs": [
+          "p.1/L021-025",
+          "p.4/L193-298"
+        ],
+        "quote": "",
+        "note": "O artigo menciona cultura tóxica e saudável e a liga a DEI e à retenção, mas sem estruturá-la como teoria. Ela contextualiza e embasa a conclusão sobre políticas culturais."
+      },
+      {
+        "item_id": "T6",
+        "name": "Viés implícito",
+        "verdict": "discusses",
+        "source_refs": [
+          "p.7/L305-307",
+          "p.6/L295"
+        ],
+        "quote": "",
+        "note": "O viés implícito é mobilizado como argumento: a confiança e a troca de informação entre paciente e prestador dependem dele. É tratado na seção de discussão, não estrutura o estudo."
+      },
+      {
+        "item_id": "T7",
+        "name": "Concordância racial paciente-prestador",
+        "verdict": "discusses",
+        "source_refs": [
+          "p.7/L307-311"
+        ],
+        "quote": "",
+        "note": "A concordância racial paciente-prestador é citada com evidências de desfechos de saúde. É argumento de apoio na seção sobre saúde, não estrutura a análise empírica."
+      },
+      {
+        "item_id": "T8",
+        "name": "Teoria da identidade social",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T9",
+        "name": "Hipótese do contato intergrupal",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T10",
+        "name": "Isomorfismo institucional",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T11",
+        "name": "Modelagem de equações estruturais",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": "O artigo usa análise de componentes principais, ANOVA e correlações, não modelagem de equações estruturais."
+      },
+      {
+        "item_id": "T12",
+        "name": "Teoria do contrato psicológico",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T13",
+        "name": "Teoria crítica da raça",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T14",
+        "name": "Visão baseada em recursos (RBV)",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T15",
+        "name": "Teoria da sinalização",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      }
+    ],
+    "key_concepts": [
+      {
+        "concept": "Iniciativas de Diversidade, Equidade e Inclusão (DEI)",
+        "definition": "Políticas e práticas destinadas a criar locais de trabalho em que pessoas de diferentes origens se sintam incluídas e plenamente apoiadas. O artigo contrapõe essas iniciativas à simples contratação simbólica (tokenismo) de uma força de trabalho diversa.",
+        "quote": "Diversity, equity, and inclusion (DEI) initiatives are policies and practices designed to create workplaces where people from different backgrounds feel included and fully supported.",
+        "source_refs": [
+          "p.1/L26-27",
+          "p.1/L13-15"
+        ]
+      },
+      {
+        "concept": "Diversity Module (Press Ganey)",
+        "definition": "Conjunto de itens, retido em cinco itens após análise fatorial, que funciona como indicador geral do desempenho das organizações em aspectos-chave de diversidade, na perspectiva de seus funcionários.",
+        "quote": "In 2019, Press Ganey (PG) designed a set of items (the Diversity Module) as a general indicator of how well organizations perform on key aspects of diversity from the perspective of their employees (Table 1).",
+        "source_refs": [
+          "p.2/L54-56",
+          "p.2/L78-81",
+          "p.3/L120-146"
+        ]
+      },
+      {
+        "concept": "Heterogeneidade demográfica (Índice de Blau ajustado)",
+        "definition": "Medida de variedade em um grupo organizacional, calculada por versão modificada do Índice de Blau, que remove a influência do número de categorias. O valor 0 indica grupo completamente homogêneo e o valor 1, grupo completamente heterogêneo. Foi aplicada a sexo, raça e etnia por unidade.",
+        "quote": "In this measure, a score of 0 represents a completely homogeneous group (i.e., no variety/all individuals fall into the same response category), while a score of 1 represents a completely heterogeneous group (i.e., individuals are evenly distributed between all response categories).",
+        "source_refs": [
+          "p.3/L103-108"
+        ]
+      },
+      {
+        "concept": "Engajamento dos funcionários",
+        "definition": "Métrica da Press Ganey composta por seis itens que cobrem orgulho, intenção de permanecer, satisfação e probabilidade de recomendar o local de trabalho. O artigo a associa a maior produtividade, colaboração, inovação e retenção, e a mostra fortemente associada à percepção de diversidade.",
+        "quote": "The Engagement metric consists of six items that cover the respondent’s pride, intent to stay, satisfaction, and likelihood to recommend their place of work.",
+        "source_refs": [
+          "p.2/L41-43",
+          "p.6/L250-252"
+        ]
+      }
+    ],
+    "methodology": {
+      "study_type": "empírico (quantitativo, transversal, baseado em dados de pesquisa de engajamento e análise psicométrica)",
+      "design": "Dois conjuntos de dados. (1) Estudo-piloto de 2019 para testar e validar o Diversity Module (91.956 respondentes, 25 organizações de saúde). (2) Estudo de 2022 que compara o desempenho no módulo com a heterogeneidade demográfica das unidades (43 organizações, 505 unidades, 106.711 respondentes). O sample_size informado refere-se ao estudo principal de 2022.",
+      "sample_type": "Censo de funcionários de organizações de saúde dos EUA que aplicaram a pesquisa Press Ganey Employee Engagement (amostra por conveniência, composta por clientes da empresa). No estudo de 2022, incluíram-se apenas as organizações que usaram o conjunto completo de itens do módulo.",
+      "sample_size": 106711,
+      "sector": "Saúde (organizações de saúde nos Estados Unidos)",
+      "period": "Piloto do Diversity Module com pesquisa de 2019; comparação entre diversidade e heterogeneidade demográfica com pesquisa anual de engajamento de 2022",
+      "methods": [
+        "Pesquisa censitária de engajamento via sistema eSurvey, com código único por respondente, uma resposta por pessoa e confidencialidade, usando escala Likert de 5 pontos (piloto 2019)",
+        "Análise de componentes principais dos itens de diversidade junto com seis itens de engajamento, com rotação Promax e carga fatorial mínima de 0,700; itens abaixo do limite ou com cargas cruzadas foram removidos, restando cinco itens de diversidade",
+        "Teste de consistência interna por alfa de Cronbach",
+        "Validade convergente (correlações item-total corrigidas, com mínimo de 0,60) e discriminante (comparação com correlações entre itens e escalas externas)",
+        "Cálculo da média de diversidade por unidade e criação de distribuição de ranking percentil dividida em quartis (inferior, 2º, 3º e superior)",
+        "Cálculo, por unidade e por quartil, das proporções de sexo, raça e etnia",
+        "Cálculo do Índice de Blau ajustado por unidade para sexo, raça e etnia, e atribuição das unidades aos quartis do módulo",
+        "ANOVAs de um fator e testes qui-quadrado para comparar os índices de Blau entre quartis",
+        "Correlações de Pearson entre as métricas compostas da Press Ganey e os índices de Blau, no nível da unidade",
+        "Correlações entre a métrica de Engajamento e itens individuais da pesquisa, para identificar os principais direcionadores",
+        "Análise estatística no SPSS 25"
+      ],
+      "analysis_note": "O artigo não informa o número de respondentes por quartil nem o detalhamento do teste qui-quadrado (quais variáveis foram cruzadas). Nas tabelas 3 e 4 a extração do texto é parcialmente desorganizada, e por isso o mapeamento exato de alguns valores da Tabela 3 não foi reconstruído.",
+      "source_refs": [
+        "p.2/L69-72",
+        "p.2/L74-84",
+        "p.3/L88-90",
+        "p.3/L92-119"
+      ]
+    },
+    "main_findings": [
+      {
+        "finding": "A análise de componentes principais separou dois componentes, que explicaram 64,9% da variância. O primeiro (52,3%) reuniu os seis indicadores de engajamento, e o segundo (12,6%) reuniu os cinco itens de diversidade, o que indica construtos distintos.",
+        "type": "empirical",
+        "quote": "The second component (12.6% of the variance) consisted of five Diversity items.",
+        "source_refs": [
+          "p.4/L153-156"
+        ]
+      },
+      {
+        "finding": "O módulo mostrou boa consistência interna (alfa de Cronbach de 0,855). As correlações médias item-total superaram o limite de 0,60, e as correlações com itens fora da própria escala foram mais fracas que com a própria escala (média item-escala corrigida de 0,674; média item fora da escala de 0,362).",
+        "type": "empirical",
+        "quote": "The Diversity item set had a Cronbach’s alpha score of 0.855.",
+        "source_refs": [
+          "p.4/L157-159",
+          "p.5/L199-209"
+        ]
+      },
+      {
+        "finding": "As proporções de sexo, raça e etnia foram semelhantes entre os quartis. Em média, as unidades eram 79% mulheres e 20% homens, 65% brancas (seguidas de 12% negras/afro-americanas) e 80% não hispânicas ou latinas.",
+        "type": "empirical",
+        "quote": "Proportions of individuals by sex, race, and ethnicity, were similar across all the quartiles.",
+        "source_refs": [
+          "p.4/L161-164"
+        ]
+      },
+      {
+        "finding": "Os índices de Blau de sexo, raça e etnia não diferiram significativamente entre os quartis de desempenho no Diversity Module. Unidades com pontuação alta não são nem mais homogêneas nem necessariamente mais diversas.",
+        "type": "empirical",
+        "quote": "One-Way ANOVA comparisons showed that mean scores for sex (F = 0.692, df = 3, p = 0.557), race (F = 0.042, df = 3, p = 0.989), and ethnicity (F = 0.696, df = 3, p = 0.554) were not significantly different between the quartiles (Fig. 1)",
+        "source_refs": [
+          "p.4/L165-169",
+          "p.6/L214-229"
+        ]
+      },
+      {
+        "finding": "Unidades grandes (> 500 respondentes) foram mais diversas em sexo e raça do que unidades pequenas (< 500 respondentes), nos testes qui-quadrado do 3º quartil e do quartil superior.",
+        "type": "empirical",
+        "quote": "large locations (> 500 respondents) were found to be more sexually and racially diverse than small locations (< 500 respondents) (3rd quartile χ2 = 18.67, p < 0.001, top quartile χ2 = 28.19, p < 0.001).",
+        "source_refs": [
+          "p.4/L168-169"
+        ]
+      },
+      {
+        "finding": "Os índices de Blau não se correlacionaram significativamente com as métricas padrão da Press Ganey (por exemplo, segurança e engajamento). O Diversity Module, porém, teve fortes associações com as métricas de Engajamento e de Segurança.",
+        "type": "empirical",
+        "quote": "No significant relationships were found. However, there were strong associations between the Diversity Module and both the Engagement and Safety metrics (Table 3).",
+        "source_refs": [
+          "p.4/L170-172",
+          "p.6/L230-252"
+        ]
+      },
+      {
+        "finding": "Entre os itens da pesquisa correlacionados com Engajamento, destacaram-se tratar os funcionários com respeito (0,90) e sentimento de pertencimento (0,86). Os dois itens de diversidade, valorizar funcionários de diferentes origens (0,81) e demonstrar compromisso com a diversidade (0,80), também apareceram na lista.",
+        "type": "empirical",
+        "quote": "These correlations showed a strong positive association between concepts like valuing workplace diversity, respect for employees, a sense of belonging, and employee engagement (Table 4).",
+        "source_refs": [
+          "p.4/L173-176",
+          "p.6/L253-292"
+        ]
+      },
+      {
+        "finding": "Os autores inferem que as percepções de diversidade decorrem mais da forma como a organização trata seus funcionários do que da composição demográfica. Contratar uma força de trabalho mais diversa não melhora essas percepções sem esforços culturais que façam todos se sentirem valorizados e ouvidos. Trata-se de interpretação dos autores, e o texto reconhece que as percepções são provavelmente multifatoriais.",
+        "type": "proposition",
+        "quote": "the strong association between engagement and diversity in our study suggests that just hiring a more diverse workforce will not improve perceptions of workplace diversity unless other cultural efforts are implemented to help all employees feel valued and heard.",
+        "source_refs": [
+          "p.4/L185-192"
+        ]
+      }
+    ],
+    "contribution": {
+      "theoretical": "O artigo evidencia empiricamente que a percepção de diversidade dos funcionários não é função da composição demográfica (heterogeneidade de sexo, raça e etnia), mas está fortemente associada ao engajamento e a práticas de tratamento e inclusão. Isso afasta a hipótese de pontuações artificialmente infladas em unidades homogêneas e a de um efeito halo demográfico, e sustenta a crítica à contratação meramente simbólica (tokenismo). Contribui também com a validação psicométrica do Diversity Module, de cinco itens e construto distinto do engajamento. O texto não propõe nem testa uma teoria formal.",
+      "practical": "Para organizações, e em especial as de saúde, o artigo sugere que metas de diversidade não bastam. Recomenda implementar políticas e práticas culturais, como treinamentos (viés implícito, liderança, intervenção), revisão de dados organizacionais sobre recrutamento, retenção, promoção e remuneração, e levantamentos de experiência dos funcionários com ação sobre as preocupações. Recomenda ainda definir objetivos claros e mensuráveis de DEI, com financiamento, comunicação e avaliação regular. O texto indica benefícios potenciais de engajamento, recrutamento e retenção, e de resultados para pacientes na saúde. Por fim, mostra que o módulo pode ser usado para comparar unidades sem viés de composição demográfica."
+    }
+  },
+  "human_review": {
+    "reviewed": false,
+    "reviewer_id": "",
+    "reviewed_at": null,
+    "changes_summary": ""
+  }
+}

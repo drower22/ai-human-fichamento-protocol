@@ -1,0 +1,390 @@
+{
+  "schema_version": "1.0.0",
+  "fichamento_id": "F-R2-A21-AI",
+  "article_id": "A21",
+  "round": 2,
+  "source": "ai",
+  "generator": {
+    "kind": "ai",
+    "provider": "anthropic",
+    "model": "anthropic/claude-sonnet-5-5",
+    "prompt_version": "1.1.0-calibrated",
+    "temperature": 1.0,
+    "seed": null,
+    "generated_at": "2026-12-02T13:19:46.184841Z",
+    "input_tokens": 64378,
+    "output_tokens": 9519,
+    "latency_s": 64.84,
+    "md_sha256": "7efa4a405a32b70c69e6f84fc9073adf037d4459485f87e1548f93055a91b606",
+    "forced": false,
+    "verdicts_prompt_version": "1.1.0-theory-verdicts"
+  },
+  "content": {
+    "executive_summary": "O artigo parte da constatação de que as organizações culturais, apesar de sua relevância social e econômica, foram pouco exploradas nos estudos organizacionais. Parte também da avaliação de que a recursividade entre lógicas institucionais, organizações e indivíduos é tratada de forma incompleta e contraditória na literatura. O objetivo declarado é compreender como uma organização cultural desenvolve a prática do teatro a partir da enculturação das lógicas institucionais. O referencial combina a perspectiva das lógicas institucionais, entendidas como uma troika entre objeto, práticas e sujeitos mediada por um bem e seus valores (Friedland e colaboradores), com a abordagem da enculturação de Lizardo. Essa abordagem distingue cultura declarada (intencional) e não declarada (não intencional), nos níveis pessoal e público, e usa a noção de promulgação (enactment). A pesquisa é qualitativa, de lógica abdutiva, com posicionamento onto-epistemológico relacional. Estudou-se o grupo de teatro Art&Vida (Rosário do Sul, RS) por etnografia de 12 meses (jun/2021 a jun/2022), 24 entrevistas (fev/2020 a ago/2022) e 2.061 documentos. A análise combinou tipificação ideal das lógicas do teatro brasileiro (religioso, colonial, profissional, amador e moderno) e análise narrativa. Os achados mostram que o Art&Vida internalizou elementos das lógicas moderna, amadora e profissional em ritmos distintos. No nível declarado, predominam símbolos e atitudes ligados ao teatro moderno; no não declarado, o teatro aparece como prática social, com habilidades e esquemas de interpretação dos atores. Ao promulgar esses elementos, o grupo os combinou e formou uma lógica híbrida, o teatro interiorano, compartilhada com grupos da região, inclusive por meio do coletivo Interior em Cena. A contribuição teórica é mostrar a enculturação como mecanismo da recursividade e a abertura à ação por meio da interpretação. A contribuição prática é o registro histórico do grupo e a compreensão de como ele articula o teatro ao contexto institucional.",
+    "research_question": "O artigo formula questão de pesquisa explícita: \"como uma organização cultural desenvolve a prática do teatro a partir da enculturação das lógicas institucionais?\". O mesmo texto a apresenta como objetivo do estudo: compreender como uma organização cultural desenvolve a prática do teatro a partir da enculturação das lógicas institucionais.",
+    "theories": [
+      {
+        "name": "Perspectiva das lógicas institucionais (Friedland e Alford; Thornton, Ocasio e Lounsbury; Friedland e Arjaliès)",
+        "tradition": "Institucionalismo sociológico / teoria institucional",
+        "role": "Teoria-base do estudo. Define lógicas institucionais como padrões históricos de símbolos e práticas materiais e, na versão adotada, como uma troika entre objeto, práticas e sujeitos mediada por um bem e seus valores. Apoia a tipificação ideal das lógicas do teatro e a discussão sobre recursividade e complexidade institucional.",
+        "source_refs": [
+          "p.2/L106-111",
+          "p.4/L196-219",
+          "p.5/L274-280",
+          "p.6/L296-304"
+        ]
+      },
+      {
+        "name": "Enculturação / cultura em ação e modelo dual de processamento (Lizardo; Vaisey)",
+        "tradition": "Sociologia cultural e cognitiva (modelos de processo dual)",
+        "role": "Arcabouço central para explicar como atores internalizam, armazenam, processam e usam elementos institucionais. Distingue os modos declarado e não declarado de cultura nos níveis pessoal e público, e fundamenta a promulgação (enactment) como ponte entre o pessoal e o público.",
+        "source_refs": [
+          "p.3/L133-148",
+          "p.6/L318-340",
+          "p.7/L341-368"
+        ]
+      },
+      {
+        "name": "Dualidade da estrutura (Giddens)",
+        "tradition": "Teoria social / teoria da estruturação",
+        "role": "Citada como base da noção de recursividade entre agência e estrutura, que o estudo busca rediscutir no âmbito das lógicas institucionais por meio da enculturação.",
+        "source_refs": [
+          "p.3/L161-171",
+          "p.4/L222-227"
+        ]
+      }
+    ],
+    "theory_verdicts": [
+      {
+        "item_id": "T1",
+        "name": "Lógicas institucionais",
+        "verdict": "uses",
+        "source_refs": [
+          "p.1/L011",
+          "p.5/L277",
+          "p.12/L632",
+          "p.30/L1835"
+        ],
+        "quote": "",
+        "note": "A troika de Friedland e colaboradores estrutura as categorias analíticas e as conclusões."
+      },
+      {
+        "item_id": "T2",
+        "name": "Enculturação e modelo dual da cultura em ação",
+        "verdict": "uses",
+        "source_refs": [
+          "p.3/L140",
+          "p.6/L341",
+          "p.7/L354",
+          "p.29/L1719"
+        ],
+        "quote": "",
+        "note": "A enculturação e o modelo dual declarado/não declarado estruturam a pergunta de pesquisa e a análise."
+      },
+      {
+        "item_id": "T3",
+        "name": "Tipificação ideal (tipos ideais weberianos)",
+        "verdict": "uses",
+        "source_refs": [
+          "p.12/L661",
+          "p.13/L742",
+          "p.14/L804"
+        ],
+        "quote": "",
+        "note": "A tipificação ideal é a ferramenta analítica usada para identificar as lógicas do teatro (Quadro 02)."
+      },
+      {
+        "item_id": "T4",
+        "name": "Promulgação (enactment) de elementos institucionais",
+        "verdict": "uses",
+        "source_refs": [
+          "p.7/L383",
+          "p.12/L651",
+          "p.30/L1820",
+          "p.33/L1984"
+        ],
+        "quote": "",
+        "note": "A promulgação é categoria analítica (Quadro 1) e sustenta a explicação da lógica híbrida."
+      },
+      {
+        "item_id": "T5",
+        "name": "Recursividade entre sociedade, campo e lógicas",
+        "verdict": "uses",
+        "source_refs": [
+          "p.3/L159",
+          "p.32/L1964",
+          "p.34/L2044"
+        ],
+        "quote": "",
+        "note": "A recursividade é o ponto de contribuição central do artigo."
+      },
+      {
+        "item_id": "T6",
+        "name": "Teoria da estruturação (Giddens)",
+        "verdict": "discusses",
+        "source_refs": [
+          "p.3/L161",
+          "p.4/L223"
+        ],
+        "quote": "",
+        "note": "Giddens é mobilizado com a lógica da dualidade da estrutura, mas como apoio e contraste, não como arcabouço."
+      },
+      {
+        "item_id": "T7",
+        "name": "Organizações como entidades fluidas / ontologia relacional",
+        "verdict": "discusses",
+        "source_refs": [
+          "p.2/L76",
+          "p.4/L185",
+          "p.10/L530",
+          "p.33/L2017"
+        ],
+        "quote": "",
+        "note": "Organizações fluidas e postura onto-epistemológica relacional são afirmadas, mas pouco desenvolvidas."
+      },
+      {
+        "item_id": "T8",
+        "name": "Complexidade institucional",
+        "verdict": "discusses",
+        "source_refs": [
+          "p.2/L99",
+          "p.7/L391",
+          "p.24/L1501",
+          "p.32/L1953"
+        ],
+        "quote": "",
+        "note": "A complexidade institucional é invocada para explicar conflitos e a hibridização, mas sem desenvolvimento teórico."
+      },
+      {
+        "item_id": "T9",
+        "name": "Construção social da realidade (externalização)",
+        "verdict": "discusses",
+        "source_refs": [
+          "p.7/L383",
+          "p.16/L1057"
+        ],
+        "quote": "",
+        "note": "Berger e Luckmann são usados para a externalização, de forma pontual."
+      },
+      {
+        "item_id": "T10",
+        "name": "Tipologias históricas das lógicas do teatro brasileiro",
+        "verdict": "uses",
+        "source_refs": [
+          "p.14/L794",
+          "p.15/L963",
+          "p.9/L444"
+        ],
+        "quote": "",
+        "note": "As lógicas históricas do teatro e as fases da prática teatral estruturam a análise."
+      },
+      {
+        "item_id": "T11",
+        "name": "Teatro do Oprimido (Boal)",
+        "verdict": "discusses",
+        "source_refs": [
+          "p.15/L1004",
+          "p.16/L1054"
+        ],
+        "quote": "",
+        "note": "O Teatro do Oprimido é descrito e aparece no relato empírico, mas não estrutura o argumento."
+      },
+      {
+        "item_id": "T12",
+        "name": "Isomorfismo institucional (DiMaggio & Powell)",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T13",
+        "name": "Estratégia como prática (strategy-as-practice)",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T14",
+        "name": "Teoria dos stakeholders",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T15",
+        "name": "Ecologia populacional de organizações",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      }
+    ],
+    "key_concepts": [
+      {
+        "concept": "Lógicas institucionais (troika)",
+        "definition": "Conjunto de elementos associados às ordens institucionais, duplamente conectados por objeto, práticas e sujeitos, mediados por um bem e seus valores e crenças. Têm caráter relacional e contextual, e priorizam a heterogeneidade.",
+        "quote": "As lógicas institucionais podem ser consideradas como uma troika entre sujeito, práticas e objetos, mediada por um bem e seus valores",
+        "source_refs": [
+          "p.1/L10-12",
+          "p.5/L274-280",
+          "p.6/L296-304"
+        ]
+      },
+      {
+        "concept": "Enculturação (níveis declarado e não declarado)",
+        "definition": "Processo cognitivo de internalização de elementos culturais (aquisição, armazenamento, processamento e uso). Ocorre no modo declarado (intencional, explícito, mediado pela linguagem) e no não declarado (não intencional, aprendizagem lenta, esquemas e habilidades), nos níveis pessoal e público.",
+        "quote": "A enculturação é um processo cognitivo de internalização de elementos culturais que serão codificados, armazenados e, posteriormente, externalizados (Lizardo, 2021).",
+        "source_refs": [
+          "p.3",
+          "p.6",
+          "p.7"
+        ]
+      },
+      {
+        "concept": "Recursividade",
+        "definition": "Processo em que os elementos institucionais são enculturados e têm seus significados modificados. Ao final, o estudo o descreve como desconstrução e disseminação de entendimentos socialmente compartilhados, tendo a prática como mecanismo de legitimação.",
+        "quote": "Este processo é recursivo à medida que os elementos institucionais são enculturados e têm seus significados modificados.",
+        "source_refs": [
+          "p.3/L157-161",
+          "p.34/L2044-2050"
+        ]
+      },
+      {
+        "concept": "Lógica híbrida do teatro interiorano",
+        "definition": "Lógica formada pelo Art&Vida ao promulgar e combinar elementos das lógicas moderna, amadora e profissional. É movida por um bem (o teatro como missão de vida que transforma a sociedade) e compartilhada com grupos da região.",
+        "quote": "o Art&Vida não considerou em sua interpretação priorizar apenas uma lógica, mas possibilitou que uma lógica híbrida fosse formada coletivamente",
+        "source_refs": [
+          "p.30",
+          "p.31",
+          "p.32/L1951-1960"
+        ]
+      }
+    ],
+    "methodology": {
+      "study_type": "empírico, qualitativo",
+      "design": "Estudo de caso único de uma organização cultural de teatro (Art&Vida, Rosário do Sul, RS), com posicionamento onto-epistemológico relacional e lógica abdutiva (idas e vindas entre campo e teoria). Etapas abdutivas segundo Saetre e Van de Ven: observação da anomalia, confirmação, geração de palpites e avaliação. A observação inicial se deu nas redes sociais, seguida de primeira aproximação e entrevista preliminar que confirmou as anomalias. A etnografia seguiu três passos (entrada no campo, internalização, saída do campo) e foi conduzida por um dos pesquisadores. Houve refinamento do problema de pesquisa e das categorias analíticas ao longo do processo (Quadro 1). As duas etapas de análise foram a tipificação ideal das lógicas do teatro e a identificação da enculturação por análise narrativa. O artigo menciona triangulação entre técnicas de coleta.",
+      "sample_type": "Caso único, escolhido segundo critério de evitar um local que oferecesse obstáculos (Angrosino); entrevistados e documentos da organização e do campo do teatro",
+      "sample_size": 24,
+      "sector": "Organizações culturais / artes cênicas (teatro amador-profissional), interior do Rio Grande do Sul",
+      "period": "Etnografia de junho de 2021 a junho de 2022 (12 meses; abordagens online e presencial, esta em outubro de 2021). Entrevistas de fevereiro de 2020 a agosto de 2022.",
+      "methods": [
+        "Etnografia, com diário de campo e eventos classificados e agrupados por semelhança",
+        "Entrevista preliminar (\"conte-me sua história com o teatro e a organização a qual faz parte\")",
+        "24 entrevistas",
+        "Coleta documental: 2.061 documentos, sendo 561 do acervo da organização",
+        "Observação em reuniões online (Google Meet e WhatsApp) e presenciais, incluindo o Festival Rosário em Cena",
+        "Tipificação ideal das lógicas institucionais do teatro, por correspondência de padrões, com base em literatura histórica (Faria e Guinsburg)",
+        "Análise narrativa, para identificar elementos enculturados nos níveis declarado e não declarado"
+      ],
+      "analysis_note": "O valor de sample_size (24) refere-se ao número de entrevistas. O texto não informa o número de entrevistados, e o estudo é de caso único. A análise teve duas partes: (a) tipificação ideal (símbolos, normas e estrutura) a partir da literatura histórica do teatro no Brasil e do padrão de correspondência; (b) identificação de elementos de cada lógica no Art&Vida via documentos, entrevistas e observações, com a enculturação (aprendizagem, armazenamento, processamento, uso/promulgação) organizada por análise narrativa. As categorias analíticas incluem lógicas institucionais, prática do teatro, enculturação e promulgação. O artigo informa que a saída do campo ocorreu quando os convites para reuniões cessaram.",
+      "source_refs": [
+        "p.10",
+        "p.11",
+        "p.12",
+        "p.13",
+        "p.30/L1998-2005"
+      ]
+    },
+    "main_findings": [
+      {
+        "finding": "A tipificação ideal identificou cinco lógicas institucionais históricas no teatro brasileiro (religioso, colonial, profissional, amador e moderno), caracterizadas por metáfora raiz, fontes de legitimidade, autoridade e identidade, base de normas, atenção e estratégia, mecanismos de controle e sistema econômico.",
+        "type": "empirical",
+        "quote": "O teatro brasileiro permite identificar diversas lógicas institucionais que conduziram as práticas artísticas durante o seu desenvolvimento histórico",
+        "source_refs": [
+          "p.14",
+          "p.15",
+          "p.16"
+        ]
+      },
+      {
+        "finding": "O Art&Vida foi exposto a elementos das lógicas moderna, amadora e profissional em momentos distintos. Primeiro, o Diretor teve contato com o teatro moderno no CEAI e, com a competência vinda dos movimentos estudantis, enculturou elementos amadores. Depois, intercâmbios e festivais trouxeram práticas da lógica profissional.",
+        "type": "empirical",
+        "quote": "Neste momento, é possível perceber que elementos da lógica institucional do teatro moderno se misturam com a lógica do teatro amador.",
+        "source_refs": [
+          "p.16",
+          "p.17",
+          "p.20/L1257-1292"
+        ]
+      },
+      {
+        "finding": "A aquisição de elementos institucionais pode ser rápida (declarada), por exposição a símbolos e artefatos, sem se tornar competência ou atitude. O processamento da experiência no nível não declarado é lento e sequencial.",
+        "type": "empirical",
+        "quote": "A aprendizagem rápida pode ser facilmente exposta em símbolos e artefatos, contudo pode não se tornar uma competência ou atitude.",
+        "source_refs": [
+          "p.17/L1111-1114",
+          "p.19/L1203-1208"
+        ]
+      },
+      {
+        "finding": "No nível declarado, a prática teatral do Art&Vida é conduzida por símbolos e atitudes. Há uma visão de mundo simbólica do teatro como prática reflexiva (lógica moderna, vivência no CEAI), às quais se somam atitudes enculturadas da lógica profissional (produções enxutas, especialistas, temporadas) e a formação de plateia.",
+        "type": "empirical",
+        "quote": "No nível declarado, tem-se uma visão de mundo a respeito do teatro que é simbólica e alinhada a vivência do Diretor no CEAI",
+        "source_refs": [
+          "p.28",
+          "p.29/L1761-1767"
+        ]
+      },
+      {
+        "finding": "No nível não declarado, o teatro se torna uma representação e compõe habilidades e esquemas de interpretação dos atores. Nele aparecem o teatro como prática social (modernista), a articulação com o poder público e privado, a formalização via CNPJ e a associação com outros artistas e coletivos como o Interior em Cena.",
+        "type": "empirical",
+        "quote": "No nível não declarado, o Art&Vida busca representar um teatro reflexivo que se manifesta como prática social, um elemento da lógica modernista.",
+        "source_refs": [
+          "p.29/L1770-1800"
+        ]
+      },
+      {
+        "finding": "No planejamento do festival Rosário em Cena, práticas das lógicas profissional e amadora se sobrepõem, e algumas conflitam (por exemplo, seleção e remuneração de grupos, ensaios na casa do maestro, maquiagem voluntária, crítica especializada), o que gera complexidade institucional.",
+        "type": "empirical",
+        "quote": "Durante as conversas, as práticas da lógica institucional profissional e amadora se sobrepõem.",
+        "source_refs": [
+          "p.22",
+          "p.23/L1442-1448",
+          "p.24/L1501-1506"
+        ]
+      },
+      {
+        "finding": "Ao promulgar os elementos enculturados, o Art&Vida formou uma lógica híbrida, o teatro interiorano (Quadro 03). Nela, o teatro é prática social e política, a preparação é artesanal, a remuneração é por prestação de serviço, a produção cultural é compartilhada entre os setores público e privado, e há participação no sindicato. A lógica é movida por um bem: o teatro como missão de vida que transforma a sociedade.",
+        "type": "empirical",
+        "quote": "Esta lógica é movida por um bem e seus valores relacionados a um teatro como uma missão de vida que transforma a sociedade",
+        "source_refs": [
+          "p.30/L1839-1851",
+          "p.31",
+          "p.32/L1951-1960"
+        ]
+      },
+      {
+        "finding": "A lógica do teatro interiorano foi compartilhada, a partir de 2008, com grupos da região da fronteira oeste do RS, por meio de festivais e do coletivo Interior em Cena. Segundo os autores, uma comunidade pode difundir e negociar significados por meio da linguagem, fazendo uma lógica local atuar em contexto mais amplo.",
+        "type": "empirical",
+        "quote": "a lógica híbrida do teatro interiorano no Art&Vida foi compartilhada com toda a região de Rosário do Sul a partir do ano de 2008",
+        "source_refs": [
+          "p.31/L1885-1897",
+          "p.34/L2036-2043"
+        ]
+      },
+      {
+        "finding": "A enculturação opera como mecanismo da recursividade. Ao interpretar e enculturar práticas das lógicas do campo que não atendiam às especificidades locais, o grupo refez e adequou significados à prática do teatro em Rosário do Sul. Embora as instituições sejam estáveis, há abertura para a ação por meio da interpretação.",
+        "type": "proposition",
+        "quote": "Desta forma, a recursividade possibilitou que significados fossem refeitos e adequados à prática do teatro desempenhada em Rosário do Sul.",
+        "source_refs": [
+          "p.1/L20-22",
+          "p.32/L1964-1972",
+          "p.33/L1983-1988",
+          "p.34/L2044-2055"
+        ]
+      }
+    ],
+    "contribution": {
+      "theoretical": "Propõe a enculturação (Lizardo) como arcabouço e mecanismo para compreender a recursividade nas lógicas institucionais, em lugar do tratamento separado de intencionalidade, eventos significativos e construção de sentidos. Mostra como elementos institucionais internalizados nos níveis declarado e não declarado são promulgados no nível público e combinados em lógicas híbridas. Destaca o papel da comunidade e da linguagem na negociação e difusão de significados, e a abertura à ação por meio da interpretação mesmo em instituições estáveis. Contribui ainda para os estudos em lógicas institucionais ao tratar a prática como elo entre atores e instituições, numa ontologia relacional.",
+      "practical": "Fornece compreensão do teatro como prática social e de como o Art&Vida articula a prática teatral ao contexto institucional, o que reforça o discurso do grupo sobre a importância da arte para a sociedade. Contribui com a documentação histórica e a organização de dados sobre o grupo, que alimentam o registro histórico dos grupos teatrais gaúchos. Metodologicamente, combina pesquisa histórica (documentos e entrevistas) com etnografia, o que permitiu triangulação."
+    }
+  },
+  "human_review": {
+    "reviewed": false,
+    "reviewer_id": "",
+    "reviewed_at": null,
+    "changes_summary": ""
+  }
+}

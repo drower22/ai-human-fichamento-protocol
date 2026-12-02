@@ -1,0 +1,377 @@
+{
+  "schema_version": "1.0.0",
+  "fichamento_id": "F-R2-A20-AI",
+  "article_id": "A20",
+  "round": 2,
+  "source": "ai",
+  "generator": {
+    "kind": "ai",
+    "provider": "anthropic",
+    "model": "anthropic/claude-sonnet-5-5",
+    "prompt_version": "1.1.0-calibrated",
+    "temperature": 1.0,
+    "seed": null,
+    "generated_at": "2026-12-02T14:12:57.889554Z",
+    "input_tokens": 49739,
+    "output_tokens": 15545,
+    "latency_s": 101.07,
+    "md_sha256": "c00d4b92f9645a00f68f1fec403c7e32950a436da14c6f7ac2cad5b892311f8e",
+    "forced": false,
+    "verdicts_prompt_version": "1.1.0-theory-verdicts"
+  },
+  "content": {
+    "executive_summary": "O artigo de Richard Whittington, publicado na RAE em 2004, parte da constatação de que a pesquisa em estratégia ficou presa, desde sua origem nos Estados Unidos dos anos 1960, a pressupostos modernistas: imparcialidade científica, generalização quantitativa e forte dependência da teoria econômica. Esse vínculo marginalizou a tradição ligada à prática, como a do planejamento de Ansoff. O autor não formula uma pergunta de pesquisa. Declara o objetivo de recuperar a prática da estratégia da posição marginal que ocupava no programa modernista. Apoia-se em Toulmin, para quem vivemos uma segunda transformação, o retorno à razão prática. Dela decorre o \"após o modernismo\", uma posição mais inclusiva e pragmática que o modernismo e o pós-modernismo, e que admite pluralidade de métodos. O texto é um ensaio teórico-argumentativo, sem coleta de dados própria. Combina uma narrativa histórica do modernismo em estratégia, com evidências secundárias de outros autores (por exemplo, a baixa presença de estudos de caso no Strategic Management Journal), e a proposição de uma agenda dupla. A agenda sociológica trata a estratégia como prática social e investiga suas elites, suas habilidades e suas tecnologias, com base nas sociologias das elites, do trabalho e da ciência e tecnologia. Isso desloca o nível de análise para o campo da estratégia como um todo e para os praticantes. A agenda gerencial traduz esse entendimento em ganhos práticos: como alguém se torna estrategista, como as habilidades são adquiridas e como as tecnologias estratégicas são mais bem desenhadas e usadas. O autor defende ampliar os métodos, com etnografia, pesquisa-ação e auto-investigação dos praticantes, sem excluir a pesquisa quantitativa. Conclui que a sociologia deve ocupar o espaço antes dominado pela economia e que a agenda proposta é também pós-Mintzberg, pois a estratégia formal importa mais do que Mintzberg reconhece. A contribuição é teórica e programática, e aponta especialmente os pesquisadores europeus como bem posicionados para essa mudança.",
+    "research_question": "O artigo não formula uma questão de pesquisa explícita. O objetivo declarado pelo autor é recuperar a prática da estratégia da posição marginal que ocupava no programa modernista de pesquisa, e delinear elementos de uma agenda dupla (sociológica e gerencial) para a pesquisa em estratégia após o modernismo.",
+    "theories": [
+      {
+        "name": "Razão prática e as duas transformações do pensamento ocidental (Toulmin)",
+        "tradition": "Filosofia / ciências sociais (crítica ao modernismo)",
+        "role": "Fundamenta o argumento de que a Administração vive uma segunda transformação, de repúdio ao modernismo e retorno à razão prática. Essa transformação sustenta a posição do \"após o modernismo\", que incorpora a ciência racional a um contexto mais amplo de prática racional.",
+        "source_refs": [
+          "p.2/L121-129",
+          "p.3/L130-181"
+        ]
+      },
+      {
+        "name": "Sociologia das elites, do trabalho e da ciência e tecnologia",
+        "tradition": "Sociologia",
+        "role": "Fornece os recursos intelectuais para a agenda dupla: a sociologia das elites explica quem faz a estratégia, a do trabalho trata das habilidades e da divisão do trabalho estratégico, e a da ciência e tecnologia trata da criação e do uso das ferramentas estratégicas.",
+        "source_refs": [
+          "p.5/L368-385",
+          "p.6/L430-495",
+          "p.7/L538-605"
+        ]
+      },
+      {
+        "name": "Pós-modernismo e ceticismo pós-moderno",
+        "tradition": "Ciências sociais / teoria organizacional crítica",
+        "role": "Apresentado como uma das forças (\"mas não somente\") que quebram as restrições epistemológicas do modernismo e levam ao \"após o modernismo\". O autor ressalta que o \"após o modernismo\" não implica o ceticismo do extremo pós-moderno.",
+        "source_refs": [
+          "p.2/L041-049",
+          "p.3/L147-151",
+          "p.3/L172-181"
+        ]
+      },
+      {
+        "name": "Teoria econômica (economia industrial e economia dos custos de transação) como base do modernismo em estratégia",
+        "tradition": "Economia",
+        "role": "Aparece como o referencial que ofereceu estruturas definidas e rápida legitimação à estratégia, ajustado ao espírito modernista. Segundo o autor, essa base prendeu a estratégia a pressupostos que agora podem ser relaxados.",
+        "source_refs": [
+          "p.4/L256-283",
+          "p.1/L005-009"
+        ]
+      }
+    ],
+    "theory_verdicts": [
+      {
+        "item_id": "T1",
+        "name": "Estratégia como prática social (strategy-as-practice)",
+        "verdict": "uses",
+        "source_refs": [
+          "p.1/L009",
+          "p.2/L058-066",
+          "p.4/L318-344"
+        ],
+        "quote": "",
+        "note": "Estratégia como prática social é o eixo central do artigo."
+      },
+      {
+        "item_id": "T2",
+        "name": "Modernismo e primazia da racionalidade teorética",
+        "verdict": "uses",
+        "source_refs": [
+          "p.2/L035-041",
+          "p.3/L130-143",
+          "p.4/L268-283"
+        ],
+        "quote": "",
+        "note": "O modernismo é caracterizado e serve de contraponto estruturante ao argumento."
+      },
+      {
+        "item_id": "T3",
+        "name": "'Após o modernismo' e a recuperação da razão prática",
+        "verdict": "uses",
+        "source_refs": [
+          "p.3/L144-181",
+          "p.2/L120-129"
+        ],
+        "quote": "",
+        "note": "A segunda transformação de Toulmin e o 'após o modernismo' estruturam o argumento."
+      },
+      {
+        "item_id": "T4",
+        "name": "Pós-modernismo",
+        "verdict": "discusses",
+        "source_refs": [
+          "p.3/L147-151",
+          "p.3/L172-181",
+          "p.8/L645-647"
+        ],
+        "quote": "",
+        "note": "O pós-modernismo é mobilizado e contrastado, mas o artigo adota um 'após o modernismo' distinto."
+      },
+      {
+        "item_id": "T5",
+        "name": "Sociologia das elites",
+        "verdict": "uses",
+        "source_refs": [
+          "p.5/L373-374",
+          "p.5/L386-429",
+          "p.7/L512-519"
+        ],
+        "quote": "",
+        "note": "É uma das três tradições sociológicas que estruturam as duas agendas."
+      },
+      {
+        "item_id": "T6",
+        "name": "Sociologia do trabalho e do conhecimento",
+        "verdict": "uses",
+        "source_refs": [
+          "p.5/L376-379",
+          "p.6/L430-461",
+          "p.7/L538-565"
+        ],
+        "quote": "",
+        "note": "Estrutura a agenda sobre trabalho e habilidades em estratégia."
+      },
+      {
+        "item_id": "T7",
+        "name": "Sociologia da ciência e da tecnologia (CTS)",
+        "verdict": "uses",
+        "source_refs": [
+          "p.5/L379-382",
+          "p.6/L462-495",
+          "p.7/L566-605"
+        ],
+        "quote": "",
+        "note": "Estrutura a agenda sobre tecnologias da estratégia, citando Latour e Woolgar."
+      },
+      {
+        "item_id": "T8",
+        "name": "Tradição mintzberguiana e estratégia emergente",
+        "verdict": "discusses",
+        "source_refs": [
+          "p.8/L684-714",
+          "p.6/L443-449",
+          "p.7/L543-548"
+        ],
+        "quote": "",
+        "note": "Mintzberg é debatido e criticado; a conclusão propõe uma agenda pós-Mintzberg."
+      },
+      {
+        "item_id": "T9",
+        "name": "Escola do planejamento estratégico",
+        "verdict": "discusses",
+        "source_refs": [
+          "p.4/L237-245",
+          "p.4/L277-283",
+          "p.8/L651-653"
+        ],
+        "quote": "",
+        "note": "O planejamento de Ansoff e outros é descrito historicamente como corrente marginalizada, a ser recuperada."
+      },
+      {
+        "item_id": "T10",
+        "name": "Economia industrial positivista da estratégia",
+        "verdict": "discusses",
+        "source_refs": [
+          "p.4/L245-269",
+          "p.4/L284-289"
+        ],
+        "quote": "",
+        "note": "A 'ciência positiva' de Harvard é descrita e criticada como expressão do modernismo."
+      },
+      {
+        "item_id": "T11",
+        "name": "Modo 2 de produção de conhecimento / pesquisa engajada",
+        "verdict": "discusses",
+        "source_refs": [
+          "p.3/L190-199"
+        ],
+        "quote": "",
+        "note": "Modo 1 e Modo 2 são mencionados com a lógica da transição para a pesquisa engajada."
+      },
+      {
+        "item_id": "T12",
+        "name": "Sociologia institucional comparativa",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": "Aparece apenas como exemplo de ramo sociológico possível, na conclusão."
+      },
+      {
+        "item_id": "T13",
+        "name": "Teoria ator-rede (TAR)",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": "Não há menção à teoria ator-rede."
+      },
+      {
+        "item_id": "T14",
+        "name": "Teoria dos stakeholders",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": "Ausente."
+      },
+      {
+        "item_id": "T15",
+        "name": "Teoria da estruturação (Giddens)",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": "Ausente."
+      },
+      {
+        "item_id": "T16",
+        "name": "Teoria da agência",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": "Ausente."
+      }
+    ],
+    "key_concepts": [
+      {
+        "concept": "Após o modernismo",
+        "definition": "Posição que incorpora a ciência racional modernista a um contexto mais amplo de prática racional. É mais inclusiva e pragmática que o modernismo e o pós-modernismo e permite pluralidade de práticas e de métodos.",
+        "quote": "Não se trata de uma simples rejeição pós-moderna às ciências racionais, mas sim de sua incorporação a um contexto mais amplo de prática racional.",
+        "source_refs": [
+          "p.3"
+        ]
+      },
+      {
+        "concept": "Estratégia como prática social",
+        "definition": "Concepção da estratégia não só como atributo das organizações, mas como atividade realizada pelas pessoas, semelhante a qualquer outra prática social. Isso desloca o nível de análise para o campo da estratégia e para os praticantes.",
+        "quote": "A estratégia é algo que as pessoas fazem.",
+        "source_refs": [
+          "p.2",
+          "p.5"
+        ]
+      },
+      {
+        "concept": "Agenda dupla (sociológica e gerencial)",
+        "definition": "Programa de pesquisa com duas partes. A agenda sociológica compreende as práticas da estratégia na sociedade (elites, habilidades e tecnologias). A agenda gerencial transforma essa compreensão em vantagens para a prática.",
+        "quote": "uma agenda sociológica, preocupada em compreender práticas importantes na nossa sociedade, e uma agenda gerencial, preocupada em transformar essa compreensão sociológica em vantagens para a prática",
+        "source_refs": [
+          "p.2",
+          "p.5"
+        ]
+      },
+      {
+        "concept": "Modernismo em estratégia",
+        "definition": "Conjunto de pressupostos epistemológicos herdados da origem da disciplina nos Estados Unidos dos anos 1960: imparcialidade científica, generalização e quantificação, com apoio na teoria econômica. Restringiu a pesquisa e marginalizou a prática.",
+        "quote": "O modernismo manteve a estratégia restrita em termos epistemológicos, pois considerou a imparcialidade científica superior ao engajamento prático, o geral superior ao contextual, e o quantitativo superior ao qualitativo.",
+        "source_refs": [
+          "p.2",
+          "p.4"
+        ]
+      }
+    ],
+    "methodology": {
+      "study_type": "teórico (ensaio argumentativo / artigo convidado de Fórum)",
+      "design": "Ensaio teórico-argumentativo, sem coleta de dados primários, estruturado em quatro etapas: (1) discussão do movimento de recuperação da prática nas ciências sociais e na Administração, com base em Toulmin, e do contraste entre modernismo e \"após o modernismo\"; (2) análise histórica de como a estratégia ficou presa à trajetória modernista (planejamento de Ansoff versus Chandler/Harvard e a teoria econômica), com evidências secundárias da literatura; (3) proposição de uma agenda dupla, sociológica e gerencial, ilustrada com as sociologias das elites, do trabalho e da ciência e tecnologia; (4) discussão das implicações para os métodos de pesquisa e conclusões, incluindo a relação com a tradição mintzberguiana (agenda pós-Mintzberg). O autor afirma que o conteúdo da agenda não pretende ser exaustivo, mas ilustrativo. Não há N próprio; os dados numéricos citados (por exemplo, 14 artigos de estudo de caso em 20 anos do SMJ, 80% de autores norte-americanos, pesquisa com mais de 100 CEOs) provêm de estudos de terceiros.",
+      "sample_type": "Não se aplica: o artigo não reporta amostra própria, por ser um ensaio teórico.",
+      "sample_size": null,
+      "sector": "Não se aplica a um setor específico: o objeto é o campo da pesquisa e da prática em estratégia, com exemplos ilustrativos da literatura (consultorias estratégicas, grandes empresas americanas).",
+      "period": "Não se aplica: o artigo não descreve período de coleta de dados. A análise histórica abrange a origem da estratégia nos anos 1960 até o momento da publicação (2004).",
+      "methods": [
+        "Ensaio teórico-argumentativo",
+        "Revisão seletiva e interpretativa da literatura (filosofia, sociologia, estratégia, estudos organizacionais)",
+        "Análise histórica da trajetória modernista da pesquisa em estratégia, com apoio em dados secundários de terceiros",
+        "Proposição de uma agenda de pesquisa dupla (sociológica e gerencial)",
+        "Recomendação de métodos: pesquisa quantitativa com variável dependente ampliada, etnografia, pesquisa-ação e auto-investigação dos praticantes"
+      ],
+      "analysis_note": "Não há procedimento formal de análise de dados. A argumentação é conceitual e interpretativa, ilustrada por estudos de terceiros (por exemplo, Samra-Fredericks, Hodgkinson e Wright, Blackler et al., Eden e Ackerman).",
+      "source_refs": [
+        "p.2",
+        "p.3",
+        "p.4",
+        "p.5",
+        "p.6",
+        "p.7",
+        "p.8"
+      ]
+    },
+    "main_findings": [
+      {
+        "finding": "A pesquisa em estratégia ficou presa às suposições modernistas da sua origem nos Estados Unidos dos anos 1960. A \"ciência positiva\" de Harvard e a base na teoria econômica marginalizaram a tradição do planejamento, voltada à prática.",
+        "type": "proposition",
+        "quote": "A “ciência positiva” de Harvard se tornou modelo para a pesquisa em estratégia porque combinava com as condições de origem da disciplina. Mas, depois, a estratégia ficou presa nessas condições.",
+        "source_refs": [
+          "p.4"
+        ]
+      },
+      {
+        "finding": "O autor cita evidências de terceiros da marginalização da pesquisa qualitativa e da distância em relação à prática: poucos estudos de caso no SMJ, 80% de autores norte-americanos e baixo conhecimento do periódico entre CEOs.",
+        "type": "empirical",
+        "quote": "o Strategic Management Journal publicou somente 14 artigos baseados em estudos de caso em seus 20 primeiros anos de existência",
+        "source_refs": [
+          "p.4"
+        ]
+      },
+      {
+        "finding": "O \"após o modernismo\" abre espaço para uma pesquisa em estratégia mais plural e voltada à prática, e os pesquisadores europeus estão particularmente bem posicionados para essa transformação, devido à tradição qualitativa e à proximidade entre academia e prática.",
+        "type": "proposition",
+        "quote": "os pesquisadores europeus estão em uma posição particularmente favorável para fazer essa transformação no sentido de aproximar a pesquisa em estratégia à prática.",
+        "source_refs": [
+          "p.3"
+        ]
+      },
+      {
+        "finding": "Tratar a estratégia como prática social desloca o nível de análise para acima da firma (o campo da estratégia e seus efeitos na sociedade) e para abaixo dela (os praticantes e seus papéis), em vez de privilegiar a performance da firma.",
+        "type": "proposition",
+        "quote": "aceitar a estratégia como uma prática social envolve a recusa em privilegiar a performance da firma, em benefício da performance do campo como um todo ou dos praticantes da estratégia individualmente.",
+        "source_refs": [
+          "p.5"
+        ]
+      },
+      {
+        "finding": "A agenda sociológica propõe estudar as elites da estratégia (formação, carreira, papéis e redes, variações no tempo e no espaço), o trabalho e as habilidades estratégicas (da transição do planejamento centralizado para o disperso) e as tecnologias da estratégia (desenvolvimento, uso e dimensão política das ferramentas).",
+        "type": "model",
+        "quote": "Pode-se construir também uma agenda equivalente para o processo de se fazer estratégia.",
+        "source_refs": [
+          "p.5",
+          "p.6"
+        ]
+      },
+      {
+        "finding": "A agenda gerencial traduz a compreensão sociológica em ganhos práticos: como alguém se torna estrategista, quais habilidades os estrategistas necessitam e como adquiri-las, e como as ferramentas estratégicas podem ser mais bem usadas, desenhadas e disseminadas.",
+        "type": "model",
+        "quote": "como alguém se torna estrategista?",
+        "source_refs": [
+          "p.6",
+          "p.7"
+        ]
+      },
+      {
+        "finding": "A agenda dupla exige ampliar os métodos. A pesquisa quantitativa mantém seu lugar, com a variável dependente ampliada, mas o cumprimento da agenda gerencial exige rupturas mais bruscas com a imparcialidade modernista, por meio de etnografia, pesquisa-ação e auto-investigação dos praticantes.",
+        "type": "proposition",
+        "quote": "Compreender e moldar a prática da estratégia requer um envolvimento profundo.",
+        "source_refs": [
+          "p.7",
+          "p.8"
+        ]
+      },
+      {
+        "finding": "A estratégia formal importa mais do que Mintzberg reconhece, pois tem ramificações para pessoas e sociedades. A agenda após o modernismo é, portanto, também uma agenda pós-Mintzberg.",
+        "type": "proposition",
+        "quote": "A agenda de pesquisa após o modernismo constitui, portanto, também uma agenda pós-Mintzberg.",
+        "source_refs": [
+          "p.8"
+        ]
+      }
+    ],
+    "contribution": {
+      "theoretical": "Propõe reposicionar a pesquisa em estratégia do modernismo e da economia para o \"após o modernismo\" e a sociologia, com base na recuperação da razão prática. Formula uma agenda dupla (sociológica e gerencial) ancorada nas sociologias das elites, do trabalho e da ciência e tecnologia. Reconhece a estratégia como prática social e propõe uma agenda pós-Mintzberg que leva a estratégia formal a sério.",
+      "practical": "Aponta questões de interesse direto para gestores, estudantes e consultorias: como alguém se torna estrategista, quais habilidades são necessárias e como adquiri-las, e como desenhar e usar melhor as ferramentas e tecnologias estratégicas. Sugere ainda que a compreensão da \"vida em laboratório\" de modelos bem-sucedidos de criação e disseminação de tecnologias, como o de Porter, pode beneficiar escolas de Administração e consultorias."
+    }
+  },
+  "human_review": {
+    "reviewed": false,
+    "reviewer_id": "",
+    "reviewed_at": null,
+    "changes_summary": ""
+  }
+}

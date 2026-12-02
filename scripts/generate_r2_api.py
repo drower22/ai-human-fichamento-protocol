@@ -12,7 +12,6 @@ E verifica os da API com:
 
 Uso: scripts/generate_r2_api.py [A17 A18 ...]
 """
-import shutil
 import sys
 from pathlib import Path
 
@@ -30,8 +29,16 @@ ARTS = [a for a in sys.argv[1:] if a.startswith("A")] or \
 out_dir = paths.DATA / "fichamentos" / "round2" / "ai-api"
 out_dir.mkdir(parents=True, exist_ok=True)
 
+# desvia a escrita de generate_article (que usa source "ai") direto para
+# ai-api/ — assim os fichamentos assistidos em round2/ai/ NÃO são tocados
+_orig = paths.fichamento_path
+def _patched(round_, article_id, source):
+    if source == "ai" and round_ == 2:
+        return out_dir / _orig(round_, article_id, source).name
+    return _orig(round_, article_id, source)
+paths.fichamento_path = _patched
+
 for art in ARTS:
-    std = paths.fichamento_path(2, art, "ai")
     f = None
     for attempt in range(3):
         try:
@@ -50,9 +57,4 @@ for art in ARTS:
     if f is None:
         print(f"{art}: não gerado (ver mensagens acima)")
         continue
-    if f is None:
-        print(f"{art}: não gerado (ver mensagens acima)")
-        continue
-    dest = out_dir / std.name
-    shutil.move(str(std), dest)
-    print(f"{art}: -> {dest.relative_to(paths.ROOT)}")
+    print(f"{art}: -> {(out_dir / (f'F-R2-{art}-AI.json')).relative_to(paths.ROOT)}")

@@ -1,0 +1,392 @@
+{
+  "schema_version": "1.0.0",
+  "fichamento_id": "F-R2-A18-AI",
+  "article_id": "A18",
+  "round": 2,
+  "source": "ai",
+  "generator": {
+    "kind": "ai",
+    "provider": "anthropic",
+    "model": "anthropic/claude-sonnet-5-5",
+    "prompt_version": "1.1.0-calibrated",
+    "temperature": 1.0,
+    "seed": null,
+    "generated_at": "2026-12-02T13:03:21.124846Z",
+    "input_tokens": 37900,
+    "output_tokens": 8533,
+    "latency_s": 58.58,
+    "md_sha256": "e16d8cfa3ddad761c35f6069bff23d7fc3c4352d038ec46b1cd4352caef72d45",
+    "forced": false,
+    "verdicts_prompt_version": "1.1.0-theory-verdicts"
+  },
+  "content": {
+    "executive_summary": "O artigo busca compreender como a estratégia se torna uma prática social em contextos submetidos a lógicas diversas da lógica capitalista, que os autores apontam como o lócus por excelência da estratégia empresarial. A lacuna indicada é dupla. A comunidade da estratégia como prática deu pouca atenção a estudos baseados em narrativas e há poucos estudos sobre organizações híbridas ou do terceiro setor. O referencial parte da estratégia como prática social (práxis, práticas e praticantes) e do modelo narrativo de Fenton e Langley (2011). Os autores acrescentam a esse modelo os processos de sensegiving e sensemaking, a partir de La Ville e Mounoud, e a ideia dos textos da estratégia. O método é uma pesquisa narrativa em um empreendimento social de Curitiba (nome fictício \"Empreendendo um Sonho\"), que busca potencializar Escolas de Educação Especial por meio da gestão. A coleta ocorreu de outubro/2014 a fevereiro/2015. Reuniu 7 entrevistas narrativas (cerca de 400 minutos), documentos e observação não participante (cerca de 960 minutos). A análise usou a Tipologia das Narrativas Empreendedoras de O'Connor (2002) e as características narrativas de Pentland (1999). Os resultados indicam que a narrativa com os investidores é carregada de histórias situacionais e a narrativa com as escolas atendidas é carregada de histórias genéricas. O sentido é negociado entre estrategistas, investidores e atendidos. A legitimidade se apoia nas histórias pessoais e a plausibilidade, nas histórias genéricas e situacionais. Os estrategistas atuam como storytellers e a negociação não é passiva, com resistência e aquiescência. Conclui-se que a estratégia se torna uma prática social quando seus significados são compartilhados no novo espaço e passam a orientar a práxis cotidiana. Isso exige um exercício qualificado de escrita (sensegiving) e leitura (sensemaking) mediado por textos da estratégia. A contribuição é teórica, ao desvelar o processo, e gerencial, ao destacar a clareza discursiva e o domínio material-técnico dos estrategistas. A limitação declarada é a pouca atenção ao contexto institucional.",
+    "research_question": "O artigo não formula uma única questão de pesquisa; declara um objetivo: \"compreender como a estratégia torna-se uma prática social em contextos submetidos a lógicas diversas da lógica capitalista\". A partir dele, os autores delineiam perguntas específicas: a estratégia é uma prática social em qualquer contexto organizacional? As práticas a ela vinculadas são dadas em qualquer contexto organizacional? Qual é o processo de construção dessa prática como social?",
+    "theories": [
+      {
+        "name": "Sensemaking e sensegiving",
+        "tradition": "Estudos organizacionais / construção de sentido (Weick; Gioia e Chittipeddi; Maitlis e Christianson)",
+        "role": "Construtos fundamentais do estudo. O sensegiving é a influência intencional de alguns sujeitos sobre a construção de significados dos outros. O sensemaking é a criação intersubjetiva de significado diante de eventos ambíguos que violam expectativas. Os autores os tomam como o processo pelo qual a estratégia é traduzida e passa a ser compartilhada em um novo contexto.",
+        "source_refs": [
+          "p.6/L183-198",
+          "p.6/L218-227",
+          "p.17/L774-778"
+        ]
+      },
+      {
+        "name": "Abordagem narrativa da estratégia como prática (narrative turn)",
+        "tradition": "Estratégia como prática social / virada narrativa (Fenton e Langley; La Ville e Mounoud)",
+        "role": "Sustenta o modelo de integração das narrativas à estratégia como prática (Figura 1). Os autores o adaptam, acrescentando sensegiving e sensemaking. Também orienta a escolha do paradigma narrativo e a análise dos textos da estratégia.",
+        "source_refs": [
+          "p.4/L140-145",
+          "p.5/L151-177",
+          "p.7/L248-252"
+        ]
+      },
+      {
+        "name": "Jogo de linguagem (abordagem da estratégia baseada na linguagem)",
+        "tradition": "Referência a Wittgenstein por meio de Mantere (2013) e Oliveira e Bulgacov (2013)",
+        "role": "Explica a diferença entre investidores, que compartilham regras e jogam o mesmo jogo de linguagem, e escolas, que não as compartilham. Fundamenta a conclusão de que o sucesso depende da negociação de regras compartilhadas que balizem o jogo de linguagem.",
+        "source_refs": [
+          "p.12/L559-569",
+          "p.13/L615-624",
+          "p.17/L776-781"
+        ]
+      },
+      {
+        "name": "Construção social da realidade",
+        "tradition": "Sociologia do conhecimento (Berger e Luckmann)",
+        "role": "Pressuposto de que a realidade é socialmente construída e intersubjetivamente compartilhada. Sustenta a noção de prática social como modo compartilhado que orienta o desempenho cotidiano.",
+        "source_refs": [
+          "p.4/L127-134"
+        ]
+      }
+    ],
+    "theory_verdicts": [
+      {
+        "item_id": "T1",
+        "name": "Estratégia como prática social (strategy-as-practice, SAP)",
+        "verdict": "uses",
+        "source_refs": [
+          "p.3/L076",
+          "p.4/L120",
+          "p.5/L151",
+          "p.18/L760"
+        ],
+        "quote": "",
+        "note": "SAP estrutura o objetivo, o modelo (Fig. 1) e a conclusão do artigo."
+      },
+      {
+        "item_id": "T2",
+        "name": "Strategizing",
+        "verdict": "uses",
+        "source_refs": [
+          "p.5/L151",
+          "p.5/L171",
+          "p.9/L343"
+        ],
+        "quote": "",
+        "note": "O strategizing é o processo central compreendido por meio dos textos e do sensegiving/sensemaking."
+      },
+      {
+        "item_id": "T3",
+        "name": "Sensemaking",
+        "verdict": "uses",
+        "source_refs": [
+          "p.6/L183",
+          "p.6/L218",
+          "p.17/L775"
+        ],
+        "quote": "",
+        "note": "Constructo central, definido e aplicado à análise e à conclusão."
+      },
+      {
+        "item_id": "T4",
+        "name": "Sensegiving",
+        "verdict": "uses",
+        "source_refs": [
+          "p.6/L192",
+          "p.6/L199",
+          "p.12/L556",
+          "p.17/L775"
+        ],
+        "quote": "",
+        "note": "Constructo central, definido por Gioia e Chittipeddi e aplicado na análise."
+      },
+      {
+        "item_id": "T5",
+        "name": "Pesquisa narrativa / paradigma narrativo organizacional",
+        "verdict": "uses",
+        "source_refs": [
+          "p.7/L232",
+          "p.7/L249",
+          "p.8/L286",
+          "p.5/L151"
+        ],
+        "quote": "",
+        "note": "A pesquisa narrativa e o paradigma narrativo sustentam o desenho do estudo, a análise (O'Connor, Pentland) e o modelo."
+      },
+      {
+        "item_id": "T6",
+        "name": "Textos da estratégia",
+        "verdict": "uses",
+        "source_refs": [
+          "p.5/L160",
+          "p.6/L221",
+          "p.17/L778"
+        ],
+        "quote": "",
+        "note": "Os textos da estratégia são os mediadores centrais do argumento e da conclusão."
+      },
+      {
+        "item_id": "T7",
+        "name": "Jogos de linguagem / abordagem linguística da estratégia",
+        "verdict": "uses",
+        "source_refs": [
+          "p.12/L560",
+          "p.13/L616",
+          "p.16/L699",
+          "p.17/L777"
+        ],
+        "quote": "",
+        "note": "A estratégia como jogo de linguagem (Mantere, Wittgenstein) estrutura a interpretação e a conclusão."
+      },
+      {
+        "item_id": "T8",
+        "name": "Construção social da realidade",
+        "verdict": "discusses",
+        "source_refs": [
+          "p.4/L127"
+        ],
+        "quote": "",
+        "note": "Berger e Luckmann são mobilizados como premissa ontológica, com a definição explícita da realidade socialmente construída, mas o ponto não é desenvolvido adiante."
+      },
+      {
+        "item_id": "T9",
+        "name": "Teorias da prática social",
+        "verdict": "uses",
+        "source_refs": [
+          "p.4/L123",
+          "p.4/L130",
+          "p.13/L621"
+        ],
+        "quote": "",
+        "note": "Usa a definição de prática de Reckwitz e a virada prática como base conceitual e na análise."
+      },
+      {
+        "item_id": "T10",
+        "name": "Teoria da estruturação (regras e recursos)",
+        "verdict": "uses",
+        "source_refs": [
+          "p.4/L139",
+          "p.11/L491",
+          "p.12/L555",
+          "p.13/L615"
+        ],
+        "quote": "",
+        "note": "Regras e recursos (Giddens) são mobilizados repetidamente na análise para explicar como a estratégia se torna prática."
+      },
+      {
+        "item_id": "T11",
+        "name": "Institucionalismo organizacional / lógicas institucionais",
+        "verdict": "discusses",
+        "source_refs": [
+          "p.4/L105",
+          "p.17/L782",
+          "p.17/L796"
+        ],
+        "quote": "",
+        "note": "Menciona a complexidade das lógicas institucionais dissonantes e das organizações híbridas, e reconhece como limitação a falta de atenção ao contexto institucional. A teoria não estrutura o argumento."
+      },
+      {
+        "item_id": "T12",
+        "name": "Storytelling organizacional / estrategista como storyteller",
+        "verdict": "discusses",
+        "source_refs": [
+          "p.16/L735"
+        ],
+        "quote": "",
+        "note": "Os estrategistas são apresentados como storytellers, em linha com os achados de Boje e Samra-Fredericks. É um desdobramento dos resultados, não a lente."
+      },
+      {
+        "item_id": "T13",
+        "name": "Teoria dos stakeholders",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T14",
+        "name": "Isomorfismo institucional",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T15",
+        "name": "Aprendizagem organizacional",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T16",
+        "name": "Sociologia da tradução / teoria ator-rede",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": "Fala em tradução da estratégia, mas sem mobilizar a sociologia da tradução ou a teoria ator-rede. Cooren aparece apenas nas referências."
+      }
+    ],
+    "key_concepts": [
+      {
+        "concept": "Estratégia como prática social (práxis, práticas e praticantes)",
+        "definition": "Perspectiva em que a estratégia é entendida como realização de pessoas nas organizações e não como ativo organizacional. Seus elementos centrais são as atividades (práxis), o que os sujeitos produzem e reconstroem (práticas), os praticantes e o strategizing. As práticas sociais relacionam-se ao modo rotinizado e compartilhado que orienta a ação cotidiana e a regras e recursos que estruturam a ação.",
+        "quote": "Uma prática é assim o modo rotinizado como os corpos se movem, como os objetos são usados, como os sujeitos são tratados, as coisas são descritas e o mundo é compreendido",
+        "source_refs": [
+          "p.3/L76-80",
+          "p.4/L129-140"
+        ]
+      },
+      {
+        "concept": "Sensegiving e sensemaking",
+        "definition": "O sensemaking é o processo social de criação intersubjetiva de significado para eventos novos ou ambíguos. O sensegiving é o esforço intencional de alguns sujeitos de influenciar a construção de significados dos outros a partir de uma perspectiva preferencial. A negociação entre ambos é que faz surgir os textos da estratégia.",
+        "quote": "O sensegiving, por sua vez, possui um elemento de intencionalidade em que são empreendidos esforços por parte de alguns sujeitos para influenciar a construção de significados dos outros",
+        "source_refs": [
+          "p.6/L183-198",
+          "p.5/L162-172"
+        ]
+      },
+      {
+        "concept": "Textos da estratégia",
+        "definition": "Textos concretos (como planos de negócios e planos estratégicos), com dimensões discursiva e material (artefatos visuais e textuais). Resultam da negociação de significados entre sensegiving e sensemaking, são carregados de regras e recursos das práticas sociais e mediam a tradução da estratégia para novos contextos.",
+        "quote": "Os textos da estratégia (em sua dimensão discursiva e material) aparecem como os principais mediadores, carregados de aspectos simbólicos",
+        "source_refs": [
+          "p.5/L164-172",
+          "p.17/L778-781"
+        ]
+      },
+      {
+        "concept": "Tipologia das Narrativas Empreendedoras (histórias pessoais, genéricas e situacionais)",
+        "definition": "Tipologia de O'Connor (2002), adaptada pelos autores. As histórias pessoais compreendem as histórias sobre a fundação e as visionárias. As genéricas compreendem as de marketing e as da estratégia. As situacionais compreendem as históricas e as convencionais. Associam-se aos níveis micro, micro-meso e macro de análise.",
+        "quote": "Na Tipologia, O’Connor (2002) trabalha com três tipos de categorias de narrativas, as quais foram adaptadas para esta pesquisa",
+        "source_refs": [
+          "p.8/L289-293",
+          "p.8/L294-322",
+          "p.8/L326-331"
+        ]
+      }
+    ],
+    "methodology": {
+      "study_type": "empírico (qualitativo, pesquisa narrativa)",
+      "design": "Pesquisa narrativa, em paradigma narrativo, com unidade social de análise única: uma organização do terceiro setor/empreendimento social, criada em 2008 em Curitiba/PR (nome fictício \"Empreendendo um Sonho\"), que atua com gestão para Escolas de Educação Especial. A imersão no campo foi profunda, com acesso amplo e irrestrito. O sample_size informado (7) refere-se ao número de entrevistas narrativas; o estudo trata de um único caso e não indica N de participantes além disso.",
+      "sample_type": "Caso único intencional: organização escolhida por destaque nacional (prêmios) e pelo acesso concedido. Entrevistados: fundadores, principais colaboradores, investidores e público atendido.",
+      "sample_size": 7,
+      "sector": "Terceiro setor / empreendimento social (educação especial)",
+      "period": "Coleta de dados entre outubro/2014 e fevereiro/2015 (cerca de 5 meses de imersão)",
+      "methods": [
+        "7 entrevistas narrativas (cerca de 400 minutos), integralmente transcritas, com fundadores, principais colaboradores, investidores e público atendido",
+        "Coleta de documentos (Modelo de Negócios, Planejamento Estratégico, Relatórios Corporativos, materiais de divulgação, promoção e marketing)",
+        "Observação não participante, em abordagem naturalística, de eventos organizacionais (Café de Boas Práticas, Voluntariado Corporativo, Premiação Melhores do IDEE, reuniões de acompanhamento da Assessoria Administrativa), com cerca de 960 minutos registrados por áudio, imagens quando pertinentes e diário de campo",
+        "Análise com base nos cinco pontos da estrutura da narrativa de Pentland (1999): sequência temporal, atores focais, voz narrativa, padrões de referência para avaliação e outros indicadores de conteúdo e contexto",
+        "Categorização das narrativas pela Tipologia das Narrativas Empreendedoras de O'Connor (2002), adaptada",
+        "Construção de mapas mentais para organizar as narrativas e identificar as tipologias, seguindo um plano de análise (Figura 2, cujo conteúdo detalhado não está legível no texto extraído)",
+        "Construção da narrativa de pesquisa a partir de idas e vindas ao campo, da análise sistemática dos dados e da orientação teórica"
+      ],
+      "analysis_note": "As narrativas foram relacionadas aos níveis micro (histórias pessoais/praticantes), micro-meso (histórias genéricas/práxis, textos e sensegiving-sensemaking) e macro (histórias situacionais/práticas). A Figura 2 (processo de análise) e a Tabela 2 aparecem fragmentadas na extração, e as etapas são descritas apenas no que o texto permite ler.",
+      "source_refs": [
+        "p.7/L232-285",
+        "p.8/L286-293",
+        "p.8/L326-331",
+        "p.9/L333-349",
+        "p.10/L352-404"
+      ]
+    },
+    "main_findings": [
+      {
+        "finding": "A narrativa desenvolvida na conversação com os investidores é carregada de histórias situacionais (elementos históricos e convencionais) e articula elementos das grandes narrativas da estratégia, com o objetivo de convencer para o investimento. A práxis envolve apresentação de propostas, negociações e demonstração do binômio investimento-retorno. O conhecimento das regras desse jogo de linguagem coincide com o início do fechamento de parcerias.",
+        "type": "empirical",
+        "quote": "a narrativa desenvolvida na conversação com os investidores é carregada de histórias situacionais e articulam elementos das grandes narrativas da estratégia",
+        "source_refs": [
+          "p.15/L676-678",
+          "p.15/L685-696",
+          "p.16/L698-700"
+        ]
+      },
+      {
+        "finding": "A narrativa desenvolvida na conversação com o público atendido (Escolas de Educação Especial) é carregada de histórias genéricas, em que se articulam textos e artefatos no fazer cotidiano de práxis situadas. Envolve diagnósticos, procedimentos, planejamento, controles e resultados, traduzindo as grandes narrativas da estratégia para o novo contexto.",
+        "type": "empirical",
+        "quote": "a narrativa desenvolvida na conversação com o público atendido (Escolas de Educação Especial) é carregada de histórias genéricas",
+        "source_refs": [
+          "p.15/L678-680",
+          "p.16/L701-713"
+        ]
+      },
+      {
+        "finding": "O sentido dado pelos estrategistas e construído pelos diferentes praticantes (estrategistas, investidores e atendidos) ocorre em um processo narrativo de negociação de significado. A legitimidade se assenta nas histórias pessoais (fundação e visionárias). A plausibilidade se assenta nas histórias genéricas (atendidos) e situacionais (investidores).",
+        "type": "empirical",
+        "quote": "cuja legitimidade está assentada nas histórias pessoais e cuja plausibilidade nas histórias genéricas (atendidos) e situacionais (investidores)",
+        "source_refs": [
+          "p.15/L680-684",
+          "p.16/L714-726"
+        ]
+      },
+      {
+        "finding": "No contexto das escolas atendidas e do terceiro setor, a estratégia, seus conceitos, práticas, práxis e significados são desconhecidos e de difícil assimilação. O sensemaking esbarra na linguagem não compartilhada, por isso a estratégia precisou ser traduzida por sensegiving e por textos da estratégia.",
+        "type": "empirical",
+        "quote": "a estratégia, seus conceitos, práticas, práxis e significados, são desconhecidos e de difícil assimilação",
+        "source_refs": [
+          "p.17/L762-772",
+          "p.13/L615-624"
+        ]
+      },
+      {
+        "finding": "Os estrategistas assumem papel fundamental como storytellers, responsáveis por articular discursos legítimos e plausíveis na tradução da estratégia. O processo de negociação de sentidos não é passivo: há negociação ativa, com pontos de resistência e aquiescência, e construção conjunta dos significados.",
+        "type": "empirical",
+        "quote": "o processo de negociação de sentidos, no sensegiving e sensemaking, não é passivo; há uma negociação ativa, com pontos de resistência e aquiescência",
+        "source_refs": [
+          "p.16/L735-748"
+        ]
+      },
+      {
+        "finding": "O empreendimento só começou a se desenvolver quando os fundadores passaram a encadear discursivamente as regras e os recursos das práticas sociais do campo dos negócios em um processo de sensegiving. Com isso conseguiram engajar os investidores e fechar a primeira parceria.",
+        "type": "empirical",
+        "quote": "o empreendimento só começou a se desenvolver a partir do momento em que os empreendedores passaram a encadear discursivamente",
+        "source_refs": [
+          "p.12/L521-527",
+          "p.12/L551-558"
+        ]
+      },
+      {
+        "finding": "Modelo do processo de construção da estratégia como prática social (Figura 3). O negócio situa-se entre dois mundos, o dos investidores (práticas corporativas compartilhadas) e o do público-alvo (propósito da causa), que se encontram no papel dos praticantes da estratégia como articuladores de sentido. A figura em si não está legível na extração; sua descrição vem do texto.",
+        "type": "model",
+        "quote": "o negócio da Empreendendo um Sonho localiza-se entre dois mundos distintos",
+        "source_refs": [
+          "p.14/L660-663",
+          "p.15/L666-675"
+        ]
+      },
+      {
+        "finding": "Conclusão teórica: a estratégia torna-se uma prática social em um contexto onde não o é na medida em que seus significados passam a ser compartilhados no novo espaço e orientam a práxis cotidiana. Isso se dá por um exercício qualificado de escrita (sensegiving) e leitura (sensemaking), com sucesso quando regras compartilhadas são negociadas para balizar o jogo de linguagem. Os textos da estratégia atuam como mediadores.",
+        "type": "proposition",
+        "quote": "A estratégia torna-se uma prática social, portanto, na medida em que seus significados passam a ser compartilhados nesse novo espaço e, então, passam a orientar as atividades (práxis) cotidianas da estratégia.",
+        "source_refs": [
+          "p.17/L772-781"
+        ]
+      }
+    ],
+    "contribution": {
+      "theoretical": "Avança a compreensão do processo pelo qual a estratégia se torna uma prática social a partir da ação dos sujeitos, tema que os autores indicam como pouco explorado. Também amplia a pesquisa narrativa na estratégia como prática e leva essa perspectiva a organizações híbridas e do terceiro setor. Os autores acrescentam sensegiving e sensemaking ao modelo narrativo de Fenton e Langley (2011) e indicam a coconstitutividade das dimensões material e discursiva. Declaram como limitação a pouca atenção ao contexto institucional do negócio. Sugerem estudos futuros com metodologias que integrem o material e o discursivo e estudos sobre a institucionalização de práticas estratégicas em organizações híbridas.",
+      "practical": "Os autores apontam implicações gerenciais: a clareza discursiva e o domínio material-técnico empoderam os estrategistas na tradução da estratégia e no encorajamento do engajamento dos praticantes. Destacam ainda a competência de articular as grandes narrativas e suas práticas associadas, com apoio na legitimidade das narrativas pessoais, para difundir novas práticas de fazer estratégia."
+    }
+  },
+  "human_review": {
+    "reviewed": false,
+    "reviewer_id": "",
+    "reviewed_at": null,
+    "changes_summary": ""
+  }
+}

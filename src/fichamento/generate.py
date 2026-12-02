@@ -8,6 +8,7 @@ the manifest and flags the resulting fichamento (``generator.forced``).
 from __future__ import annotations
 
 import json
+import re
 import time
 from datetime import datetime, timezone
 
@@ -42,6 +43,31 @@ SCHEMA_HINT = """{
 }"""
 
 
+_REF_RANGE_FIX = re.compile(r"(L\d+)-L(\d+)")
+
+
+def _normalize(obj):
+    """Modelos às vezes escrevem L054-L060; o schema exige L054-060.
+    Normaliza recursivamente antes da validação."""
+    if isinstance(obj, str):
+        return _REF_RANGE_FIX.sub(r"\1-\2", obj)
+    if isinstance(obj, list):
+        return [_normalize(x) for x in obj]
+    if isinstance(obj, dict):
+        return {k: _normalize(v) for k, v in obj.items()}
+    return obj
+
+
+def _fix_null_strings(data: dict) -> None:
+    """Claude às vezes devolve null em contribution.{theoretical,practical},
+    que são str obrigatórias."""
+    cb = data.get("contribution")
+    if isinstance(cb, dict):
+        for k in ("theoretical", "practical"):
+            if cb.get(k) is None:
+                cb[k] = ""
+
+
 def classify_theory_pool(
     article_id: str,
     round_: int,
@@ -72,6 +98,7 @@ def classify_theory_pool(
         document=md,
     )
     data, _ = _call_model(model, prompt, temperature)
+    data = _normalize(data)
     by_id = {i.item_id: i for i in pool.items}
     verdicts = [
         TheoryVerdict(
@@ -128,8 +155,9 @@ def generate_article(
 
     t0 = time.time()
     data, meta = _call_model(model, prompt, temperature)
+    _fix_null_strings(data)
     try:
-        content = FichamentoContent.model_validate(data)
+        content = FichamentoContent.model_validate(_normalize(data))
     except Exception as e:
         # one repair retry: show the model its own validation error
         retry_prompt = (
@@ -138,6 +166,8 @@ def generate_article(
               f"schema ({e}). Responda novamente APENAS o JSON corrigido."
         )
         data, meta2 = _call_model(model, retry_prompt, temperature)
+        data = _normalize(data)
+        _fix_null_strings(data)
         content = FichamentoContent.model_validate(data)
         meta = {k: (meta.get(k) or 0) + (meta2.get(k) or 0) or None for k in meta}
 

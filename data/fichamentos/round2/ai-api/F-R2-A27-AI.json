@@ -1,0 +1,361 @@
+{
+  "schema_version": "1.0.0",
+  "fichamento_id": "F-R2-A27-AI",
+  "article_id": "A27",
+  "round": 2,
+  "source": "ai",
+  "generator": {
+    "kind": "ai",
+    "provider": "anthropic",
+    "model": "anthropic/claude-sonnet-5-5",
+    "prompt_version": "1.1.0-calibrated",
+    "temperature": 1.0,
+    "seed": null,
+    "generated_at": "2026-12-02T13:32:43.441382Z",
+    "input_tokens": 60215,
+    "output_tokens": 8154,
+    "latency_s": 59.85,
+    "md_sha256": "ad155a22209fd61b4cc6bfc59b3b11a672fbd882fb5ec526f468a149475042de",
+    "forced": false,
+    "verdicts_prompt_version": "1.1.0-theory-verdicts"
+  },
+  "content": {
+    "executive_summary": "O artigo trata de um quebra-cabeça da teoria das rotinas: como a interdependência entre rotinas ajuda a coordenar as demandas concorrentes por padronização e flexibilidade. O contexto são as rotinas de serviços profissionais, que exigem alto grau de customização, mas também consistência, responsabilização (accountability) e eficiência. Os autores partem da visão performativa das rotinas (Feldman e Pentland), em que padronização e flexibilidade são padrões ostensivos que coexistem. Usam também a noção de interdependência de Thompson (1967) e a literatura sobre ecologias de rotinas e embeddedness. O estudo é uma etnografia da rotina de avaliação de negócios (deal appraisal routine, DAR) no resseguro de catástrofes patrimoniais dos EUA. Três pesquisadores passaram 280 dias em campo, em 11 empresas de Londres e/ou Bermudas. O recorte analisa 24 subscritores (underwriters) e 159 observações etnográficas, além de entrevistas e documentos. A análise passou por vários ciclos: códigos in vivo, fluxograma da rotina, três fases empíricas, desempenhos padronizadores e customizadores, identificação de quatro rotinas que se cruzam com a DAR e de interseções obrigatórias ou discricionárias. Os achados mostram que cada rotina que se cruza amplifica a pressão para um dos padrões e funciona como impulso que orienta o profissional. O subscritor reconhece esse impulso e depois se reorienta para o padrão oposto. Esse equilíbrio ocorre dentro de cada tarefa, e os autores o denominam interdependência recíproca de tarefas. A planilha de rating (artefato central) registra as decisões e sustenta a consistência e a trilha de auditoria. Artefatos suplementares transportam o conhecimento das rotinas que se cruzam. A contribuição é um arcabouço dinâmico que amplia a visão sobre a ênfase variável dos padrões ostensivos, os micromecanismos de embeddedness e ecologias de rotinas, o papel da habilidade profissional e o papel dos artefatos. Os autores indicam condições de contorno e agendas de pesquisa.",
+    "research_question": "Questão explícita: \"How is routine interdependence implicated in coordinating competing demands for standardization and flexibility in the context of professional service routines?\" (Como a interdependência entre rotinas está implicada na coordenação das demandas concorrentes por padronização e flexibilidade no contexto de rotinas de serviços profissionais?).",
+    "theories": [
+      {
+        "name": "Visão performativa das rotinas (aspectos ostensivo e performativo)",
+        "tradition": "Teoria das rotinas organizacionais (Feldman e Pentland, D'Adderio, Turner e Rindova)",
+        "role": "Base teórica central. Concebe padronização e flexibilidade como padrões ostensivos que coexistem e são encenados por meio de performances.",
+        "source_refs": [
+          "p.3/L197-216",
+          "p.3/L217-222",
+          "p.4/L233-252"
+        ]
+      },
+      {
+        "name": "Interdependência de Thompson (sequencial e recíproca)",
+        "tradition": "Teoria organizacional / administração (Thompson, 1967)",
+        "role": "Fundamenta o conceito de interdependência recíproca de tarefas, que descreve o equilíbrio entre os padrões dentro de cada tarefa.",
+        "source_refs": [
+          "p.10/L1073-1083",
+          "p.18/L2108-2110",
+          "p.20/L2319-2323"
+        ]
+      },
+      {
+        "name": "Atenção sequencial (Cyert e March) e visão inicial de separação entre padronização e flexibilidade",
+        "tradition": "Teoria comportamental da firma / teoria evolucionária das rotinas",
+        "role": "Visão anterior, contrastada com a visão performativa. Trata os dois polos como separados e priorizados um de cada vez.",
+        "source_refs": [
+          "p.3/L173-190",
+          "p.3/L191-197"
+        ]
+      },
+      {
+        "name": "Ecologias de rotinas e embeddedness de rotinas",
+        "tradition": "Teoria das rotinas (Birnholtz et al.; Howard-Grenville; D'Adderio)",
+        "role": "Literatura sobre como rotinas interdependentes coordenam padrões coexistentes. O estudo explica os micromecanismos pelos quais as sobreposições (embeddedness) são encenadas.",
+        "source_refs": [
+          "p.5/L341-391",
+          "p.20/L2282-2309"
+        ]
+      }
+    ],
+    "theory_verdicts": [
+      {
+        "item_id": "T1",
+        "name": "Dinâmica de rotinas — visão performativa (ostensive/performative)",
+        "verdict": "uses",
+        "source_refs": [
+          "p.3/L207-216",
+          "p.3/L217-218",
+          "p.18/L2127-2135"
+        ],
+        "quote": "",
+        "note": "O quadro performativo (aspectos ostensivo e performativo) estrutura todo o argumento sobre padrões ostensivos coexistentes."
+      },
+      {
+        "item_id": "T2",
+        "name": "A tensão padronização–flexibilidade",
+        "verdict": "uses",
+        "source_refs": [
+          "p.2/L57-60",
+          "p.3/L158-172",
+          "p.20/L2259-2264"
+        ],
+        "quote": "",
+        "note": "A tensão padronização–flexibilidade é a questão central de pesquisa."
+      },
+      {
+        "item_id": "T3",
+        "name": "Padrões ostensivos coexistentes e performance seletiva",
+        "verdict": "uses",
+        "source_refs": [
+          "p.4/L217-252",
+          "p.19/L2181-2230"
+        ],
+        "quote": "",
+        "note": "Padrões ostensivos coexistentes e performance seletiva (D'Adderio) fundamentam o modelo de orientação e reorientação."
+      },
+      {
+        "item_id": "T4",
+        "name": "Interdependência, ecologias e embeddedness de rotinas",
+        "verdict": "uses",
+        "source_refs": [
+          "p.4/L304-340",
+          "p.5/L341-391",
+          "p.20/L2282-2309"
+        ],
+        "quote": "",
+        "note": "Interdependência, ecologias de rotinas e embeddedness são centrais para o enquadramento e as contribuições."
+      },
+      {
+        "item_id": "T5",
+        "name": "Artefatos e representações artefatuais nas rotinas",
+        "verdict": "uses",
+        "source_refs": [
+          "p.4/L253-286",
+          "p.7/L614-640",
+          "p.20/L2350-2377"
+        ],
+        "quote": "",
+        "note": "Rating sheet como artefato central e artefatos suplementares compõem a estrutura analítica."
+      },
+      {
+        "item_id": "T6",
+        "name": "Interdependência sequencial vs. recíproca (Thompson)",
+        "verdict": "uses",
+        "source_refs": [
+          "p.10/L1073-1082",
+          "p.18/L2108-2125",
+          "p.20/L2319-2332"
+        ],
+        "quote": "",
+        "note": "A interdependência recíproca de Thompson é usada para nomear e teorizar o mecanismo central (reciprocal task interdependence)."
+      },
+      {
+        "item_id": "T7",
+        "name": "Serviços profissionais e habilidade/julgamento profissional",
+        "verdict": "uses",
+        "source_refs": [
+          "p.2/L64-84",
+          "p.6/L475-482",
+          "p.21/L2416-2439"
+        ],
+        "quote": "",
+        "note": "O contexto de serviços profissionais e o julgamento profissional são centrais ao argumento."
+      },
+      {
+        "item_id": "T8",
+        "name": "Rotinas mindful e effortful accomplishment",
+        "verdict": "uses",
+        "source_refs": [
+          "p.7/L609-613",
+          "p.19/L2224-2230",
+          "p.21/L2440-2451"
+        ],
+        "quote": "",
+        "note": "A realização habilidosa e mindful (Pentland e Rueter; Levinthal e Rerup) sustenta o conceito de skillful accomplishment."
+      },
+      {
+        "item_id": "T9",
+        "name": "Atenção sequencial a objetivos concorrentes",
+        "verdict": "discusses",
+        "source_refs": [
+          "p.3/L173-182"
+        ],
+        "quote": "",
+        "note": "A atenção sequencial (Cyert e March) é apresentada como visão inicial e contrastada com a visão performativa; é retomada na descrição de interdependência sequencial."
+      },
+      {
+        "item_id": "T10",
+        "name": "Objetos de fronteira e coordenação do conhecimento",
+        "verdict": "discusses",
+        "source_refs": [
+          "p.5/L392-411",
+          "p.20/L2357-2361"
+        ],
+        "quote": "",
+        "note": "Artefatos específicos de ocupações que tornam o conhecimento acessível entre fronteiras (Bechky, Carlile) são mobilizados; o termo 'boundary object' não aparece."
+      },
+      {
+        "item_id": "T11",
+        "name": "Ambidestria organizacional",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": "A ambidestria aparece apenas em uma referência bibliográfica (Bednarek et al.). A exploração/explotação surge só na descrição da atenção sequencial."
+      },
+      {
+        "item_id": "T12",
+        "name": "Lógicas institucionais",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T13",
+        "name": "Sensemaking (Weick)",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T14",
+        "name": "Teoria da contingência",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T15",
+        "name": "Teoria ator-rede",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      }
+    ],
+    "key_concepts": [
+      {
+        "concept": "Padrões ostensivos coexistentes (padronização e flexibilidade/customização)",
+        "definition": "Padrões ostensivos coexistentes na rotina: um orientado à padronização (consistência, responsabilização e eficiência) e outro orientado à flexibilidade (customização de cada negócio). Ambos são trazidos à existência por performances. No estudo, as performances correspondentes são chamadas de padronizadoras e customizadoras.",
+        "quote": "The ostensive aspect is the “abstract, generalized idea of the routine,” or its pattern",
+        "source_refs": [
+          "p.3",
+          "p.6",
+          "p.7"
+        ]
+      },
+      {
+        "concept": "Rotinas que se cruzam (interseções obrigatórias e discricionárias)",
+        "definition": "Rotinas interdependentes da rotina focal (corretagem, modelagem, reunião com cliente, planejamento de negócios). No ponto de interseção, cada uma amplifica a pressão para um dos padrões ostensivos e dá um impulso que orienta o profissional. As interseções podem ser obrigatórias ou discricionárias e são apoiadas por artefatos suplementares.",
+        "quote": "Specifically, each intersecting routine amplifies pressure toward one or the other ostensive pattern",
+        "source_refs": [
+          "p.7",
+          "p.17",
+          "p.18"
+        ]
+      },
+      {
+        "concept": "Realização habilidosa (skillful accomplishment): orientação e reorientação",
+        "definition": "Ação consciente (mindful) do profissional, que seleciona quando e como realizar cada padrão. Reconhece o impulso da rotina que se cruza e depois se reorienta para o padrão oposto, com base em julgamento e habilidade profissional.",
+        "quote": "skillful accomplishment, which refers to the mindful action involved",
+        "source_refs": [
+          "p.19",
+          "p.18"
+        ]
+      },
+      {
+        "concept": "Interdependência recíproca de tarefas",
+        "definition": "Habilidade profissional de agir sobre cada impulso das rotinas que se cruzam e reorientá-lo, equilibrando os padrões ostensivos coexistentes no momento de cada tarefa. Não depende de alternância sequencial entre interseções. Baseia-se na interdependência recíproca de Thompson (1967).",
+        "quote": "we label this professional skill in acting on and reorienting each intersecting impulse reciprocal task interdependence",
+        "source_refs": [
+          "p.18",
+          "p.20"
+        ]
+      }
+    ],
+    "methodology": {
+      "study_type": "empírico (qualitativo; etnografia) com desenvolvimento de arcabouço conceitual",
+      "design": "Estudo etnográfico da rotina de avaliação de negócios (DAR) no resseguro de catástrofes patrimoniais dos EUA. O artigo apresenta uma narrativa composta de primeira ordem (caso ilustrativo de um subscritor) e uma análise de segunda ordem, da qual deriva o arcabouço. Foram usadas múltiplas fontes de dados, com triangulação. O texto descreve as etapas de análise a seguir. (1) A análise começou em campo, com códigos in vivo ou rótulos descritivos para as ações observadas. (2) As atividades foram ordenadas em um fluxograma sequencial, validado pelos participantes como típico, o que sustentou a conceptualização como rotina (Tabela 1). (3) Foram identificadas três fases empíricas: análise técnica, análise técnica ponderada e análise de mercado. (4) As atividades foram codificadas e agrupadas em performances padronizadoras e customizadoras, e foram notadas reperformances seletivas de tarefas anteriores. (5) A planilha de rating foi identificada como artefato central da rotina. (6) A DAR foi conceituada como rotina focal, interdependente de quatro rotinas que se cruzam: corretagem, modelagem, reunião com cliente e planejamento de negócios. (7) Foram codificadas sistematicamente as interseções, em obrigatórias e discricionárias, e os artefatos suplementares associados. (8) Foi explorada a influência das interseções, que amplificam a pressão para um dos padrões e dão um impulso de orientação. (9) Observou-se o par orientação e reorientação, identificado como o núcleo da habilidade profissional. (10) Esse equilíbrio foi nomeado interdependência recíproca de tarefas, com base em Thompson (1967).",
+      "sample_type": "Subscritores (underwriters) de resseguro de catástrofes patrimoniais dos EUA, selecionados de um conjunto maior de 11 empresas e 86 pessoas observadas. A seleção seguiu o critério de realizar essa rotina de negociação, descrita como consistente e comparável. Os 24 participantes eram subscritores experientes, com carteira completa de negócios.",
+      "sample_size": 24,
+      "sector": "Resseguro (serviços financeiros profissionais), empresas em Londres e/ou Bermudas",
+      "period": "Ciclo anual de renovação de negócios de resseguro; 280 dias coletivos de trabalho de campo por três pesquisadores. O texto não informa os anos calendário.",
+      "methods": [
+        "Observações etnográficas não participantes: 159 observações de uma a quatro horas sobre negócios de propriedade nos EUA, com notas digitadas em até 24 horas e gravação em áudio",
+        "Entrevistas gravadas e transcritas (cerca de uma hora, conversacionais) com os 24 subscritores, corretores, modeladores e executivos seniores",
+        "Coleta de documentos: pacotes de submissão de negócios, planilhas de rating e gráficos usados nas avaliações",
+        "Acesso aprofundado a 11 empresas, com observação das interações de 86 pessoas (subscritores, gerentes imediatos e assistentes)",
+        "Análise qualitativa em múltiplas fases: códigos in vivo, fluxograma, categorias de performances, codificação de interseções e artefatos, análise de primeira e segunda ordem"
+      ],
+      "analysis_note": "A análise seguiu fases típicas de pesquisa qualitativa rica, citando Langley (1999) e Strauss e Corbin (1998). Os autores informam que a triangulação entre fontes reforça a confiabilidade dos dados. O texto não descreve procedimentos formais de confiabilidade intercodificadores nem softwares de análise.",
+      "source_refs": [
+        "p.5/L423-444",
+        "p.6/L512-557",
+        "p.6/L558-566",
+        "p.7/L569-661",
+        "p.7/L662-682",
+        "p.10/L1053-1056"
+      ]
+    },
+    "main_findings": [
+      {
+        "finding": "A DAR é uma rotina de serviço profissional composta de dois padrões ostensivos: um orientado a reter flexibilidade para customizar cada negócio e outro orientado a obter consistência, responsabilização e eficiência entre as performances customizadas.",
+        "type": "empirical",
+        "quote": "The DAR is thus a professional service routine comprised of two ostensive patterns",
+        "source_refs": [
+          "p.6/L505-510"
+        ]
+      },
+      {
+        "finding": "As rotinas que se cruzam com a DAR amplificam a pressão para um dos padrões ostensivos e funcionam como impulso que orienta o subscritor para performances padronizadoras ou customizadoras. A mesma rotina pode exercer pressões diferentes em estágios distintos. Por exemplo, a corretagem amplifica a flexibilidade no início e a consistência no fim.",
+        "type": "empirical",
+        "quote": "the simultaneous enactment of coexisting ostensive patterns is coordinated by intersecting routines, each of which amplifies pressure toward one or the other ostensive pattern",
+        "source_refs": [
+          "p.16",
+          "p.17"
+        ]
+      },
+      {
+        "finding": "As interseções podem ser obrigatórias ou discricionárias. A natureza da interseção não determina se a pressão é por consistência ou por flexibilidade. O que importa é a habilidade profissional de tornar saliente cada pressão em momentos específicos.",
+        "type": "empirical",
+        "quote": "an intersection with interdependent routines may be either discretionary or mandatory",
+        "source_refs": [
+          "p.16",
+          "p.17"
+        ]
+      },
+      {
+        "finding": "Os subscritores reconhecem o impulso da rotina que se cruza e depois se reorientam para o padrão oposto. Por exemplo, padronizam dados na modelagem e depois customizam as ponderações dos modelos com seu julgamento. Isso reequilibra os padrões coexistentes dentro da rotina focal.",
+        "type": "empirical",
+        "quote": "underwriters pay attention to impulses from intersecting routines, but then counteract their amplified pressure by reorienting their performances within the DAR",
+        "source_refs": [
+          "p.17",
+          "p.18"
+        ]
+      },
+      {
+        "finding": "As interseções não alternam de forma ordenada entre impulsos de customização e de padronização. Por isso o equilíbrio não pode ser sequencial e ocorre no momento de cada tarefa. Os autores o denominam interdependência recíproca de tarefas.",
+        "type": "proposition",
+        "quote": "it is incumbent upon the underwriter to continuously reorient to rebalance each task within the focal routine in response to each impulse from each intersecting routine, which we label reciprocal task interdependence",
+        "source_refs": [
+          "p.17",
+          "p.18"
+        ]
+      },
+      {
+        "finding": "A planilha de rating, artefato central, sustenta o equilíbrio. Captura as performances em formato padronizado, dá espaço para customizar e fornece trilha de auditoria. Artefatos suplementares transmitem conhecimento e impulsos das rotinas que se cruzam e viabilizam a flexibilidade.",
+        "type": "empirical",
+        "quote": "It captures the various performances within a standardized format, gives room to customize the information incorporated into the standardized format, and, in the notes section, provides a consistent audit trail of the rationale for each customization.",
+        "source_refs": [
+          "p.18",
+          "p.20"
+        ]
+      },
+      {
+        "finding": "Os autores propõem um arcabouço conceitual dinâmico (Figura 1) para o equilíbrio de padrões ostensivos concorrentes no momento. As rotinas que se cruzam amplificam a pressão e orientam. A realização habilidosa, esforçada e seletiva, reorienta para o outro padrão. O resultado é a complementaridade entre os padrões, com menor tendência de um dominar ou de os dois entrarem em conflito.",
+        "type": "model",
+        "quote": "Taken together, these elements of our conceptual framework provide a dynamic view of how complementarity between coexisting ostensive patterns is enabled, while minimizing the tendency for one or the other pattern to dominate, or for the two to come into conflict.",
+        "source_refs": [
+          "p.19"
+        ]
+      }
+    ],
+    "contribution": {
+      "theoretical": "O artigo faz quatro contribuições principais à teoria das rotinas. (1) Estende a compreensão da encenação simultânea de padrões ostensivos coexistentes, ao elaborar os gatilhos que deslocam a ênfase entre padrões e os micromecanismos de primeiro e segundo plano (foregrounding e backgrounding). (2) Contribui para ecologias de rotinas e embeddedness, ao explicar como as sobreposições entre rotinas são encenadas e variam conforme interseções obrigatórias ou discricionárias. (3) Teoriza a habilidade profissional na coordenação dos padrões, por meio da interdependência recíproca de tarefas, a partir de Thompson (1967). (4) Avança uma visão performativa dos artefatos, distinguindo o artefato central, que permite padronização, dos artefatos suplementares, que permitem flexibilidade. O texto também propõe agendas futuras sobre estabilidade e mudança nas rotinas, trabalho mindful rotinizado e padronização de habilidades como mecanismo de controle em organizações profissionais.",
+      "practical": "O texto não apresenta uma seção de implicações gerenciais explícitas. Observa-se, de forma limitada, que a orientação e a reorientação contínuas permitem a habilidade profissional, mas contêm o risco de desvio para um extremo, como favorecer um cliente ou corretor e customizar em excesso em detrimento da lucratividade da empresa (p.21/L2427-2433)."
+    }
+  },
+  "human_review": {
+    "reviewed": false,
+    "reviewer_id": "",
+    "reviewed_at": null,
+    "changes_summary": ""
+  }
+}

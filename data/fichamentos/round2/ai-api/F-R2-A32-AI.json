@@ -1,0 +1,401 @@
+{
+  "schema_version": "1.0.0",
+  "fichamento_id": "F-R2-A32-AI",
+  "article_id": "A32",
+  "round": 2,
+  "source": "ai",
+  "generator": {
+    "kind": "ai",
+    "provider": "anthropic",
+    "model": "anthropic/claude-sonnet-5-5",
+    "prompt_version": "1.1.0-calibrated",
+    "temperature": 1.0,
+    "seed": null,
+    "generated_at": "2026-12-02T14:21:31.659954Z",
+    "input_tokens": 60791,
+    "output_tokens": 18823,
+    "latency_s": 122.71,
+    "md_sha256": "7a5a06045dfb1bce307c3d66313da5c77ebf27a81949c8bf3cf9316f2a932bd1",
+    "forced": false,
+    "verdicts_prompt_version": "1.1.0-theory-verdicts"
+  },
+  "content": {
+    "executive_summary": "O artigo de Jay Barney (1991) parte da constatação de que a pesquisa em gestão estratégica explicou a vantagem competitiva sustentada sobretudo pela análise do ambiente externo (oportunidades e ameaças, como no modelo das cinco forças de Porter). Esses modelos assumem, implicitamente, que as firmas de uma indústria ou grupo estratégico são idênticas em seus recursos estratégicos e que qualquer heterogeneidade seria efêmera, porque os recursos seriam perfeitamente móveis. O autor adota a visão baseada em recursos, que substitui essas premissas por duas outras: recursos estratégicos podem ser heterogêneos entre firmas e podem não ser perfeitamente móveis, de modo que a heterogeneidade pode durar. O objetivo declarado é especificar as condições em que os recursos da firma podem ser fonte de vantagem competitiva sustentada; o texto não formula uma pergunta de pesquisa explícita. Trata-se de um estudo teórico, sem coleta de dados. Barney define recursos da firma (capital físico, humano e organizacional), vantagem competitiva e vantagem competitiva sustentada, esta última por um critério de equilíbrio, a impossibilidade de duplicação, e não pelo tempo de calendário. Ele argumenta que, com recursos homogêneos e móveis, não há vantagem sustentada, e que vantagens de pioneirismo e barreiras de entrada também pressupõem heterogeneidade e imobilidade. Propõe então quatro indicadores empíricos do potencial de um recurso: valor, raridade, imitabilidade imperfeita (condições históricas únicas, ambiguidade causal e complexidade social) e não substituibilidade. O modelo é aplicado ilustrativamente ao planejamento estratégico, aos sistemas de processamento de informação e à reputação. A discussão trata das implicações para o bem-estar social (rendas de eficiência versus rendas de monopólio), para a teoria e o comportamento organizacional e para as dotações de recursos e o papel dos gerentes. A contribuição é um arcabouço que complementa os modelos ambientais e orienta questões empíricas sobre quais recursos sustentam vantagens duradouras.",
+    "research_question": "O artigo não formula uma questão de pesquisa explícita. O objetivo declarado pelo autor é especificar as condições sob as quais os recursos da firma podem ser fonte de vantagem competitiva sustentada, examinando o vínculo entre recursos da firma e vantagem competitiva sustentada a partir dos pressupostos de heterogeneidade e imobilidade dos recursos.",
+    "theories": [
+      {
+        "name": "Modelos ambientais de vantagem competitiva (análise de atratividade da indústria, como o modelo das cinco forças; paradigma estrutura-conduta-desempenho)",
+        "tradition": "Organização industrial aplicada à estratégia",
+        "role": "Servem de contraponto e de complemento ao modelo baseado em recursos. Assumem firmas homogêneas e recursos móveis, e ajudam a identificar quais atributos da firma são valiosos, por explorarem oportunidades ou neutralizarem ameaças.",
+        "source_refs": [
+          "p.2/L55-74",
+          "p.8/L342-349",
+          "p.17/L789-801"
+        ]
+      },
+      {
+        "name": "Modelos de desempenho dependentes de trajetória (path-dependent)",
+        "tradition": "Economia (dependência histórica)",
+        "role": "Sustentam o argumento de que condições históricas únicas tornam os recursos imperfeitamente imitáveis, pois o desempenho da firma depende também do caminho percorrido ao longo da história.",
+        "source_refs": [
+          "p.10/L423-439"
+        ]
+      }
+    ],
+    "theory_verdicts": [
+      {
+        "item_id": "T1",
+        "name": "Visão baseada em recursos (resource-based view/model)",
+        "verdict": "uses",
+        "source_refs": [
+          "p.1/L008-010",
+          "p.3/L090-097",
+          "p.7/L314-317"
+        ],
+        "quote": "",
+        "note": "O modelo de recursos é a estrutura central do artigo."
+      },
+      {
+        "item_id": "T2",
+        "name": "Modelos ambientais de vantagem competitiva (SCP; cinco forças)",
+        "verdict": "discusses",
+        "source_refs": [
+          "p.2/L055-074",
+          "p.8/L342-349",
+          "p.17/L789-804"
+        ],
+        "quote": "",
+        "note": "Os modelos ambientais são contrastados (pressupostos de homogeneidade e mobilidade) e tratados como complementares ao modelo de recursos."
+      },
+      {
+        "item_id": "T3",
+        "name": "Estrutura SWOT tradicional",
+        "verdict": "uses",
+        "source_refs": [
+          "p.1/L021-030",
+          "p.2/L049-054",
+          "p.8/L335-341"
+        ],
+        "quote": "",
+        "note": "O SWOT estrutura o enquadramento da Figura Um e o critério de valor."
+      },
+      {
+        "item_id": "T4",
+        "name": "Ambiguidade causal",
+        "verdict": "uses",
+        "source_refs": [
+          "p.10/L460-470",
+          "p.11/L471-510",
+          "p.14/L647"
+        ],
+        "quote": "",
+        "note": "É um dos três componentes da imitabilidade imperfeita no modelo."
+      },
+      {
+        "item_id": "T5",
+        "name": "Dependência de trajetória e condições históricas únicas",
+        "verdict": "uses",
+        "source_refs": [
+          "p.9/L401-403",
+          "p.9/L407-422",
+          "p.10/L431-439"
+        ],
+        "quote": "",
+        "note": "Condições históricas únicas e dependência de trajetória são um dos três componentes da imitabilidade imperfeita."
+      },
+      {
+        "item_id": "T6",
+        "name": "Complexidade social dos recursos",
+        "verdict": "uses",
+        "source_refs": [
+          "p.12/L528-547",
+          "p.14/L648"
+        ],
+        "quote": "",
+        "note": "A complexidade social é o terceiro componente da imitabilidade imperfeita."
+      },
+      {
+        "item_id": "T7",
+        "name": "Vantagens de primeiro movedor (first-mover advantages)",
+        "verdict": "discusses",
+        "source_refs": [
+          "p.6/L239-263",
+          "p.9/L393-396"
+        ],
+        "quote": "",
+        "note": "A objeção é debatida e refutada sob homogeneidade."
+      },
+      {
+        "item_id": "T8",
+        "name": "Barreiras de entrada/mobilidade e grupos estratégicos",
+        "verdict": "discusses",
+        "source_refs": [
+          "p.6/L264-273",
+          "p.7/L277-304"
+        ],
+        "quote": "",
+        "note": "A objeção das barreiras e dos grupos estratégicos é refutada."
+      },
+      {
+        "item_id": "T9",
+        "name": "Mercados de fatores estratégicos",
+        "verdict": "discusses",
+        "source_refs": [
+          "p.19/L858-862",
+          "p.2/L070-074",
+          "p.15/L722"
+        ],
+        "quote": "",
+        "note": "O argumento dos mercados de fatores aparece na conclusão e nos pressupostos de mobilidade. Barney cita seu próprio trabalho sobre mercados de fatores estratégicos."
+      },
+      {
+        "item_id": "T10",
+        "name": "Choques schumpeterianos",
+        "verdict": "discusses",
+        "source_refs": [
+          "p.5/L188-203"
+        ],
+        "quote": "",
+        "note": "Os choques schumpeterianos são explicados e usados para delimitar o conceito de vantagem sustentada."
+      },
+      {
+        "item_id": "T11",
+        "name": "Mercados contestáveis",
+        "verdict": "discusses",
+        "source_refs": [
+          "p.4/L153-160"
+        ],
+        "quote": "",
+        "note": "A definição de concorrentes potenciais segue Baumol, Panzar e Willig, com uso conceitual na definição de vantagem."
+      },
+      {
+        "item_id": "T12",
+        "name": "Cadeia de valor",
+        "verdict": "discusses",
+        "source_refs": [
+          "p.2/L081-083",
+          "p.7/L305-313"
+        ],
+        "quote": "",
+        "note": "A cadeia de valor é relacionada à lógica da RBV, que a 'empurra adiante'."
+      },
+      {
+        "item_id": "T13",
+        "name": "Ecologia populacional",
+        "verdict": "discusses",
+        "source_refs": [
+          "p.19/L845-854"
+        ],
+        "quote": "",
+        "note": "A ecologia populacional (Hannan e Freeman) é contestada, com argumento sobre a relevância dos gestores."
+      },
+      {
+        "item_id": "T14",
+        "name": "Teoria evolucionária da firma (recursos tácitos)",
+        "verdict": "discusses",
+        "source_refs": [
+          "p.12/L517-520"
+        ],
+        "quote": "",
+        "note": "Os recursos tácitos e tomados como dados são usados para sustentar a ambiguidade causal, com apoio em Nelson e Winter."
+      },
+      {
+        "item_id": "T15",
+        "name": "Teoria institucional e isomorfismo",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": "Zucker (1977) é citado apenas de passagem. O isomorfismo não é mobilizado."
+      }
+    ],
+    "key_concepts": [
+      {
+        "concept": "Recursos da firma",
+        "definition": "Todos os ativos, capacidades, processos organizacionais, atributos, informação e conhecimento controlados pela firma que lhe permitem conceber e implementar estratégias que melhoram sua eficiência e eficácia. São classificados em capital físico, capital humano e capital organizacional.",
+        "quote": "firm resources include all assets, capabilities, organizational",
+        "source_refs": [
+          "p.3/L112-130"
+        ]
+      },
+      {
+        "concept": "Vantagem competitiva sustentada",
+        "definition": "Situação em que a firma implementa uma estratégia criadora de valor que não é implementada simultaneamente por concorrentes atuais ou potenciais e cujos benefícios esses concorrentes não conseguem duplicar. A definição é de equilíbrio e não depende do tempo de calendário.",
+        "quote": "A firm is said to have a sustained competitive advantage when it is implementing a value creating strategy not simultaneously",
+        "source_refs": [
+          "p.4/L146-175"
+        ]
+      },
+      {
+        "concept": "Atributos do recurso: valor, raridade, imitabilidade imperfeita e não substituibilidade",
+        "definition": "Quatro indicadores empíricos do grau de heterogeneidade e imobilidade dos recursos de uma firma e, portanto, de seu potencial para gerar vantagem competitiva sustentada: o recurso deve ser valioso, raro, imperfeitamente imitável e sem substitutos estratégicos equivalentes que sejam valiosos mas não raros ou imitáveis.",
+        "quote": "To have this potential, a firm resource must have four attributes",
+        "source_refs": [
+          "p.7/L315-329",
+          "p.8/L331-349",
+          "p.13/L568-585"
+        ]
+      },
+      {
+        "concept": "Imitabilidade imperfeita",
+        "definition": "Condição em que firmas sem o recurso não conseguem obtê-lo. Decorre de uma ou mais de três fontes: condições históricas únicas, ambiguidade causal e complexidade social.",
+        "quote": "be imperfectly imitable for one or a combination of three reasons",
+        "source_refs": [
+          "p.9/L397-406",
+          "p.10/L460-470",
+          "p.12/L528-547"
+        ]
+      }
+    ],
+    "methodology": {
+      "study_type": "teórico",
+      "design": "Desenvolvimento conceitual e argumentativo de um modelo (sem coleta de dados). O texto descreve as seguintes etapas: (1) definição dos conceitos-chave (recursos da firma, vantagem competitiva, vantagem competitiva sustentada); (2) análise lógica da competição com recursos homogêneos e perfeitamente móveis, incluindo as objeções das vantagens de pioneirismo e das barreiras de entrada/mobilidade; (3) construção do modelo com os quatro atributos (valor, raridade, imitabilidade imperfeita e substituibilidade); (4) aplicação ilustrativa do arcabouço a três recursos (planejamento estratégico, sistemas de processamento de informação e reputação positiva); (5) discussão das implicações para bem-estar social, teoria e comportamento organizacional e dotações de recursos. O artigo não reporta N nem amostra.",
+      "sample_type": "Não se aplica: estudo teórico, sem amostra. O artigo não reporta amostra.",
+      "sample_size": null,
+      "sector": "Não especificado: a argumentação é geral e não se restringe a um setor ou indústria específicos.",
+      "period": "Não informado: não há coleta de dados nem período de estudo.",
+      "methods": [
+        "Definição conceitual de termos-chave",
+        "Análise lógico-dedutiva da competição sob homogeneidade e mobilidade perfeitas dos recursos",
+        "Desenvolvimento de arcabouço teórico com quatro indicadores (valor, raridade, imitabilidade imperfeita, substituibilidade)",
+        "Aplicação ilustrativa do arcabouço a exemplos de recursos, com apoio na literatura existente",
+        "Discussão das implicações para outras disciplinas de negócios"
+      ],
+      "analysis_note": "As análises dos exemplos baseiam-se em evidências e argumentos da literatura citada, sem dados originais. O próprio autor indica que várias questões (por exemplo, a raridade e a substituibilidade de processos informais de formulação de estratégia) precisam ser resolvidas empiricamente. Parte do texto apresenta ruído de OCR, mas o conteúdo relevante é legível.",
+      "source_refs": [
+        "p.1/L007-018",
+        "p.3/L98-106",
+        "p.14/L625-634",
+        "p.17/L778-788"
+      ]
+    },
+    "main_findings": [
+      {
+        "finding": "Em uma indústria em que as firmas possuem exatamente os mesmos recursos e esses recursos são perfeitamente móveis, nenhuma firma pode obter vantagem competitiva sustentada, pois qualquer estratégia concebida e implementada por uma pode ser concebida e implementada pelas demais.",
+        "type": "proposition",
+        "quote": "in this kind of industry, it is not possible for firms to enjoy a sustained competitive",
+        "source_refs": [
+          "p.6/L222-238"
+        ]
+      },
+      {
+        "finding": "Vantagens de pioneirismo (first-mover) e barreiras de entrada ou mobilidade só podem ser fonte de vantagem competitiva sustentada se as firmas forem heterogêneas em seus recursos e se esses recursos não forem perfeitamente móveis.",
+        "type": "proposition",
+        "quote": "firms in an industry must be heterogeneous in terms of the resources they control",
+        "source_refs": [
+          "p.6/L239-263",
+          "p.7/L277-304"
+        ]
+      },
+      {
+        "finding": "Para ter potencial de gerar vantagem competitiva sustentada, um recurso deve ser valioso, raro, imperfeitamente imitável e sem substitutos estratégicos equivalentes que sejam valiosos mas não raros ou imitáveis. Esses atributos funcionam como indicadores empíricos da heterogeneidade e da imobilidade dos recursos.",
+        "type": "model",
+        "quote": "To have this potential, a firm resource must have four attributes",
+        "source_refs": [
+          "p.7/L315-329",
+          "p.14/L625-634"
+        ]
+      },
+      {
+        "finding": "O valor do recurso é o ponto de complementaridade entre os modelos ambientais e o modelo baseado em recursos. Os modelos ambientais ajudam a identificar quais atributos da firma exploram oportunidades ou neutralizam ameaças, e o modelo de recursos indica quais características adicionais eles precisam ter.",
+        "type": "proposition",
+        "quote": "These environmental models help isolate those firm attributes that exploit opportunities and/or neutralize threats",
+        "source_refs": [
+          "p.8/L342-349"
+        ]
+      },
+      {
+        "finding": "Recursos valiosos mas comuns (não raros) não geram vantagem competitiva, mas podem contribuir para a sobrevivência da firma ao criar paridade competitiva.",
+        "type": "proposition",
+        "quote": "valuable firm resources possessed by large numbers of competing or potentially competing firms cannot be sources of either a competitive advantage or a sustained competitive advantage",
+        "source_refs": [
+          "p.8/L350-366",
+          "p.9/L367-376"
+        ]
+      },
+      {
+        "finding": "Recursos valiosos e raros só sustentam a vantagem se forem imperfeitamente imitáveis. Isso pode ocorrer por condições históricas únicas, por ambiguidade causal (que exige que todas as firmas, inclusive as que detêm o recurso, a compreendam igualmente mal) ou por complexidade social. A tecnologia física, por si só, tende a ser imitável, mas sua exploração pode depender de recursos socialmente complexos.",
+        "type": "proposition",
+        "quote": "must be faced with the same level of causal ambiguity",
+        "source_refs": [
+          "p.9/L397-406",
+          "p.10/L407-452",
+          "p.11/L460-510",
+          "p.12/L528-555"
+        ]
+      },
+      {
+        "finding": "A substituibilidade pode assumir duas formas: recursos semelhantes que permitem as mesmas estratégias, como equipes de alta gerência diferentes mas estrategicamente equivalentes, e recursos muito diferentes que são substitutos estratégicos, como um líder carismático e um sistema formal de planejamento. Se os substitutos forem comuns ou imitáveis, o recurso original não sustenta vantagem.",
+        "type": "proposition",
+        "quote": "there must be no strategically equivalent valuable resources that are themselves either not rare or imitable",
+        "source_refs": [
+          "p.13/L568-611",
+          "p.14/L612-624"
+        ]
+      },
+      {
+        "finding": "Aplicação ao planejamento estratégico: o planejamento formal, por si só, provavelmente não é fonte de vantagem competitiva sustentada, por não ser raro e ser altamente imitável. Processos informais, emergentes ou autônomos de formulação de estratégia podem ser raros e imperfeitamente imitáveis, e sua substituibilidade precisa ser resolvida empiricamente.",
+        "type": "proposition",
+        "quote": "formal strategic planning by itself is not likely to be a source of sustained",
+        "source_refs": [
+          "p.15/L641-683",
+          "p.15/L684-712",
+          "p.16/L704-712"
+        ]
+      },
+      {
+        "finding": "Aplicação aos sistemas de informação: computadores isoladamente (tecnologia física adquirível) dificilmente são fonte de vantagem sustentada. Um sistema de processamento de informação profundamente integrado ao processo decisório gerencial pode ter potencial, por ser possivelmente raro e socialmente complexo, mesmo havendo um substituto próximo (equipes gerenciais coesas e experientes).",
+        "type": "proposition",
+        "quote": "any strategy that exploits just the machines themselves is likely to be imitable",
+        "source_refs": [
+          "p.16/L713-742",
+          "p.16/L743-748",
+          "p.17/L750-753"
+        ]
+      },
+      {
+        "finding": "Aplicação à reputação: uma reputação positiva junto a clientes e fornecedores pode ser rara, dependente de condições históricas e socialmente complexa, portanto imperfeitamente imitável. Ela só sustenta vantagem se garantias e contratos de longo prazo não forem seus substitutos, o que o autor apresenta como incerto.",
+        "type": "proposition",
+        "quote": "If these two firm resources are not substitutes, then a",
+        "source_refs": [
+          "p.17/L754-777"
+        ]
+      },
+      {
+        "finding": "Quanto ao bem-estar social, se os recursos são heterogêneos e imóveis, explorar vantagens de recursos é comportamento eficiente. Os lucros superiores resultantes podem ser vistos como rendas de eficiência, e não como rendas de monopólio.",
+        "type": "proposition",
+        "quote": "the higher levels of performance that accrue to a firm with resource advantages are due to the efficiency of these firms",
+        "source_refs": [
+          "p.17/L789-804",
+          "p.18/L805-816"
+        ]
+      },
+      {
+        "finding": "O modelo contradiz a ideia de que modelos econômicos e organizacionais são fundamentalmente contraditórios: os recursos que sustentam vantagens incluem fenômenos organizacionais, sociais e individuais estudados pela teoria e pelo comportamento organizacional, o que sugere maior integração entre o organizacional e o econômico.",
+        "type": "proposition",
+        "quote": "a resource-based model of sus-",
+        "source_refs": [
+          "p.18/L817-832"
+        ]
+      },
+      {
+        "finding": "As vantagens competitivas sustentadas não podem ser compradas em mercados abertos. Devem ser encontradas em recursos raros, imperfeitamente imitáveis e não substituíveis já controlados pela firma. Os gerentes continuam importantes, pois são eles que compreendem e descrevem o potencial econômico das dotações de recursos, e uma equipe gerencial pode ela própria ser um recurso gerador de vantagem.",
+        "type": "proposition",
+        "quote": "such advantages must be found in the rare, imperfectly imitable, and non-substitutable resources already",
+        "source_refs": [
+          "p.18/L833-841",
+          "p.19/L845-862"
+        ]
+      }
+    ],
+    "contribution": {
+      "theoretical": "Propõe um modelo de vantagem competitiva sustentada que parte da heterogeneidade e da imobilidade dos recursos da firma, em vez da homogeneidade e mobilidade assumidas pelos modelos ambientais. Especifica quatro atributos (valor, raridade, imitabilidade imperfeita e não substituibilidade) e três fontes de imitabilidade imperfeita (história, ambiguidade causal e complexidade social). Posiciona o modelo como complementar à análise ambiental e ao conceito de cadeia de valor de Porter, e discute suas implicações para o bem-estar social, a teoria organizacional e o papel dos gerentes.",
+      "practical": "O arcabouço orienta a avaliação de recursos específicos (planejamento, sistemas de informação, reputação etc.) por meio de perguntas empíricas: o recurso é valioso, raro, imperfeitamente imitável, e existem substitutos? O texto indica que os gerentes devem buscar a vantagem sustentada nos recursos raros, imperfeitamente imitáveis e não substituíveis que a firma já controla, e não comprá-la em mercados abertos. O artigo não apresenta recomendações gerenciais detalhadas além dessas."
+    }
+  },
+  "human_review": {
+    "reviewed": false,
+    "reviewer_id": "",
+    "reviewed_at": null,
+    "changes_summary": ""
+  }
+}

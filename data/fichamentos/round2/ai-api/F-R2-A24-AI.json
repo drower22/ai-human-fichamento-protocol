@@ -1,0 +1,367 @@
+{
+  "schema_version": "1.0.0",
+  "fichamento_id": "F-R2-A24-AI",
+  "article_id": "A24",
+  "round": 2,
+  "source": "ai",
+  "generator": {
+    "kind": "ai",
+    "provider": "anthropic",
+    "model": "anthropic/claude-sonnet-5-5",
+    "prompt_version": "1.1.0-calibrated",
+    "temperature": 1.0,
+    "seed": null,
+    "generated_at": "2026-12-02T14:15:36.291887Z",
+    "input_tokens": 34042,
+    "output_tokens": 8042,
+    "latency_s": 57.73,
+    "md_sha256": "7c7f15043996db221ccd547c24120714f11bd87769e2e4eb2c05b249e12345ea",
+    "forced": false,
+    "verdicts_prompt_version": "1.1.0-theory-verdicts"
+  },
+  "content": {
+    "executive_summary": "O artigo investiga como uma lógica institucional de nível de campo, a lógica da mídia, é traduzida e se torna incorporada em uma organização, e como grupos profissionais internos moldam esse processo. Os autores partem de duas tradições que consideram em grande parte paralelas. A teoria da tradução enfatiza a incorporação e a interpretação locais de modelos e práticas institucionais. A literatura de lógicas institucionais enfatiza a criação e a circulação de sistemas de significado no nível do campo. A proposta é combiná-las para entender as lógicas como localmente incorporadas e encenadas. Para isso, decompõem a lógica em quatro elementos, seguindo a terminologia de Scott: artefatos, rotinas, sistemas simbólicos e sistemas relacionais. O estudo é um caso etnográfico em uma agência governamental sueca com mais de 500 funcionários. Combina observação participante (abril a junho de 2012 e uma semana em julho de 2013), 19 entrevistas semiestruturadas e análise documental e de materiais de notícias. A análise teve três passos: codificação pelos quatro elementos, categorização por grupos profissionais e criação iterativa de categorias mutuamente exclusivas de argumentos e motivos. Os resultados mostram que a lógica da mídia entrou de forma decisiva na agência pelos quatro elementos, mas foi traduzida de maneira desigual. Gestão e profissionais de comunicação adotaram um sistema de valores jornalístico e orientado a resultados. Porta-vozes e cientistas adotaram um sistema científico, baseado em evidências. Líderes de projeto e gestores intermediários adotaram um sistema cívico, voltado à utilidade para o contribuinte. Os autores concluem que as lógicas são sistemas fracamente acoplados, compostos de elementos traduzidos de formas distintas. Concluem também que a tradução pode ser mobilizada por sistemas de valores profissionais locais, sem depender de lógicas concorrentes. A contribuição é teórica: integrar tradução e lógicas institucionais e teorizar o papel dos valores profissionais. O artigo não discute implicações práticas de forma explícita.",
+    "research_question": "O artigo formula explicitamente duas questões de pesquisa: 1) como a lógica da mídia é traduzida para um contexto organizacional? e 2) como essa tradução é moldada pelos sistemas de valores existentes pertencentes a diferentes grupos profissionais dentro da organização?",
+    "theories": [
+      {
+        "name": "Teoria da tradução (sociologia da tradução)",
+        "tradition": "Institucionalismo organizacional escandinavo, com raízes na sociologia da ciência e na teoria ator-rede",
+        "role": "Enquadramento central. Trata a tradução como processo nunca finalizado pelo qual instituições são notadas, selecionadas e ganham significado ao circular entre campos e contextos organizacionais. Destaca interpretações, valores e motivos locais. Os autores a combinam com a literatura de lógicas institucionais.",
+        "source_refs": [
+          "p.1/L24",
+          "p.3/L121",
+          "p.3/L125"
+        ]
+      },
+      {
+        "name": "Elementos/carriers institucionais de Scott",
+        "tradition": "Institucionalismo organizacional (Scott, 1995, 2003)",
+        "role": "Fornece a terminologia usada para decompor a lógica em quatro elementos (artefatos, rotinas, sistemas simbólicos e sistemas relacionais). Esses elementos são as vias de entrada da lógica nas organizações e orientaram a coleta e a análise dos dados.",
+        "source_refs": [
+          "p.4/L171",
+          "p.4/L176",
+          "p.7/L302"
+        ]
+      },
+      {
+        "name": "Mediatização / lógica da mídia",
+        "tradition": "Estudos de mídia e comunicação (Altheide & Snow; Hjarvard; Schillemans)",
+        "role": "Fornece o objeto empírico, a lógica da mídia. Também fornece o contexto de mediatização do setor público, ao qual os autores relacionam os resultados.",
+        "source_refs": [
+          "p.2/L70",
+          "p.5/L219",
+          "p.15/L720"
+        ]
+      }
+    ],
+    "theory_verdicts": [
+      {
+        "item_id": "T1",
+        "name": "Lógicas institucionais",
+        "verdict": "uses",
+        "source_refs": [
+          "p.1/L024-031",
+          "p.4/L142-150",
+          "p.20/L1015-1029"
+        ],
+        "quote": "",
+        "note": "A lógica institucional é um dos dois pilares teóricos combinados e a lógica da mídia é o objeto de estudo."
+      },
+      {
+        "item_id": "T2",
+        "name": "Teoria da tradução (scandinavian institutionalism)",
+        "verdict": "uses",
+        "source_refs": [
+          "p.1/L023-031",
+          "p.3/L120-136",
+          "p.20/L1041-1055"
+        ],
+        "quote": "",
+        "note": "A tradução estrutura as perguntas de pesquisa, o framework e as contribuições."
+      },
+      {
+        "item_id": "T3",
+        "name": "Teoria ator-rede (raízes da tradução)",
+        "verdict": "discusses",
+        "source_refs": [
+          "p.3/L123-127"
+        ],
+        "quote": "",
+        "note": "As raízes na sociologia da ciência e na TAR são mencionadas ao definir a tradução, mas a TAR não é usada como lente."
+      },
+      {
+        "item_id": "T4",
+        "name": "Lógica da mídia / midiatização",
+        "verdict": "uses",
+        "source_refs": [
+          "p.2/L070-085",
+          "p.5/L218-257",
+          "p.15/L720-757"
+        ],
+        "quote": "",
+        "note": "A lógica da mídia e a midiatização são o objeto empírico e conceitual central."
+      },
+      {
+        "item_id": "T5",
+        "name": "Elementos/portadores institucionais de Scott",
+        "verdict": "uses",
+        "source_refs": [
+          "p.4/L171-182",
+          "p.7/L302-315",
+          "p.8/L355-358"
+        ],
+        "quote": "",
+        "note": "Os quatro elementos de Scott organizam a coleta, a codificação e a análise dos dados."
+      },
+      {
+        "item_id": "T6",
+        "name": "Profissões, jurisdições e sistemas de valores profissionais",
+        "verdict": "uses",
+        "source_refs": [
+          "p.3/L108-113",
+          "p.5/L202-211",
+          "p.16/L758-764",
+          "p.20/L1030-1040"
+        ],
+        "quote": "",
+        "note": "Os valores profissionais moldam a tradução, o que é a segunda contribuição central do artigo."
+      },
+      {
+        "item_id": "T7",
+        "name": "Complexidade institucional e respostas a lógicas múltiplas",
+        "verdict": "discusses",
+        "source_refs": [
+          "p.5/L191-201",
+          "p.20/L1036-1046"
+        ],
+        "quote": "",
+        "note": "O artigo mobiliza a literatura de respostas a lógicas múltiplas (Pache & Santos, Smets et al.: segmentação, ponte, demarcação), mas contrasta com ela, afirmando que a tradução não exige lógicas concorrentes."
+      },
+      {
+        "item_id": "T8",
+        "name": "Gerencialismo / ideia geral de management (NPM)",
+        "verdict": "discusses",
+        "source_refs": [
+          "p.16/L734-743"
+        ],
+        "quote": "",
+        "note": "A visão gerencial da mídia como recurso estratégico é compatível com a 'general idea of management'. É um achado interpretado à luz dessa ideia, não uma estrutura teórica do artigo."
+      },
+      {
+        "item_id": "T9",
+        "name": "Institutional work",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": "Aparece apenas no título de uma referência."
+      },
+      {
+        "item_id": "T10",
+        "name": "Isomorfismo institucional",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": "Aparece só em referência bibliográfica ('mediated isomorphism')."
+      },
+      {
+        "item_id": "T11",
+        "name": "Sensemaking (Weick)",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": "'Make sense' é usado em sentido genérico, sem mobilizar Weick."
+      },
+      {
+        "item_id": "T12",
+        "name": "Teoria dos stakeholders",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T13",
+        "name": "Teoria da agência",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": "'Principals' aparece numa fala de entrevista, não como teoria."
+      },
+      {
+        "item_id": "T14",
+        "name": "Teoria da dependência de recursos",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      }
+    ],
+    "key_concepts": [
+      {
+        "concept": "Tradução (translation)",
+        "definition": "Processo contínuo pelo qual elementos de lógicas institucionais são interpretados e ganham significado localmente. Esse processo molda as práticas, rotinas e princípios de atores e organizações e transforma tanto o que é traduzido quanto o contexto que traduz.",
+        "quote": "Translation is then not only a process of adapting, adjusting or interpreting institutional models and practices to fit local needs and circumstances, but also a process in which the translating organization re-forms itself",
+        "source_refs": [
+          "p.3"
+        ]
+      },
+      {
+        "concept": "Lógica da mídia",
+        "definition": "Conjunto de ideias, normas, princípios, rotinas e atividades que guiam o trabalho jornalístico e, cada vez mais, também atividades organizacionais. Funciona como receita pronta para as organizações se relacionarem com a mídia.",
+        "quote": "The media logic is defined as a set of ideas, norms, principles, routines and activities guiding journalistic work but also – to an increasing extent – organizational activities.",
+        "source_refs": [
+          "p.2",
+          "p.6"
+        ]
+      },
+      {
+        "concept": "Quatro elementos da lógica institucional",
+        "definition": "Artefatos, rotinas, sistemas simbólicos e sistemas relacionais. São as vias pelas quais uma lógica entra nos contextos organizacionais e pelas quais é traduzida, sendo decodificada de formas distintas pelos receptores.",
+        "quote": "we consider institutional logics as consisting of – and carried by – four distinct elements: artefacts (including objects with specifications, conventions or standards for different types of products), routines (mainly instructions, procedures, duties and scripts associated with organizational processes), symbolical systems (rules, laws, values and categories) and relational systems (systems of governance, power and authority, identities)",
+        "source_refs": [
+          "p.4"
+        ]
+      },
+      {
+        "concept": "Sistemas de valores profissionais (gerencial/jornalístico, científico e cívico)",
+        "definition": "Três sistemas de valores locais, baseados em profissões, nos quais a lógica da mídia é traduzida. O sistema gerencial-jornalístico é orientado a resultados e à identidade da agência. O científico é orientado a evidências, objetividade e integridade. O cívico é orientado à utilidade para o contribuinte e ao bem público.",
+        "quote": "These groups appear to translate the media logics in relation to two other distinct value systems: scientific correctness and civic utility, respectively",
+        "source_refs": [
+          "p.16",
+          "p.19"
+        ]
+      }
+    ],
+    "methodology": {
+      "study_type": "empírico (qualitativo)",
+      "design": "Estudo de caso etnográfico de uma única agência governamental sueca, com mais de 500 funcionários. Foi escolhida por ser uma das mais mediatizadas, por ter visibilidade na mídia sem escândalos (um 'caso normal') e por reunir diferentes grupos profissionais. Cobertura média de 10 artigos por semana nos quatro maiores jornais nacionais em 2009–2011, o 31º lugar entre 238 agências. A coleta e a análise foram organizadas pelos quatro elementos institucionais de Scott. O N de 19 refere-se às entrevistas; a unidade de análise é um único caso.",
+      "sample_type": "Caso único selecionado intencionalmente (agência altamente mediatizada, 'caso normal' quanto à cobertura e com diversidade de grupos profissionais). Entrevistados: membros do departamento de comunicação, quatro porta-vozes, chefes de RH e finanças e o diretor-geral.",
+      "sample_size": 19,
+      "sector": "Setor público (agência governamental sueca)",
+      "period": "Observações de abril a junho de 2012 (três meses) e uma semana em julho de 2013 (Semana de Almedalen). Documentos de 2012, comunicados de imprensa de abril a julho de 2012 e dois relatórios internos de 2011.",
+      "methods": [
+        "Seleção do caso: critérios de mediatização, visibilidade, 'caso normal' e presença de grupos profissionais diversos",
+        "Observação participante das atividades de mídia da agência, feita por um dos autores, três dias por semana em escala rotativa, de modo que todos os dias úteis foram cobertos ao menos quatro vezes",
+        "Acompanhamento de reuniões em outros setores quando havia discussões sobre mídia",
+        "19 entrevistas semiestruturadas com representantes que lidam com questões de mídia",
+        "Análise documental: documentos de política e estratégia de 2012, 42 comunicados de imprensa, dois relatórios internos de 2011, 10 atualizações no Facebook, 48 posts no Twitter, 10 posts de blog e três vídeos no YouTube",
+        "Registro em notas de campo, sem gravação de áudio ou vídeo, transcritas em documento Word junto com comentários sobre documentos e materiais de imprensa",
+        "Apresentação da transcrição completa aos participantes para verificar a correção e permitir esclarecimentos",
+        "Primeiro passo analítico: codificação de cada trecho em artefatos, rotinas, sistemas simbólicos ou sistemas relacionais, com os resultados preliminares checados com os participantes",
+        "Segundo passo analítico: categorização do material por grupos profissionais, observando conteúdo, forma, enquadramento e timing",
+        "Passo final: iteração e comparação para criar categorias mutuamente exclusivas de argumentos e motivos, tomadas como representações de sistemas de valores",
+        "Anonimização do material, tradução para o inglês e ajuste de extensão e redação para publicação, com as transcrições originais usadas na análise"
+      ],
+      "analysis_note": "Análise temática com codificação pelos quatro elementos de Scott e, depois, comparação iterativa entre grupos profissionais (Miles & Huberman; Anand & Jones). A lista de entrevistados descrita no texto (2 assessores de imprensa, 1 estrategista, 5 líderes de projeto e assistentes, 2 especialistas em TI e mídias sociais, chefe de comunicação, 4 porta-vozes, chefes de RH e de finanças e diretor-geral) soma 18, e o texto declara 19 entrevistas. O texto não detalha o procedimento de codificação além do descrito.",
+      "source_refs": [
+        "p.6",
+        "p.7",
+        "p.8"
+      ]
+    },
+    "main_findings": [
+      {
+        "finding": "A lógica da mídia entrou de forma decisiva na agência pelos quatro elementos (artefatos, rotinas, sistemas simbólicos e relacionais), influenciando como, o que e quando comunicar. Isso é coerente com a 'mediatização do setor público'.",
+        "type": "empirical",
+        "quote": "The results presented above clearly indicate that the media logic made a decisive entrance into the agency studied.",
+        "source_refs": [
+          "p.15/L720",
+          "p.16/L725"
+        ]
+      },
+      {
+        "finding": "A tradução da lógica da mídia ocorre de modo desigual, porque grupos profissionais diferentes interpretam de formas distintas atividades, rotinas e práticas ligadas à mídia. Os autores contrastam isso com a maioria dos estudos anteriores sobre mediatização.",
+        "type": "empirical",
+        "quote": "the process of translating the media logic into organizations unfolds unevenly as different professional groups inside organizations understand and interpret activities, routines and practices related to work with the media in different ways",
+        "source_refs": [
+          "p.16/L727"
+        ]
+      },
+      {
+        "finding": "Gestão sênior e profissionais de comunicação adotaram uma visão estratégica da mídia, como ferramenta de reputação, competitividade e autonomia. Seus princípios dominantes foram notícia positiva, 'falar com uma só voz', simplificação dramatúrgica e timing alinhado ao ritmo das redações.",
+        "type": "empirical",
+        "quote": "the media were translated and understood as a tool for the agency to strengthen and increase its competitiveness, reputation and autonomy",
+        "source_refs": [
+          "p.16"
+        ]
+      },
+      {
+        "finding": "Porta-vozes e cientistas traduziram a lógica da mídia segundo o sistema de valores da ciência. Defenderam comunicação factual e 'despopularizada', checagem rigorosa de fatos e divulgação dos resultados quando disponíveis, sem consideração pelo ritmo da mídia. Viam a adaptação aos valores jornalísticos como ameaça ao conhecimento confiável.",
+        "type": "empirical",
+        "quote": "Thus the media logic was translated to fit the ideas and value systems of science and those of the scientific profession.",
+        "source_refs": [
+          "p.16",
+          "p.18/L921"
+        ]
+      },
+      {
+        "finding": "Líderes de projeto e gestores intermediários traduziram a lógica da mídia segundo um sistema de valores cívico. Enfatizaram seu papel de servidores públicos, as regras do governo e do ministério e a oferta de informação relevante e útil aos contribuintes ('clientes'), em formato acessível.",
+        "type": "empirical",
+        "quote": "primarily stressed their formal role as civil servants and the role of the agency as a governmental agency financed by the taxpayer",
+        "source_refs": [
+          "p.18/L923"
+        ]
+      },
+      {
+        "finding": "Os artefatos revelaram dois registros. O estilo midiático, com formato, dramaturgia e timing adaptados, aparece em entrevistas e cartas ao editor. Um registro formal, neutro e baseado em fatos aparece em comunicados de imprensa, relatórios e mídias sociais, sob influência de especialistas e cientistas.",
+        "type": "empirical",
+        "quote": "In contrast to the media speak promoted by the communication department these were put together using formal and neutral language as well as fact-driven argumentation.",
+        "source_refs": [
+          "p.11"
+        ]
+      },
+      {
+        "finding": "Nas rotinas, o noticiário orientava a agenda diária (reunião matinal de notícias), mas os grupos negociavam ângulo, velocidade, fontes e plataformas. Em relação ao ministério e a outras agências, a agência adaptou sua organização de mídia e perdeu parte da autonomia, e algumas de suas preocupações ficaram fora do programa de Almedalen.",
+        "type": "empirical",
+        "quote": "Security arrangements, the time schedule, decisions on the number and extent of interviews with the media are just a couple of examples of where the agency (at least partially) lost its autonomy.",
+        "source_refs": [
+          "p.12",
+          "p.13",
+          "p.15/L713"
+        ]
+      },
+      {
+        "finding": "O significado da lógica da mídia foi (re)construído continuamente pela tradução, conforme o contexto e os sistemas de valores mobilizados pelos profissionais. A agência era altamente mediatizada em nível organizacional, mas o entendimento de cada elemento da lógica era constantemente reformulado.",
+        "type": "empirical",
+        "quote": "the meaning of the media logic has been (re-)constructed in and through ongoing translation to fit the specific context and value systems available and mobilized by professionals inside the agency studied",
+        "source_refs": [
+          "p.20/L1007"
+        ]
+      },
+      {
+        "finding": "Modelo (Figura 3): a lógica da mídia é traduzida por três sistemas de valores profissionais. O gerencial/jornalístico é orientado a resultados e à identidade da agência. O científico é orientado a evidências e à integridade. O cívico é orientado ao contribuinte e ao bem público. Cada um tem princípios, formato e preocupações próprios.",
+        "type": "model",
+        "quote": "Figure 3. Management, scientific and civic value-systems through which (members of) different professions embed and translate media logic.",
+        "source_refs": [
+          "p.19"
+        ]
+      },
+      {
+        "finding": "Proposição teórica: as lógicas são mais bem entendidas como sistemas fracamente acoplados de vários elementos, que podem ser traduzidos de forma diferente e em graus variados, produzindo uma encenação local distinta. Por isso são um tanto elásticas e permitem entender conformidade e variação.",
+        "type": "proposition",
+        "quote": "we suggest that they are better understood as loosely coupled systems consisting of several elements",
+        "source_refs": [
+          "p.20/L1025"
+        ]
+      },
+      {
+        "finding": "Proposição teórica: para serem traduzidas localmente e eventualmente transformadas, as lógicas não precisam ser desafiadas por outras lógicas. Sistemas de valores locais, profissionalmente incorporados, são fontes alternativas de energia e mobilização.",
+        "type": "proposition",
+        "quote": "in order to be locally translated and eventually transformed, logics do not need to be challenged by other logics",
+        "source_refs": [
+          "p.20/L1041"
+        ]
+      }
+    ],
+    "contribution": {
+      "theoretical": "Duas contribuições principais. Primeiro, o artigo integra teoria da tradução e lógicas institucionais, mostrando que as lógicas são encenadas localmente por um processo contínuo de tradução. Identifica quatro elementos (artefatos, rotinas, sistemas simbólicos e relacionais) como vias da tradução e propõe ver as lógicas como sistemas fracamente acoplados. Segundo, teoriza o papel das profissões e de seus sistemas de valores em moldar a tradução. Os atores são vistos como intérpretes e tradutores locais, não como elaboradores estratégicos. Os autores argumentam ainda que a tradução e a variação local não dependem de lógicas concorrentes.",
+      "practical": ""
+    }
+  },
+  "human_review": {
+    "reviewed": false,
+    "reviewer_id": "",
+    "reviewed_at": null,
+    "changes_summary": ""
+  }
+}
