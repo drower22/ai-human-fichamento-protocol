@@ -2,7 +2,7 @@
 <html lang="pt-BR"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Suas avaliações · Rodada 1</title>
+<title>Suas avaliações · Rodada 2</title>
 <style>
 :root{--navy:#1e3a8a;--blue:#2563eb;--bg:#f8fafc;--card:#fff;--line:#dbe3f0;--slate:#475569}
 *{box-sizing:border-box;margin:0}
@@ -38,7 +38,7 @@ li{margin:5px 0}
 .links .arrow{font-size:16px;color:var(--blue)}
 .foot{font-size:12px;color:#94a3b8;margin-top:6px}
 </style></head><body><div class="wrap">
-<h1>Avaliação cega de fichamentos · Rodada 1</h1>
+<h1>Avaliação cega de fichamentos · Rodada 2</h1>
 <p class="hello">Olá, <b>Gustavo</b>. Esta é a sua página pessoal. Guarde o
 endereço, ele é só seu.</p>
 
@@ -88,14 +88,15 @@ seções, pelas âncoras na tela. Marque os tipos de erro quando houver.</li>
 Referência que não sustenta o conteúdo conta como erro.</li>
 <li>No comparativo: <b>qual você usaria na sua revisão?</b> + por quê +
 sua familiaridade com o artigo.</li>
-<li>Prazo: <b>até 22/11</b>. Avalie sem discutir com os demais juízes.</li>
+<li>Prazo: <b>até 06/12</b>. Avalie sem discutir com os demais juízes.</li>
 </ol></section>
 
-<section class="links"><h2>Seus 4 pares · Rodada 1</h2>
+<section class="links"><h2>Seus 4 pares · Rodada 2</h2>
 <p class="cta"><b>Clique em um artigo para abrir a avaliação.</b> O formulário
 já abre com o par certo (depois do aceite do TCLE). Você pode avaliar na
 ordem que quiser e voltar aqui para abrir o próximo.</p>
-<a class="done" data-r="1" data-art="A13" href="/juizes/?j=gx6t&r=1&a=A13"><span class="aid">Artigo A13</span><span class="ttl"><b>Observação participante em estudos de Administração da Informação no Brasil</b>Gustavo Abib, Norberto Hoppen, Paulo Hayashi Junior · 2013 · RAE-Revista de Administração de Empresas 53(6), 604-616</span><span class="st done">✓ enviado</span><span class="arrow">→</span></a><a class="done" data-r="1" data-art="A14" href="/juizes/?j=gx6t&r=1&a=A14"><span class="aid">Artigo A14</span><span class="ttl"><b>Risks in the internationalization process of service firms: a qualitative multiple-case study from an emerging market</b>Weber Henrique Radael, Gustavo Abib · 2025 · International Journal of Emerging Markets, 1-22 (ahead-of-print)</span><span class="st done">✓ enviado</span><span class="arrow">→</span></a><a class="done" data-r="1" data-art="A15" href="/juizes/?j=gx6t&r=1&a=A15"><span class="aid">Artigo A15</span><span class="ttl"><b>Measuring Organizational Performance in the Absence of Objective Measures: The Case of the Privately-Held Firm and Conglomerate Business Unit</b>Gregory G. Dess, Richard B. Robinson Jr · 1984 · Strategic Management Journal 5(3), 265-273</span><span class="st done">✓ enviado</span><span class="arrow">→</span></a><a class="done" data-r="1" data-art="A16" href="/juizes/?j=gx6t&r=1&a=A16"><span class="aid">Artigo A16</span><span class="ttl"><b>Enterprise Risk Management: Review, Critique, and Research Directions</b>Philip Bromiley, Michael McShane, Anil Nair, Elzotbek Rustambekov · 2015 · Long Range Planning 48(5), 265-276</span><span class="st done">✓ enviado</span><span class="arrow">→</span></a>
+<a class="" data-r="2" data-art="A29" href="/juizes/?j=gx6t&r=2&a=A29"><span class="aid">Artigo A29</span><span class="ttl"><b>Validity in Qualitative Research: A Processual Approach</b>Paulo Hayashi Jr, Gustavo Abib, Norberto Hoppen · 2019 · The Qualitative Report 24(1), 98-112</span><span class="st pend">pendente</span><span class="arrow">→</span></a><a class="" data-r="2" data-art="A30" href="/juizes/?j=gx6t&r=2&a=A30"><span class="aid">Artigo A30</span><span class="ttl"><b>Gerenciamento de Riscos em Born globals: o caso das Cervejarias Artesanais Brasileiras</b>Fabricio Stocker, Gustavo Abib · 2019 · BBR. Brazilian Business Review 16(4)</span><span class="st pend">pendente</span><span class="arrow">→</span></a><a class="" data-r="2" data-art="A31" href="/juizes/?j=gx6t&r=2&a=A31"><span class="aid">Artigo A31</span><span class="ttl"><b>Strategy-as-practice: A review and future directions for the field</b>Paula Jarzabkowski, Andreas Paul Spee · 2009 · International Journal of Management Reviews 11(1), 69-95</span><span class="st pend">pendente</span><span class="arrow">→</span></a><a class="" data-r="2" data-art="A32" href="/juizes/?j=gx6t&r=2&a=A32"><span class="aid">Artigo A32</span><span class="ttl"><b>Firm Resources and Sustained Competitive Advantage</b>Jay Barney · 1991 · Journal of Management 17(1), 99-120</span><span class="st pend">pendente</span><span class="arrow">→</span></a>
+
 </section>
 
 <p class="foot">Dúvidas: ismar.drower@ufpr.br · Protocolo de validação
@@ -111,7 +112,7 @@ const mark=a=>{a.classList.add('done');a.removeAttribute('href');
 document.querySelectorAll('.links a[data-art]').forEach(a=>{
   if(a.classList.contains('done'))a.removeAttribute('href');
   else if(localStorage.getItem('sent_r'+a.dataset.r+'_'+a.dataset.art))mark(a);});
-fetch('/api/status?r=1').then(r=>r.json()).then(d=>{
+fetch('/api/status?r=2').then(r=>r.json()).then(d=>{
   const sent=new Set(d.files||[]);
   document.querySelectorAll('.links a[data-art]').forEach(a=>{
     if(sent.has('E-R'+a.dataset.r+'-'+a.dataset.art+'-'+SLUG))mark(a);});})

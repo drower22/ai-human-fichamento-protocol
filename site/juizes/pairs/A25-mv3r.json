@@ -1,0 +1,543 @@
+{
+ "demo": false,
+ "article_id": "A25",
+ "round": 2,
+ "title": "David versus Goliath – The resistance of non-humans in the translation process: the case of the new coronavirus disinteressement",
+ "authors": "Eduardo Guedes Villar, Karina De Déa Roglio, Marcos Vinícius Pereira Correa, Rodrigo Seefeld",
+ "year": 2021,
+ "venue": "Cadernos EBAPE.BR 19(4), 946-961",
+ "A": {
+  "executive_summary": "O artigo parte da sociologia da tradução, vertente da Teoria Ator-Rede (ANT), para examinar o papel de atuantes não humanos em processos relacionais. O caso escolhido é o novo coronavírus (SARS-CoV-2), tratado como caso extremo de participação não humana. Os autores criticam os estudos organizacionais por serem centrados no humano ou por tratarem os não humanos de modo instrumental. Seu objetivo é entender como líderes de Brasil, Itália e Estados Unidos tentaram, em um processo de tradução, tomar a voz do vírus e como ele resistiu aos papéis que lhe foram impostos. O estudo é qualitativo e adota uma visão simétrica entre humanos e não humanos. Os dados são pronunciamentos oficiais, entrevistas e postagens em redes sociais dos líderes, de 21/01/2020 a 20/05/2020. O período foi delimitado por saturação teórica. A análise foi temática e indutiva, conduzida conjuntamente entre os países, sem comparação par a par. A China foi excluída por restringir o acesso à fala direta de seus representantes. Os resultados descrevem quatro movimentos dos líderes: subjugação (silenciar o vírus), domesticação (controlá-lo e segmentar seus efeitos), acomodação (gerenciar seus efeitos inegáveis) e incorporação (embodiment: enquadrá-lo como inimigo ou guerra e recorrer a forças superiores). Esses movimentos compõem o processo de desinteressamento, em que o vírus não se tornou questão de indiferença e não aceitou os papéis atribuídos. Os autores o distinguem de contra-recrutamento, dissidência e desenredamento, mecanismos de tradução 'malsucedida' descritos na literatura. A contribuição teórica é mostrar que o atuante não humano (i) participa ativamente do processo de tradução e (ii) possui recalcitrância, ao resistir aos papéis impostos. Isso é dito sem lhe atribuir intencionalidade ou vontade. O texto também amplia a literatura, escassa, sobre resistência na tradução e defende perspectivas processuais e pós-humanistas nos estudos organizacionais.",
+  "research_question": "O artigo não formula uma questão de pesquisa explícita. O objetivo declarado é compreender como os líderes de três países (Brasil, Itália e Estados Unidos) tentaram, em um processo de tradução, tomar a voz do novo coronavírus e como o vírus resistiu à imposição de papéis por parte desses líderes.",
+  "theories": [
+   {
+    "name": "Teoria Ator-Rede (ANT) e sociologia da tradução",
+    "tradition": "Estudos de ciência e tecnologia / sociologia da tradução (Callon, Latour, Law)",
+    "role": "Lente teórica central. Sustenta a simetria analítica entre humanos e não humanos e o processo de tradução em quatro momentos (problematização, interessamento, recrutamento e mobilização). Serve de base para propor o desinteressamento como processo de tradução em que o não humano resiste.",
+    "source_refs": [
+     "p.2/L77-80",
+     "p.3/L105-109",
+     "p.4/L131-133"
+    ]
+   }
+  ],
+  "theory_verdicts": [
+   {
+    "item_id": "T1",
+    "name": "Teoria ator-rede (TAR/ANT)",
+    "verdict": "uses",
+    "source_refs": [
+     "p.2/L077",
+     "p.2/L086",
+     "p.3/L100"
+    ],
+    "quote": "",
+    "note": "A TAR é a lente central do artigo."
+   },
+   {
+    "item_id": "T2",
+    "name": "Sociologia da tradução (os quatro momentos de Callon)",
+    "verdict": "uses",
+    "source_refs": [
+     "p.3/L131",
+     "p.4/L151",
+     "p.5/L203"
+    ],
+    "quote": "",
+    "note": "Os quatro momentos de Callon estruturam o argumento e o desinteressement se define em oposição ao interessement."
+   },
+   {
+    "item_id": "T3",
+    "name": "Interessement e suas imperfeições (dissidência, contra-alistamento, desemaranhamento)",
+    "verdict": "uses",
+    "source_refs": [
+     "p.4/L180",
+     "p.12/L684",
+     "p.12/L717"
+    ],
+    "quote": "",
+    "note": "Dissidência, contra-alistamento e desemaranhamento são teorizados e contrastados com o desinteressement, a contribuição central."
+   },
+   {
+    "item_id": "T4",
+    "name": "Simetria humano/não-humano e o atuante (actant)",
+    "verdict": "uses",
+    "source_refs": [
+     "p.3/L100",
+     "p.5/L205",
+     "p.5/L206",
+     "p.2/L067"
+    ],
+    "quote": "",
+    "note": "A simetria analítica e o actante orientam o método e a contribuição."
+   },
+   {
+    "item_id": "T5",
+    "name": "Pós-humanismo, sociomaterialidade e agência distribuída",
+    "verdict": "discusses",
+    "source_refs": [
+     "p.11/L674",
+     "p.13/L756",
+     "p.9/L522"
+    ],
+    "quote": "",
+    "note": "Agência distribuída, sociomaterialidade e pós-humanismo são mobilizados na discussão e na conclusão, mas não estruturam o modelo."
+   },
+   {
+    "item_id": "T6",
+    "name": "Poder, sujeição e resistência",
+    "verdict": "discusses",
+    "source_refs": [
+     "p.7/L373",
+     "p.3/L118",
+     "p.12/L736",
+     "p.8/L443"
+    ],
+    "quote": "",
+    "note": "A resistência é central como recalcitrância, e a sujeição é conceituada via Knights e Willmott. Poder e crítica da TAR ficam periféricos, com Whittle e Spicer citados."
+   },
+   {
+    "item_id": "T7",
+    "name": "Três correntes da tradução nos estudos organizacionais (TAR, knowledge-based, institucionalismo escandinavo)",
+    "verdict": "discusses",
+    "source_refs": [
+     "p.3/L124",
+     "p.3/L125"
+    ],
+    "quote": "",
+    "note": "A tipologia de Wæraas e Nielsen é apresentada para situar o enfoque na TAR, e os três sentidos da tradução são detalhados."
+   },
+   {
+    "item_id": "T8",
+    "name": "Caso extremo como estratégia de teorização",
+    "verdict": "uses",
+    "source_refs": [
+     "p.5/L209",
+     "p.5/L211",
+     "p.5/L215",
+     "p.13/L752"
+    ],
+    "quote": "",
+    "note": "O caso extremo como espaço privilegiado de teorização fundamenta a escolha metodológica."
+   },
+   {
+    "item_id": "T9",
+    "name": "Análise de narrativas/discurso como método",
+    "verdict": "does_not_use",
+    "source_refs": [],
+    "quote": "",
+    "note": "O artigo rejeita explicitamente métodos estruturalistas de narrativa e discurso."
+   },
+   {
+    "item_id": "T10",
+    "name": "Lógicas institucionais",
+    "verdict": "does_not_use",
+    "source_refs": [],
+    "quote": "",
+    "note": ""
+   },
+   {
+    "item_id": "T11",
+    "name": "Sensemaking (Weick)",
+    "verdict": "does_not_use",
+    "source_refs": [],
+    "quote": "",
+    "note": ""
+   },
+   {
+    "item_id": "T12",
+    "name": "Teoria do framing (Goffman)",
+    "verdict": "does_not_use",
+    "source_refs": [],
+    "quote": "",
+    "note": "Há menção a (re)framing, mas sem a teoria de Goffman."
+   },
+   {
+    "item_id": "T13",
+    "name": "Gestão de crises",
+    "verdict": "does_not_use",
+    "source_refs": [],
+    "quote": "",
+    "note": ""
+   },
+   {
+    "item_id": "T14",
+    "name": "Isomorfismo institucional",
+    "verdict": "does_not_use",
+    "source_refs": [],
+    "quote": "",
+    "note": ""
+   },
+   {
+    "item_id": "T15",
+    "name": "Campos de batalha da pandemia: teoria dos jogos / estratégia militar",
+    "verdict": "does_not_use",
+    "source_refs": [],
+    "quote": "",
+    "note": "A metáfora da guerra aparece apenas como dado empírico nos discursos dos líderes."
+   }
+  ],
+  "key_concepts": [
+   {
+    "concept": "Desinteressamento (disinteressement)",
+    "definition": "Processo teórico proposto pelos autores, oposto ao interessamento. Nele o atuante não humano resiste às ofensivas de atores humanos que tentam lhe impor papéis e identidades, de modo que o interessamento para a mobilização nunca é alcançado. Desdobra-se em quatro movimentos: subjugação, domesticação, acomodação e incorporação (embodiment).",
+    "quote": "the virus relationally resisted the offensives of human actors in an attempt to impose roles and identities to it",
+    "source_refs": [
+     "p.2/L81-84",
+     "p.11/L624-626",
+     "p.12/L709-712"
+    ]
+   },
+   {
+    "concept": "Interessamento (interessement)",
+    "definition": "Segundo momento da tradução em Callon (1986). O ator busca estabilizar os papéis dos demais, testando, ajustando ou refutando o cenário relacional pré-planejado na problematização. Envolve tentativas de convencer outros de que os benefícios definidos para eles se alinham aos seus próprios.",
+    "quote": "in which the aim is to stabilize the actors’ roles",
+    "source_refs": [
+     "p.4/L151-162"
+    ]
+   },
+   {
+    "concept": "Recalcitrância e participação ativa do atuante não humano",
+    "definition": "Dois polos idealizados, de caráter didático, da participação do não humano. O vírus é ativo porque altera planos e ações humanas na rede e é recalcitrante porque resistiu aos papéis impostos. Os autores ressalvam que isso não é capacidade intencional ou intrínseca do não humano, pois os efeitos da ação são distribuídos.",
+    "quote": "(ii) has recalcitrance since it has resisted (out of disinterest) the roles imposed on it.",
+    "source_refs": [
+     "p.11/L668-676"
+    ]
+   },
+   {
+    "concept": "Atuante (actant) não humano e simetria analítica",
+    "definition": "Atuante é qualquer coisa que age no sistema relacional, e ator é o que se torna fonte de uma ação. No sentido semiótico, os termos não se limitam a seres humanos, o que permite a análise simétrica e vai além do entendimento antropocêntrico da realidade.",
+    "quote": "the term actant indicates anything that acts in the relational system",
+    "source_refs": [
+     "p.3/L98-104"
+    ]
+   }
+  ],
+  "methodology": {
+   "study_type": "empírico (qualitativo, com construção teórica)",
+   "design": "Estudo de caso extremo do novo coronavírus, analisado a partir da sociologia da tradução e de uma visão simétrica entre humanos e não humanos. Os autores (i) trataram o vírus como fato social, (ii) abordaram a tradução como troca de propriedades entre atuantes humanos e não humanos e (iii) seguiram empiricamente a negociação de papéis e identidades. Brasil, Itália e Estados Unidos foram escolhidos por: (i) número significativo de casos e mortes; (ii) dificuldade política em lidar com a situação; (iii) ilustração de realidades, localidades e temporalidades distintas. A China foi incluída inicialmente para cobrir o percurso espaço-temporal do vírus, mas excluída porque o Estado controla a mídia e restringe o acesso à fala direta de seus representantes nos sites oficiais. A teorização foi feita conjuntamente entre os países, sem comparação par a par. O artigo não reporta um N único de unidades de análise (as contagens por fonte e país constam no Box 1).",
+   "sample_type": "Intencional: três países selecionados por critérios teóricos e por relevância do caso, com eventos (pronunciamentos, entrevistas e postagens) incluídos se relacionados direta e expressamente a 'novo coronavírus', 'pandemia' e/ou 'COVID-19'.",
+   "sample_size": null,
+   "sector": "Governo e política (líderes nacionais) no contexto da pandemia de COVID-19",
+   "period": "21 de janeiro de 2020 (primeiro diagnóstico em um dos países estudados, os EUA) a 20 de maio de 2020, com o término definido por saturação teórica",
+   "methods": [
+    "Seleção do caso extremo (novo coronavírus) e dos países (Brasil, Itália e EUA)",
+    "Inclusão inicial e posterior exclusão da China, por restrição de acesso à fala direta de seus representantes",
+    "Coleta documental de pronunciamentos oficiais, entrevistas e coletivas de imprensa e postagens em redes sociais oficiais dos líderes (sites oficiais, Twitter e YouTube)",
+    "Critério de inclusão: eventos direta e expressamente relacionados aos termos novo coronavírus, pandemia e/ou COVID-19",
+    "Delimitação temporal de 21/01/2020 a 20/05/2020, com encerramento por saturação teórica, pois nenhum novo insight teórico surgiu depois dessa data",
+    "Análise temática e indutiva, com categorias emergentes dos dados e foco na transformação, não na estabilidade",
+    "Atenção analítica a três pontos: como os líderes buscaram falar em nome do vírus; mudanças de postura e direção dos atores humanos em relação a papéis e comportamentos antes enunciados; dimensão da ação/participação do vírus frente às ofensivas de silenciamento",
+    "Análise e teorização conjuntas entre os países, sem comparação par a par",
+    "Identificação de quatro movimentos analíticos: subjugação, domesticação, acomodação e incorporação"
+   ],
+   "analysis_note": "Os autores rejeitam métodos estruturalistas de linguagem (narrativa ou discurso), que priorizariam a fala dos atores humanos. Interessam-se pelo emaranhado de relações heterogêneas expressas nos enunciados. Os líderes são tratados como porta-vozes, 'micro-atores sentados sobre muitas caixas-pretas', e não como atores autônomos. O Box 1 registra: pronunciamentos oficiais à nação (Brasil 8, Itália 19, EUA 3), postagens em redes sociais (230, 138 e 237) e entrevistas e coletivas (11, 17 e 53).",
+   "source_refs": [
+    "p.5/L203-243",
+    "p.6/L251-282"
+   ]
+  },
+  "main_findings": [
+   {
+    "finding": "Primeiro movimento, a subjugação: alinhada à chegada do vírus a cada país, quando havia poucos infectados. Os líderes tentaram silenciá-lo minimizando sua ação, impondo-lhe curta duração e mantendo a estabilidade e a convergência da rede.",
+    "type": "empirical",
+    "quote": "there is a direct (not necessarily intentional) attempt to silence the virus, speak on its behalf, and maintain the relative stability of the network in question",
+    "source_refs": [
+     "p.7/L363-370"
+    ]
+   },
+   {
+    "finding": "Segundo movimento, a domesticação: os líderes passam a demonstrar controle sobre o vírus em vez de negar seus efeitos. Segmentam a intensidade dos efeitos, mostram preparo e ação planejada e afirmam a supremacia humana.",
+    "type": "empirical",
+    "quote": "the leaders sought to demonstrate control over the virus, instead of denying its effects (as in the subjugation movement)",
+    "source_refs": [
+     "p.8/L429-444"
+    ]
+   },
+   {
+    "finding": "Terceiro movimento, a acomodação: com a transmissão comunitária, os líderes já não podem negar, minimizar ou controlar o vírus. Passam a gerenciar seus efeitos, destacar sua força e mostrar reações a essa 'realidade'. Também exigem mudança nos padrões de comportamento humanos.",
+    "type": "empirical",
+    "quote": "Therefore, it is necessary to accommodate it, in the sense of (i) managing its (undeniable) effects",
+    "source_refs": [
+     "p.9/L506-519"
+    ]
+   },
+   {
+    "finding": "Quarto movimento, a incorporação (embodiment): diante da recalcitrância do vírus, os líderes lhe atribuem um papel hábil ('inimigo invisível'). Descrevem a situação em termos de guerra, atribuem a ele a transformação do sistema e convocam forças divinas ou super-humanas.",
+    "type": "empirical",
+    "quote": "human actors began to embody the action of the virus into extreme phenomena to justify their positions, their roles and their actions",
+    "source_refs": [
+     "p.9/L520-522",
+     "p.10/L585-600"
+    ]
+   },
+   {
+    "finding": "O processo de desinteressamento, composto pelos quatro movimentos (Box 6), mostra que, apesar das múltiplas ofensivas dos macro-atores humanos, a participação do novo atuante não se estabilizou, isto é, não se tornou questão de indiferença.",
+    "type": "model",
+    "quote": "The disinteressement shows that, despite the multiple offensives of the macro actors, the participation of the new actant has not been stabilized.",
+    "source_refs": [
+     "p.11/L616-626"
+    ]
+   },
+   {
+    "finding": "O caso permite descrever como um micro-ator não humano desestabiliza, afronta, desmonta e desautoriza toda uma rede cristalizada em torno de macro-atores humanos, como na metáfora de Davi e Golias. Os autores ressalvam que isso não é uma troca direta de causa e consequência entre presidentes e vírus, dada a multiplicidade de redes, atuantes e interesses.",
+    "type": "proposition",
+    "quote": "the case of the new coronavirus gives us elements to describe how a non-human micro actor destabilizes, affronts, dismantles, and disallows an entire network crystallized around human macro actors",
+    "source_refs": [
+     "p.10/L601-607"
+    ]
+   },
+   {
+    "finding": "Em termos teóricos, o desinteressamento baseia-se na percepção de que o não humano é ativo na participação na rede, pois altera planos e ações humanas, e é recalcitrante, pois resistiu aos papéis impostos. Os autores tratam esses polos como idealizados e de caráter didático, não como capacidade intencional ou intrínseca do não humano.",
+    "type": "proposition",
+    "quote": "(i) is active in terms of participation in the network since it even alters human plans and actions in the system",
+    "source_refs": [
+     "p.11/L668-676"
+    ]
+   },
+   {
+    "finding": "O desinteressamento é apresentado como um mecanismo de tradução 'malsucedida' distinto de contra-recrutamento, dissidência e desenredamento. Mesmo com todos os atores alinhados em torno de um problema, o interessamento para a mobilização nunca é alcançado, pois a recalcitrância do atuante não humano anula os papéis e identidades atribuídos.",
+    "type": "model",
+    "quote": "The mechanism of disinteressement differs from other theorizations in which there is also an active process of negotiation and manipulation of interests (e.g., counter-enrolment)",
+    "source_refs": [
+     "p.12/L684-721"
+    ]
+   }
+  ],
+  "contribution": {
+   "theoretical": "Ao sugerir o processo de desinteressamento, os autores acrescentam elementos teóricos aos poucos estudos sobre resistência no processo de tradução. Mostram que o atuante não humano é ativo na participação e possui recalcitrância, sem lhe atribuir intencionalidade, liberdade, voluntarismo ou reflexividade e sem legitimar os poderes hegemônicos. Estendem a literatura sobre traduções que não seguem o caminho da problematização à mobilização. Sugerem ainda que o caso pode mobilizar os estudos organizacionais para perspectivas mais processuais e pós-humanistas, com agência distribuída.",
+   "practical": "O artigo não declara uma contribuição prática explícita para gestores ou formuladores de políticas. As implicações apontadas são sobretudo para a agenda de pesquisa: estudar o interessamento/desinteressamento do vírus em contextos onde seus efeitos foram relativamente minimizados e incluir outros atores humanos e não humanos (mídia, cientistas, testes, vacinas, tecnologias)."
+  }
+ },
+ "B": {
+  "executive_summary": "A pesquisa buscou compreender como líderes de três países (Brasil,  Itália  e  Estados  Unidos) lidaram com ao advento do Coronavírus em seu surgimento (encarado aqui como fato social). Para tanto, esta pesquisa se utilizou da teoria ator-rede (Latour, 2005), a partir da perspectiva da tradução, em especial considerando \"atores não humanos\" (como a Covid-19) e sua influência em um contexto desconhecido. A abordagem teórica consistiu em um recorte específico, focado na tradução, a partir do estudo seminal de Callon (1986), focado em quatro fases: (i)  problematização;  (ii)  interesse;  (iii)  engajamento;  (iv)  mobilização, onde, ao final, cada rede pode atuar como unidade única, onde os principais atores assumem a identidade do grupo. Para estudar o fenômeno, foram coletadas declarações públicas oficiais dos principais representantes destes países em sites e principais redes sociais, cuja análise foi indutiva e temática a partir de suas principais declarações. Os achados demonstraram quatro movimentos que representam as reações ao longo do tempo por estes países:   (i)  subjugação,  (ii)  domesticação,  (iii)  acomodação,  (iv)  incorporação, os quais, analisados em conjunto, evidenciam um processo de desinteresse, no qual os macroatores buscam sistematicamente desacreditar o ator não humano, independentemente dos efeitos que ele esteja causando. A pesquisa avança ao teorizar sobre desinteresse, ao mesmo tempo que evidencia a importância de atores \"não humanos\" em situações inesperadas e caóticas.",
+  "research_question": "A pesquisa não evidencia uma questão específica, mas traz um objetivo, explícito nas p.2  L073 e L074",
+  "theories": [],
+  "theory_verdicts": [
+   {
+    "item_id": "T1",
+    "name": "Teoria ator-rede (TAR/ANT)",
+    "verdict": "discusses",
+    "source_refs": [
+     "p.8",
+     "L429",
+     "p.8",
+     "L442",
+     "p.6",
+     "L271"
+    ],
+    "quote": "",
+    "note": ""
+   },
+   {
+    "item_id": "T2",
+    "name": "Sociologia da tradução (os quatro momentos de Callon)",
+    "verdict": "discusses",
+    "source_refs": [
+     "p.8",
+     "L429"
+    ],
+    "quote": "",
+    "note": ""
+   },
+   {
+    "item_id": "T3",
+    "name": "Interessement e suas imperfeições (dissidência, contra-alistamento, desemaranhamento)",
+    "verdict": "does_not_use",
+    "source_refs": [],
+    "quote": "",
+    "note": ""
+   },
+   {
+    "item_id": "T4",
+    "name": "Simetria humano/não-humano e o atuante (actant)",
+    "verdict": "discusses",
+    "source_refs": [
+     "p.11",
+     "L629",
+     "p.11",
+     "L667"
+    ],
+    "quote": "a",
+    "note": ""
+   },
+   {
+    "item_id": "T5",
+    "name": "Pós-humanismo, sociomaterialidade e agência distribuída",
+    "verdict": "does_not_use",
+    "source_refs": [],
+    "quote": "",
+    "note": ""
+   },
+   {
+    "item_id": "T6",
+    "name": "Poder, sujeição e resistência",
+    "verdict": "does_not_use",
+    "source_refs": [],
+    "quote": "",
+    "note": ""
+   },
+   {
+    "item_id": "T7",
+    "name": "Três correntes da tradução nos estudos organizacionais (TAR, knowledge-based, institucionalismo escandinavo)",
+    "verdict": "does_not_use",
+    "source_refs": [],
+    "quote": "",
+    "note": ""
+   },
+   {
+    "item_id": "T8",
+    "name": "Caso extremo como estratégia de teorização",
+    "verdict": "does_not_use",
+    "source_refs": [],
+    "quote": "",
+    "note": ""
+   },
+   {
+    "item_id": "T9",
+    "name": "Análise de narrativas/discurso como método",
+    "verdict": "does_not_use",
+    "source_refs": [],
+    "quote": "",
+    "note": ""
+   },
+   {
+    "item_id": "T10",
+    "name": "Lógicas institucionais",
+    "verdict": "does_not_use",
+    "source_refs": [],
+    "quote": "",
+    "note": ""
+   },
+   {
+    "item_id": "T11",
+    "name": "Sensemaking (Weick)",
+    "verdict": "does_not_use",
+    "source_refs": [],
+    "quote": "",
+    "note": ""
+   },
+   {
+    "item_id": "T12",
+    "name": "Teoria do framing (Goffman)",
+    "verdict": "does_not_use",
+    "source_refs": [],
+    "quote": "",
+    "note": ""
+   },
+   {
+    "item_id": "T13",
+    "name": "Gestão de crises",
+    "verdict": "does_not_use",
+    "source_refs": [],
+    "quote": "",
+    "note": ""
+   },
+   {
+    "item_id": "T14",
+    "name": "Isomorfismo institucional",
+    "verdict": "does_not_use",
+    "source_refs": [],
+    "quote": "",
+    "note": ""
+   },
+   {
+    "item_id": "T15",
+    "name": "Campos de batalha da pandemia: teoria dos jogos / estratégia militar",
+    "verdict": "does_not_use",
+    "source_refs": [],
+    "quote": "",
+    "note": ""
+   }
+  ],
+  "key_concepts": [
+   {
+    "concept": "covid-19/ coronavirus",
+    "definition": "A pandemia de COVID-19 se iniciou em dezembro de 2019 e se alastrou pelo mundo ao longo dos meses que se seguiram, afetando a rotina da população mundial dada a gravidade e letalidade dos casos, conforme p.6  L283 a p.6  L301",
+    "quote": "",
+    "source_refs": [
+     "p.6",
+     "L283",
+     "p.6",
+     "L301"
+    ]
+   },
+   {
+    "concept": "teoria ator-rede",
+    "definition": "Relações sociais entre os atores em um determinado contexto, sejam coletivos ou individuais -  p.2  L086 a p.3  L099",
+    "quote": "",
+    "source_refs": [
+     "p.2",
+     "L086",
+     "p.3",
+     "L099"
+    ]
+   },
+   {
+    "concept": "processo de tradução",
+    "definition": "Permite  uma  compreensão  mais  ampla  e  simétrica  da  organização  das  redes  e  suas  (trans)formações,  (i)  enfatizando  a  importância  da  negociação  de  papéis,  identidades  e  interesses  (por  meio  dos  processos  de  tradução)  e  (ii)  reconhecendo  os  agentes  não  humanos  como  partes  essenciais  desses  processos -  p.3  L105 a p.3  L109",
+    "quote": "",
+    "source_refs": [
+     "p.3",
+     "L105",
+     "p.3",
+     "L109"
+    ]
+   },
+   {
+    "concept": "desinteresse",
+    "definition": "\"Em  termos  teóricos,  o  processo  de  desinteresse  baseia-se  na  percepção  de  que  o  não  humano  (isto  é,  o  novo  coronavírus)  (i)  é  ativo  em  termos  de  participação  na  rede,  uma  vez  que  chega  a  alterar  planos  e  ações  humanas  no  sistema,  e  (ii)  apresenta  recalcitrância,  pois  resiste  (por  desinteresse)  aos  papéis  que  lhe  são  impostos.  - p.11  L668 a p.11  L676",
+    "quote": "",
+    "source_refs": [
+     "p.11",
+     "L668",
+     "p.11",
+     "L676"
+    ]
+   }
+  ],
+  "methodology": {
+   "study_type": "empírico",
+   "design": "estudo de caso múltiplo",
+   "sample_type": "discursos de presidentes dos EUA, BR e Itália",
+   "sample_size": null,
+   "sector": "três países",
+   "period": "janeiro de 2020 a maio de 2020",
+   "methods": [
+    "Análise foi indutiva e temática a partir das principais declarações"
+   ],
+   "analysis_note": "",
+   "source_refs": []
+  },
+  "main_findings": [
+   {
+    "finding": "Subjugação",
+    "type": "empirical",
+    "quote": "pág. 7",
+    "source_refs": []
+   },
+   {
+    "finding": "Domesticação",
+    "type": "empirical",
+    "quote": "pág. 8",
+    "source_refs": []
+   },
+   {
+    "finding": "Acomodação",
+    "type": "empirical",
+    "quote": "pág. 9",
+    "source_refs": []
+   },
+   {
+    "finding": "Incorporação",
+    "type": "empirical",
+    "quote": "pág. 10",
+    "source_refs": []
+   }
+  ],
+  "contribution": {
+   "theoretical": "teorização sobre  desinteresse",
+   "practical": "atuação do actante não humano"
+  }
+ }
+}

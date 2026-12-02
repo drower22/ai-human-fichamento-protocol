@@ -2,7 +2,7 @@
 <html lang="pt-BR"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Suas avaliações · Rodada 1</title>
+<title>Suas avaliações · Rodada 2</title>
 <style>
 :root{--navy:#1e3a8a;--blue:#2563eb;--bg:#f8fafc;--card:#fff;--line:#dbe3f0;--slate:#475569}
 *{box-sizing:border-box;margin:0}
@@ -38,7 +38,7 @@ li{margin:5px 0}
 .links .arrow{font-size:16px;color:var(--blue)}
 .foot{font-size:12px;color:#94a3b8;margin-top:6px}
 </style></head><body><div class="wrap">
-<h1>Avaliação cega de fichamentos · Rodada 1</h1>
+<h1>Avaliação cega de fichamentos · Rodada 2</h1>
 <p class="hello">Olá, <b>Bruno</b>. Esta é a sua página pessoal. Guarde o
 endereço, ele é só seu.</p>
 
@@ -88,14 +88,15 @@ seções, pelas âncoras na tela. Marque os tipos de erro quando houver.</li>
 Referência que não sustenta o conteúdo conta como erro.</li>
 <li>No comparativo: <b>qual você usaria na sua revisão?</b> + por quê +
 sua familiaridade com o artigo.</li>
-<li>Prazo: <b>até 22/11</b>. Avalie sem discutir com os demais juízes.</li>
+<li>Prazo: <b>até 06/12</b>. Avalie sem discutir com os demais juízes.</li>
 </ol></section>
 
-<section class="links"><h2>Seus 4 pares · Rodada 1</h2>
+<section class="links"><h2>Seus 3 pares · Rodada 2</h2>
 <p class="cta"><b>Clique em um artigo para abrir a avaliação.</b> O formulário
 já abre com o par certo (depois do aceite do TCLE). Você pode avaliar na
 ordem que quiser e voltar aqui para abrir o próximo.</p>
-<a class="done" data-r="1" data-art="A05" href="/juizes/?j=bq8w&r=1&a=A05"><span class="aid">Artigo A05</span><span class="ttl"><b>Entre a sociedade, o estado e o capital no campo da Educação a Distância</b>Bruno Eduardo Slongo Garcia, Mayla Cristina Costa Maroni Saraiva, Jane Mendes Ferreira, Johnny Ribas da Motta · 2024 · Educação, Escola &amp; Sociedade 19(21), 1-26</span><span class="st done">✓ enviado</span><span class="arrow">→</span></a><a class="done" data-r="1" data-art="A06" href="/juizes/?j=bq8w&r=1&a=A06"><span class="aid">Artigo A06</span><span class="ttl"><b>The Institutional Dynamics of the Separation of Bachelor&#x27;s Degree in Social Communication</b>Bruno Eduardo Slongo Garcia, Pedro Chapaval Pimentel, Ricardo Tesseroli · 2025 · Educação &amp; Realidade 50, e145730</span><span class="st done">✓ enviado</span><span class="arrow">→</span></a><a class="done" data-r="1" data-art="A07" href="/juizes/?j=bq8w&r=1&a=A07"><span class="aid">Artigo A07</span><span class="ttl"><b>Unpacking Diversity, Grasping Inequality: Rethinking Difference Through Critical Perspectives</b>Patrizia Zanoni, Maddy Janssens, Yvonne Benschop, Stella Nkomo · 2010 · Organization 17(1), 9-29</span><span class="st done">✓ enviado</span><span class="arrow">→</span></a><a class="done" data-r="1" data-art="A08" href="/juizes/?j=bq8w&r=1&a=A08"><span class="aid">Artigo A08</span><span class="ttl"><b>Speaking about vision, talking in the name of so much more: A methodological framework for ventriloquial analyses in organization studies</b>Ellen Nathues, Mark van Vuuren, François Cooren · 2021 · Organization Studies 42(9), 1457-1476</span><span class="st done">✓ enviado</span><span class="arrow">→</span></a>
+<a class="" data-r="2" data-art="A21" href="/juizes/?j=bq8w&r=2&a=A21"><span class="aid">Artigo A21</span><span class="ttl"><b>O declarado e o não declarado na manifestação de lógicas institucionais: um estudo da prática do teatro em uma organização cultural</b>Bruno Eduardo Slongo Garcia, Queila Regina Souza Matitz · 2024 · Revista Eletrônica de Ciência Administrativa (RECADM) 23(1), 46-82</span><span class="st pend">pendente</span><span class="arrow">→</span></a><a class="" data-r="2" data-art="A22" href="/juizes/?j=bq8w&r=2&a=A22"><span class="aid">Artigo A22</span><span class="ttl"><b>Hermenêutica de profundidade nas pesquisas em Ciências Sociais: um estudo da Educação a Distância no ensino superior</b>Johnny Ribas da Motta, Bruno Eduardo Slongo Garcia · 2026 · Sociedade e Cultura 29, e82767</span><span class="st pend">pendente</span><span class="arrow">→</span></a><a class="" data-r="2" data-art="A24" href="/juizes/?j=bq8w&r=2&a=A24"><span class="aid">Artigo A24</span><span class="ttl"><b>Translating Institutional Logics: When the Media Logic Meets Professions</b>Josef Pallas, Magnus Fredriksson, Linda Wedlin · 2016 · Organization Studies 37(11), 1661-1684</span><span class="st pend">pendente</span><span class="arrow">→</span></a>
+<p class="cta" style="margin-top:10px;color:#92400e"><b>Pendente:</b> o par do artigo A23 ainda não entrou (fichamento em atraso). Ele aparece aqui assim que estiver disponível.</p>
 </section>
 
 <p class="foot">Dúvidas: ismar.drower@ufpr.br · Protocolo de validação
@@ -111,7 +112,7 @@ const mark=a=>{a.classList.add('done');a.removeAttribute('href');
 document.querySelectorAll('.links a[data-art]').forEach(a=>{
   if(a.classList.contains('done'))a.removeAttribute('href');
   else if(localStorage.getItem('sent_r'+a.dataset.r+'_'+a.dataset.art))mark(a);});
-fetch('/api/status?r=1').then(r=>r.json()).then(d=>{
+fetch('/api/status?r=2').then(r=>r.json()).then(d=>{
   const sent=new Set(d.files||[]);
   document.querySelectorAll('.links a[data-art]').forEach(a=>{
     if(sent.has('E-R'+a.dataset.r+'-'+a.dataset.art+'-'+SLUG))mark(a);});})

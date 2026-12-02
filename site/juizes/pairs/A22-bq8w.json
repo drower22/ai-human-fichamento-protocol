@@ -1,0 +1,615 @@
+{
+ "demo": false,
+ "article_id": "A22",
+ "round": 2,
+ "title": "Hermenêutica de profundidade nas pesquisas em Ciências Sociais: um estudo da Educação a Distância no ensino superior",
+ "authors": "Johnny Ribas da Motta, Bruno Eduardo Slongo Garcia",
+ "year": 2026,
+ "venue": "Sociedade e Cultura 29, e82767",
+ "A": {
+  "executive_summary": "Problema: Dada a crescente investigação em contextos sociais complexos e a necessidade de métodos interpretativos que possam compreender a interseccionalidade entre política, cultura e economia, exige-se do cientista social moderno um olhar interdisciplinar para compreender múltiplas dimensões interconectadas que constituem a sociedade, crenças e valores socialmente compartilhados  (Barbosa, 2006; Cebalho; Pereira, 2024; Motta, 2025). (p.3 L106-p.4 L110; p.3 L082-084)\n\nAbordagem teórica: A HP, proposta por John Brookshire Thompson, baseia-se na Teoria Social Crítica e na Hermenêutica Ricoeuriana, permitindo a análise de formas simbólicas em contextos sócio-históricos complexos. (p.3 L076-079) \n\nMétodo: pesquisa documental (p.17 L632)\n\nAchados: Os resultados indicam como as formas simbólicas atuaram em um contexto institucional, incentivando a formação de um oligopólio na modalidade de ensino a distância. (p.1 L024-026)  \n\nContribuição: Demonstra-se a relevância da HP para investigar transformações institucionais e normativas, destacando a importância da contextualização sócio-histórica na compreensão do fenômeno. Além disso, enfatiza-se o papel do tensionamento interpretativo, que possibilita uma análise crítica dos achados do estudo. (p.1 L026-L031)",
+  "research_question": "Como a Hermenêutica de Profundidade pode contribuir para a compreensão das dinâmicas sociais em cenários institucionais? (p.4 L112-114)",
+  "theories": [],
+  "theory_verdicts": [
+   {
+    "item_id": "T1",
+    "name": "Hermenêutica de Profundidade (enfoque tríplice)",
+    "verdict": "uses",
+    "source_refs": [
+     "p.6 L208",
+     "p.7 L230",
+     "p.7 L246-256"
+    ],
+    "quote": "",
+    "note": ""
+   },
+   {
+    "item_id": "T2",
+    "name": "Teoria Social Crítica",
+    "verdict": "discusses",
+    "source_refs": [
+     "p.7 L238-245"
+    ],
+    "quote": "",
+    "note": ""
+   },
+   {
+    "item_id": "T3",
+    "name": "Tradição hermenêutica fenomenológica",
+    "verdict": "discusses",
+    "source_refs": [
+     "p.6 L193-196",
+     "p.7 L231",
+     "L237",
+     "p.8 L260-265"
+    ],
+    "quote": "",
+    "note": ""
+   },
+   {
+    "item_id": "T4",
+    "name": "Interpretação da doxa (hermenêutica da vida cotidiana)",
+    "verdict": "uses",
+    "source_refs": [
+     "p.8 L266-273",
+     "p.8 L281",
+     "p.11 L357",
+     "p.22 L807-817"
+    ],
+    "quote": "",
+    "note": ""
+   },
+   {
+    "item_id": "T5",
+    "name": "Análise de Conteúdo e Ciclos de Codificação",
+    "verdict": "uses",
+    "source_refs": [
+     "p.17 L626-634"
+    ],
+    "quote": "",
+    "note": ""
+   },
+   {
+    "item_id": "T6",
+    "name": "Análise Axiológica",
+    "verdict": "uses",
+    "source_refs": [
+     "p.17 L635-636"
+    ],
+    "quote": "",
+    "note": ""
+   },
+   {
+    "item_id": "T7",
+    "name": "Mudança institucional endógena (desvio–sancionamento–legitimidade)",
+    "verdict": "discusses",
+    "source_refs": [
+     "p.16 L582-591"
+    ],
+    "quote": "",
+    "note": ""
+   },
+   {
+    "item_id": "T8",
+    "name": "Ideologia e estratégias de operação (legitimação)",
+    "verdict": "does_not_use",
+    "source_refs": [],
+    "quote": "",
+    "note": ""
+   },
+   {
+    "item_id": "T9",
+    "name": "Campo e estrutura social (Bourdieu)",
+    "verdict": "discusses",
+    "source_refs": [
+     "p.10 L330-336"
+    ],
+    "quote": "",
+    "note": ""
+   },
+   {
+    "item_id": "T10",
+    "name": "Análise do Discurso / Análise Crítica do Discurso",
+    "verdict": "does_not_use",
+    "source_refs": [],
+    "quote": "",
+    "note": ""
+   },
+   {
+    "item_id": "T11",
+    "name": "Financeirização e mercantilização do ensino superior",
+    "verdict": "does_not_use",
+    "source_refs": [],
+    "quote": "",
+    "note": ""
+   },
+   {
+    "item_id": "T12",
+    "name": "Isomorfismo institucional (DiMaggio & Powell)",
+    "verdict": "does_not_use",
+    "source_refs": [],
+    "quote": "",
+    "note": ""
+   },
+   {
+    "item_id": "T13",
+    "name": "Teoria ator-rede (TAR)",
+    "verdict": "does_not_use",
+    "source_refs": [],
+    "quote": "",
+    "note": ""
+   },
+   {
+    "item_id": "T14",
+    "name": "Grounded theory",
+    "verdict": "does_not_use",
+    "source_refs": [],
+    "quote": "",
+    "note": ""
+   },
+   {
+    "item_id": "T15",
+    "name": "Teoria da estruturação (Giddens)",
+    "verdict": "does_not_use",
+    "source_refs": [],
+    "quote": "",
+    "note": ""
+   }
+  ],
+  "key_concepts": [
+   {
+    "concept": "Formas simbólicas",
+    "definition": "São construções significativas que demandam uma interpretação. Assim, podemos considerar que tais formas constituem um amplo espectro de ações, falas, textos e imagens, passíveis de um processo de compreensão. (p.9 L297-300)",
+    "quote": "",
+    "source_refs": [
+     "p.9 L297-300"
+    ]
+   },
+   {
+    "concept": "Intenção das formas simbólicas",
+    "definition": "Considera que as formas simbólicas são produzidas, construídas e transmitidas por um determinado sujeito que, ao empregá-las, busca um propósito, um objetivo ao expressar o que quer dizer a outrem. (p.9 L306-309)",
+    "quote": "",
+    "source_refs": [
+     "p.9 L306-309"
+    ]
+   },
+   {
+    "concept": "Convenção das formas simbólicas",
+    "definition": "Dá-se a partir de aplicações de leis, códigos, regras e convenções. Os processos de produção, circulação e interpretação das formas simbólicas ocorrem a partir da aplicação dessas regras, sejam técnicas, convenções sociais ou relacionais, que incluem questões relativas à codificação e decodificação. (p.9 L315-p.10 L324)",
+    "quote": "",
+    "source_refs": [
+     "p.9 L315",
+     "p.10 L324"
+    ]
+   },
+   {
+    "concept": "Estrutura das formas simbólicas",
+    "definition": "Diz respeito à estrutura articulada dos elementos que se inter-relacionam ao compor as formas simbólicas. (p.10 L325-327)",
+    "quote": "",
+    "source_refs": [
+     "p.10 L325-327"
+    ]
+   },
+   {
+    "concept": "Referência das formas simbólicas",
+    "definition": "Atrelada ao aspecto intencional, diz respeito à especificidade referencial que integra as formas simbólicas. Assim, entende-se que as formas simbólicas se referem a um objeto ou situação específica, conforme a ocasião em que são empregadas. (p.10 L337-344)",
+    "quote": "",
+    "source_refs": [
+     "p.10 L337-344"
+    ]
+   },
+   {
+    "concept": "Contexto das formas simbólicas",
+    "definition": "Indica que as formas simbólicas estão sempre situadas em processos e contextos sócio-históricos específicos, no interior dos quais – e por meio dos quais – são produzidas, transmitidas e recebidas. Esse aspecto diz respeito às relações sociais específicas em análise, assim como os meios pelos quais as formas simbólicas foram transmitidas, os traços que carregam e como estes motivam a sua valorização ou desvalorização. (p.10 L345-353)",
+    "quote": "",
+    "source_refs": [
+     "p.10 L345-353"
+    ]
+   },
+   {
+    "concept": "Enfoque tríplice da Hermenêutica em Profundidade (HP)",
+    "definition": "Análise Sócio-histórica (p.11 L383 p.11 L384-385), Análise Formal ou Discursiva (p.13 L448-451), Re-interpretação (p.14 L521-p.15 L532)",
+    "quote": "",
+    "source_refs": [
+     "p.11 L383",
+     "p.11 L384-385",
+     "p.13 L448-451",
+     "p.14 L521",
+     "p.15 L532"
+    ]
+   },
+   {
+    "concept": "Interpretação da Doxa",
+    "definition": "Corresponde à interpretação das opiniões, crenças e entendimentos compartilhados e sustentados pelos sujeitos que compõem o mundo social. Realiza-se na “hermenêutica da vida cotidiana”, que pode ser considerada um momento etnográfico da pesquisa, realizado com base em entrevistas, observações participantes e demais tipos de abordagens consideradas necessárias pelo pesquisador. (p.11 L361-367)",
+    "quote": "",
+    "source_refs": [
+     "p.11 L361-367"
+    ]
+   }
+  ],
+  "methodology": {
+   "study_type": "empírico",
+   "design": "pesquisa documental",
+   "sample_type": "leis, decretos, portarias, pareceres e instruções normativas",
+   "sample_size": null,
+   "sector": "N/A",
+   "period": "CF/1988 (documento mais antigo) à LDB/2012 (documento mais atual)",
+   "methods": [
+    "análise documental"
+   ],
+   "analysis_note": "A Análise Formal foi operacionalizada pelos Ciclos de Codificação (Saldaña, 2015) e, posteriormente, pela Análise de Conteúdo (Bardin, 2011). Nessa etapa, os autores contaram com o auxílio do software Atlas.ti para realizar a leitura flutuante do material, formação das famílias com base nas características de cada documento (...), indexação dos códigos que refletem o tema central de cada trecho e interpretação do trecho extraído dos documentos. A fase de interpretação dos achados foi realizada por meio da Análise Axiológica dos normativos (Nishiyama, 2013). (p.17 L626-636)",
+   "source_refs": [
+    "p.17 L632"
+   ]
+  },
+  "main_findings": [
+   {
+    "finding": "O ensino a distância teve início como uma tentativa de levar a educação a lugares com acesso presencial reduzido. À medida que a modalidade cresceu, obteve legitimidade – aceitação da população – e foi difundida via rádio e televisão.",
+    "type": "empirical",
+    "quote": "",
+    "source_refs": [
+     "p.20 L750",
+     "p.21 L760"
+    ]
+   },
+   {
+    "finding": "Com o aumento da conectividade por meio das Tecnologias de Informação e Comunicação (TICs), as organizações privadas observaram a possibilidade de obter rentabilidade por meio da oferta da educação no nível superior. Em consonância, o Estado possuía metas de escolarização e profissionalização para cumprir, as quais foram estipuladas da década de 1990, período em que o projeto de um país em desenvolvimento foi elaborado. Na Análise Formal, as formas simbólicas revelaram como os atos normativos foram elaborados para esse fim, reforçando o papel do Estado como facilitador e o papel das organizações privadas como operacionalizadoras da modalidade.",
+    "type": "empirical",
+    "quote": "",
+    "source_refs": [
+     "p.21 L761-771"
+    ]
+   },
+   {
+    "finding": "A legislação estudada demonstra baixo poder regulador e sua função foi legitimar a modalidade que já era aceita pela sociedade, possibilitando às organizações privadas a livre atuação. Esses efeitos são melhor compreendidos resgatando o contexto político da década de 1990, marcada pela descentralização do poder público como provedor da educação, repassando a função à iniciativa privada. Desta forma, o sancionamento da EaD só reforçou a legitimidade da modalidade, uma vez que já se observava a aceitação popular e seu crescimento acelerado.",
+    "type": "empirical",
+    "quote": "",
+    "source_refs": [
+     "p.21 L772-781"
+    ]
+   }
+  ],
+  "contribution": {
+   "theoretical": "Aplicação da HP para compreender o fenômeno da formação do oligopólio na EaD superior no Brasil. Por meio das formas simbólicas foi possível contextualizar e compreender sócio-historicamente como a modalidade se desenvolveu. \n(p.20 L746-749)\n\nPara mitigar as limitações do internalismo e do reducionismo no uso da HP como método de pesquisa, sugerem-se abordagens complementares, a Análise Crítica do Discurso durante a Análise Formal para examinar a interação entre discurso e estrutura social. (p.22 L802-806)",
+   "practical": "N/A"
+  }
+ },
+ "B": {
+  "executive_summary": "O artigo é um ensaio teórico-metodológico que discute a Hermenêutica de Profundidade (HP), proposta por John B. Thompson, como referencial para investigar fenômenos sociais em contextos complexos. Os autores declaram o objetivo de discutir e demonstrar as etapas da HP e formulam a questão de como ela pode contribuir para compreender dinâmicas sociais em cenários institucionais. A HP apoia-se na Teoria Social Crítica e na hermenêutica ricoeuriana e se organiza em torno do conceito de formas simbólicas. O texto percorre a gênese da hermenêutica (Ricoeur, Dilthey, Heidegger, Gadamer) e descreve a interpretação da doxa como etapa preliminar. Em seguida detalha o enfoque tríplice: análise sócio-histórica, análise formal ou discursiva e interpretação/re-interpretação. Como ilustração, aplica-se a HP à formação de um oligopólio de organizações privadas na Educação a Distância (EaD) superior no Brasil. O caso retoma Slongo Garcia (2019) e Slongo Garcia et al. (2024). As formas simbólicas analisadas são atos normativos federais (leis, decretos, portarias, pareceres e instruções normativas). A análise formal usou Ciclos de Codificação, Análise de Conteúdo e o software Atlas.ti. A re-interpretação usou a Análise Axiológica dos normativos. Os resultados indicam que a legislação tem baixo poder regulador e atuou para legitimar uma modalidade já aceita socialmente. O Estado aparece como facilitador e as organizações privadas como operacionalizadoras, sob influência do contexto político neoliberal da década de 1990. O sancionamento normativo reforçou a legitimidade da EaD. Os autores apontam dois riscos no uso da HP, o internalismo e o reducionismo, e sugerem a Análise Crítica do Discurso como complemento. Destacam ainda a necessidade da interpretação da doxa, que não foi aprofundada no caso. Como contribuição, demonstram a relevância da HP para investigar transformações institucionais e normativas, enfatizando a contextualização sócio-histórica e o tensionamento interpretativo. O texto não pretende ser um manual de aplicação.",
+  "research_question": "O artigo formula questão explícita: \"como a Hermenêutica de Profundidade pode contribuir para a compreensão das dinâmicas sociais em cenários institucionais?\". O objetivo declarado é discutir a HP como referencial teórico-metodológico para a investigação de fenômenos sociais, ilustrando sua aplicabilidade na formação de um oligopólio na EaD no Brasil.",
+  "theories": [
+   {
+    "name": "Teoria Social Crítica (Thompson)",
+    "tradition": "Teoria Crítica (Kant, Hegel, Marx; Horkheimer, Adorno, Habermas)",
+    "role": "Base da HP de Thompson. Busca entender como as formas simbólicas penetram o mundo social e contribuem para a reprodução de relações de poder e dominação. Fundamenta a criticidade da fase de re-interpretação e o papel da ideologia.",
+    "source_refs": [
+     "p.3/L76",
+     "p.7/L223",
+     "p.7/L238"
+    ]
+   },
+   {
+    "name": "Hermenêutica Fenomenológica ricoeuriana",
+    "tradition": "Hermenêutica / Fenomenologia (Husserl, Heidegger, Gadamer, Ricoeur)",
+    "role": "Primeira proposição filosófica que influenciou a HP. Ricoeur concebe a hermenêutica como interpretação que revela significado para além do conteúdo manifesto. Thompson a retoma, mas critica a ênfase na autonomia semântica dos textos.",
+    "source_refs": [
+     "p.5/L179",
+     "p.7/L231",
+     "p.8/L260"
+    ]
+   },
+   {
+    "name": "Teoria da legitimidade e da ideologia (estratégias de operação da ideologia)",
+    "tradition": "Teoria social crítica de Thompson",
+    "role": "Embasa a leitura da legitimidade da EaD como aceitação da modalidade, conforme o conceito de legitimidade nas estratégias de operação da ideologia.",
+    "source_refs": [
+     "p.16/L577"
+    ]
+   },
+   {
+    "name": "Mudança institucional (desvio, sancionamento e legitimidade)",
+    "tradition": "Estudos de mudança institucional (Dellaposta; Nee; Opper, 2017)",
+    "role": "Fornece o vocabulário dos momentos de perturbação da estabilidade institucional (desvio, sancionamento, legitimidade) usado para interpretar a EaD.",
+    "source_refs": [
+     "p.16/L582",
+     "p.16/L591"
+    ]
+   }
+  ],
+  "theory_verdicts": [
+   {
+    "item_id": "T1",
+    "name": "Hermenêutica de Profundidade (enfoque tríplice)",
+    "verdict": "uses",
+    "source_refs": [
+     "p.3/L74-79",
+     "p.8/L270-273",
+     "p.9/L286-289",
+     "p.16/L567-581"
+    ],
+    "quote": "",
+    "note": "A HP é o referencial central do artigo e estrutura o argumento e a aplicação ao caso da EaD."
+   },
+   {
+    "item_id": "T2",
+    "name": "Teoria Social Crítica",
+    "verdict": "uses",
+    "source_refs": [
+     "p.7/L223-230",
+     "p.7/L238-245",
+     "p.22/L818-823"
+    ],
+    "quote": "",
+    "note": "A Teoria Social Crítica fundamenta a HP e a fase de re-interpretação crítica."
+   },
+   {
+    "item_id": "T3",
+    "name": "Tradição hermenêutica fenomenológica",
+    "verdict": "discusses",
+    "source_refs": [
+     "p.4/L134-146",
+     "p.5/L150-172",
+     "p.5/L179-185",
+     "p.6/L186-192",
+     "p.7/L231-237"
+    ],
+    "quote": "",
+    "note": "A genealogia da hermenêutica é descrita em detalhe, mas serve de base conceitual e não estrutura a aplicação empírica."
+   },
+   {
+    "item_id": "T4",
+    "name": "Interpretação da doxa (hermenêutica da vida cotidiana)",
+    "verdict": "uses",
+    "source_refs": [
+     "p.11/L358-374",
+     "p.22/L807-812",
+     "p.23/L834-843"
+    ],
+    "quote": "",
+    "note": "A interpretação da doxa é a pré-etapa da HP, tratada em seção própria e retomada nas limitações do estudo."
+   },
+   {
+    "item_id": "T5",
+    "name": "Análise de Conteúdo e Ciclos de Codificação",
+    "verdict": "uses",
+    "source_refs": [
+     "p.17/L626-634"
+    ],
+    "quote": "",
+    "note": "Ciclos de Codificação, Análise de Conteúdo e Atlas.ti operacionalizam a Análise Formal do caso."
+   },
+   {
+    "item_id": "T6",
+    "name": "Análise Axiológica",
+    "verdict": "uses",
+    "source_refs": [
+     "p.17/L635-637"
+    ],
+    "quote": "",
+    "note": "A Análise Axiológica é o método de interpretação dos achados no caso."
+   },
+   {
+    "item_id": "T7",
+    "name": "Mudança institucional endógena (desvio–sancionamento–legitimidade)",
+    "verdict": "uses",
+    "source_refs": [
+     "p.16/L582-591",
+     "p.21/L779-781"
+    ],
+    "quote": "",
+    "note": "Desvio, sancionamento e legitimidade estruturam a interpretação do caso da EaD."
+   },
+   {
+    "item_id": "T8",
+    "name": "Ideologia e estratégias de operação (legitimação)",
+    "verdict": "uses",
+    "source_refs": [
+     "p.16/L577-581",
+     "p.21/L759-760",
+     "p.22/L826-828"
+    ],
+    "quote": "",
+    "note": "A legitimidade, entendida como estratégia de operação da ideologia em Thompson, é mobilizada na análise do caso."
+   },
+   {
+    "item_id": "T9",
+    "name": "Campo e estrutura social (Bourdieu)",
+    "verdict": "discusses",
+    "source_refs": [
+     "p.10/L330-336",
+     "p.12/L413-418"
+    ],
+    "quote": "",
+    "note": "O conceito de campo de Bourdieu é definido e articulado à noção de estrutura e aos campos de interação, mas não estrutura o argumento."
+   },
+   {
+    "item_id": "T10",
+    "name": "Análise do Discurso / Análise Crítica do Discurso",
+    "verdict": "discusses",
+    "source_refs": [
+     "p.14/L495-501",
+     "p.22/L803-806"
+    ],
+    "quote": "",
+    "note": "A Análise do Discurso é descrita no Quadro 2 e a Análise Crítica do Discurso é sugerida como complemento, sem uso efetivo no caso."
+   },
+   {
+    "item_id": "T11",
+    "name": "Financeirização e mercantilização do ensino superior",
+    "verdict": "does_not_use",
+    "source_refs": [],
+    "quote": "",
+    "note": "Financeirização e mercantilização aparecem apenas como citação de passagem e como tema para pesquisas futuras."
+   },
+   {
+    "item_id": "T12",
+    "name": "Isomorfismo institucional (DiMaggio & Powell)",
+    "verdict": "does_not_use",
+    "source_refs": [],
+    "quote": "",
+    "note": ""
+   },
+   {
+    "item_id": "T13",
+    "name": "Teoria ator-rede (TAR)",
+    "verdict": "does_not_use",
+    "source_refs": [],
+    "quote": "",
+    "note": ""
+   },
+   {
+    "item_id": "T14",
+    "name": "Grounded theory",
+    "verdict": "does_not_use",
+    "source_refs": [],
+    "quote": "",
+    "note": ""
+   },
+   {
+    "item_id": "T15",
+    "name": "Teoria da estruturação (Giddens)",
+    "verdict": "does_not_use",
+    "source_refs": [],
+    "quote": "",
+    "note": ""
+   }
+  ],
+  "key_concepts": [
+   {
+    "concept": "Hermenêutica de Profundidade (enfoque tríplice)",
+    "definition": "Referencial teórico-metodológico de Thompson para interpretar formas simbólicas. É composto por três dimensões analíticas, a análise sócio-histórica, a análise formal ou discursiva e a interpretação/re-interpretação. Não são estágios sequenciais separados, mas dimensões de um mesmo processo interpretativo complexo.",
+    "quote": "Este artigo tem como objetivo discutir a Hermenêutica de Profundidade (HP) como um referencial teórico-metodológico para investigação de fenômenos sociais.",
+    "source_refs": [
+     "p.3",
+     "p.8",
+     "p.9"
+    ]
+   },
+   {
+    "concept": "Formas simbólicas",
+    "definition": "Construções significativas que demandam interpretação, abrangendo ações, falas, textos e imagens. Thompson as caracteriza por cinco aspectos: intencional, convencional, estrutural, referencial e contextual. No caso da EaD, os atos normativos são as formas simbólicas.",
+    "quote": "construções significativas, que demandam uma interpretação",
+    "source_refs": [
+     "p.9",
+     "p.10",
+     "p.17"
+    ]
+   },
+   {
+    "concept": "Interpretação da doxa (hermenêutica da vida cotidiana)",
+    "definition": "Etapa preliminar, fora do enfoque tríplice, de interpretação das opiniões e crenças dos sujeitos do mundo social. É vista como momento etnográfico (entrevistas, observação participante) e ponto de partida que precede a ruptura metodológica da HP.",
+    "quote": "uma etapa preliminar, na qual o hermeneuta realiza a interpretação das opiniões, crenças e entendimentos compartilhados e sustentados pelos sujeitos que compõem o mundo social",
+    "source_refs": [
+     "p.11"
+    ]
+   },
+   {
+    "concept": "Legitimidade e sancionamento (mudança institucional)",
+    "definition": "Na EaD, a legitimidade é a aceitação da modalidade a distância como meio de disseminação do ensino. O desvio é o comportamento que se afasta do padrão aceito. O sancionamento é o mecanismo formal, emitido por documentos normativos, que busca desestimular o desvio ou atribuir-lhe legitimidade.",
+    "quote": "A legitimidade se refere à aceitação da modalidade a distância como um meio para a disseminação do ensino no Brasil.",
+    "source_refs": [
+     "p.16"
+    ]
+   }
+  ],
+  "methodology": {
+   "study_type": "teórico-metodológico (ensaio), com ilustração empírica de caso documental",
+   "design": "Ensaio que discute as etapas da HP (interpretação da doxa e enfoque tríplice) e as ilustra com um caso aplicado à EaD superior no Brasil. O caso foi selecionado a partir de Slongo Garcia (2019) e Slongo Garcia et al. (2024). Fases: (1) interpretação da doxa, descrita como pré-etapa e não aprofundada no caso; (2) análise sócio-histórica, que contextualiza o desenvolvimento da EaD (correios, rádio, televisão, TICs; metas de escolarização e profissionalização do Estado; contexto político da década de 1990); (3) análise formal, com Ciclos de Codificação (Saldaña, 2015) e posterior Análise de Conteúdo (Bardin, 2011), com apoio do Atlas.ti (leitura flutuante, formação de famílias por tipo de documento, indexação de códigos pelo tema central de cada trecho e interpretação dos trechos extraídos); (4) interpretação dos achados por Análise Axiológica dos normativos (Nishiyama, 2013), na etapa de re-interpretação. O artigo não reporta N de documentos.",
+   "sample_type": "Atos normativos federais da EaD (leis, decretos, portarias, pareceres e instruções normativas), tratados como formas simbólicas. O texto não descreve critérios de seleção além da escolha do caso.",
+   "sample_size": null,
+   "sector": "Educação superior a distância (EaD) no Brasil",
+   "period": "Período de coleta não informado. O texto cita normativos de 1988 (Constituição Federal) a 2017 (Portaria nº 11) e situa a inserção de grupos empresariais na EaD entre 2010 e 2020.",
+   "methods": [
+    "Hermenêutica de Profundidade (enfoque tríplice de Thompson)",
+    "Análise sócio-histórica",
+    "Análise formal com Ciclos de Codificação (Saldaña)",
+    "Análise de Conteúdo (Bardin)",
+    "Software Atlas.ti",
+    "Re-interpretação por Análise Axiológica dos normativos (Nishiyama)"
+   ],
+   "analysis_note": "O caso foi originalmente conduzido por Slongo Garcia (2019) e Slongo Garcia et al. (2024) e é retomado aqui como ilustração. Os autores reconhecem como limite que a doxa no campo da EaD não foi aprofundada e propõem estudos futuros com etnografia, entrevistas ou observações. Sugerem também a Análise Crítica do Discurso na análise formal para mitigar internalismo e reducionismo.",
+   "source_refs": [
+    "p.3",
+    "p.15",
+    "p.16",
+    "p.17",
+    "p.23"
+   ]
+  },
+  "main_findings": [
+   {
+    "finding": "A ausência de políticas efetivas para a EaD resultou na formação de um oligopólio no ensino superior a distância, com poucas organizações competindo no mercado e crescente inserção de grupos empresariais entre 2010 e 2020.",
+    "type": "empirical",
+    "quote": "A ausência de políticas efetivas para a modalidade resultou na formação de um oligopólio no ensino superior EaD",
+    "source_refs": [
+     "p.17/L611-614"
+    ]
+   },
+   {
+    "finding": "A legislação estudada tem baixo poder regulador e atuou para legitimar a modalidade, que já era aceita socialmente, permitindo às organizações privadas livre atuação. O contexto político da década de 1990, de descentralização do poder público como provedor da educação, ajuda a explicar esses efeitos.",
+    "type": "empirical",
+    "quote": "Em suma, a legislação estudada demonstra baixo poder regulador e sua função foi legitimar a modalidade que já era aceita pela sociedade, possibilitando às organizações privadas a livre atuação.",
+    "source_refs": [
+     "p.21/L772-781"
+    ]
+   },
+   {
+    "finding": "Na análise formal, as formas simbólicas (atos normativos) revelaram o Estado como facilitador e as organizações privadas como operacionalizadoras da modalidade, em consonância com metas estatais de escolarização e profissionalização.",
+    "type": "empirical",
+    "quote": "reforçando o papel do Estado como facilitador e o papel das organizações privadas como operacionalizadoras da modalidade",
+    "source_refs": [
+     "p.21/L764-771"
+    ]
+   },
+   {
+    "finding": "Os normativos incentivam a qualidade sem obrigatoriedade ou controle. As métricas de avaliação concentram-se na estrutura física e têm reduzido poder de sancionar a continuidade institucional diante de baixa qualidade pedagógica. A Portaria nº 10/2009 dispensa a avaliação in loco com base em índices de avaliação (IGC e conceito institucional externo).",
+    "type": "empirical",
+    "quote": "O documento incentiva a qualidade, mas não constitui obrigatoriedade e controle",
+    "source_refs": [
+     "p.18/L675-676",
+     "p.19/L714-716",
+     "p.20/L719-721",
+     "p.20/L741-744"
+    ]
+   },
+   {
+    "finding": "O sancionamento normativo da EaD apenas reforçou a legitimidade da modalidade, que já contava com aceitação popular e crescimento acelerado.",
+    "type": "empirical",
+    "quote": "o sancionamento da EaD só reforçou a legitimidade da modalidade",
+    "source_refs": [
+     "p.21/L779-781"
+    ]
+   },
+   {
+    "finding": "As três dimensões do enfoque tríplice não devem ser tratadas como estágios separados de um método sequencial. São dimensões analíticas distintas de um mesmo processo interpretativo complexo, precedido pela interpretação da doxa como ponto de partida.",
+    "type": "model",
+    "quote": "não devem ser vistas como estágios separados de um método sequencial",
+    "source_refs": [
+     "p.8/L274-279",
+     "p.11/L373-374"
+    ]
+   },
+   {
+    "finding": "O uso da HP envolve dois riscos: o internalismo, que trata o texto como analisável em si mesmo, e o reducionismo, que considera apenas as condições sociais de produção. Os autores sugerem complementar a análise formal com a Análise Crítica do Discurso.",
+    "type": "proposition",
+    "quote": "Para mitigar as limitações do internalismo e do reducionismo sugerimos abordagens complementares",
+    "source_refs": [
+     "p.21/L789-791",
+     "p.22/L795-806"
+    ]
+   },
+   {
+    "finding": "Uma investigação coerente com a HP deve considerar a interpretação da doxa, para reduzir o senso comum. O hermeneuta integra o campo social, de modo que sua interpretação é uma re-interpretação.",
+    "type": "proposition",
+    "quote": "uma investigação coerente não pode seguir sem observar o que o autor denominou de interpretação da doxa",
+    "source_refs": [
+     "p.22/L807-817"
+    ]
+   }
+  ],
+  "contribution": {
+   "theoretical": "Demonstra a HP como caminho teórico-metodológico adequado para compreender contextos sociais complexos e a relevância dessa abordagem para investigar transformações institucionais e normativas. Enfatiza a contextualização sócio-histórica e o tensionamento interpretativo, que permite uma análise crítica dos achados. Os autores afirmam que o texto não é um manual, mas possibilita a análise crítica das etapas da HP, a identificação de formas simbólicas e a análise da ideologia nos fenômenos.",
+   "practical": "O artigo oferece um exemplo aplicado da HP à EaD superior no Brasil. O caso mostra como atos normativos atuaram na legitimação da modalidade e na formação de um oligopólio, com baixo poder regulador do Estado. O texto sugere, como agenda futura, estudar a doxa na EaD (democratização, mercantilização, financeirização, qualidade) e aplicar a HP a outros fenômenos sociais complexos. Não apresenta recomendações práticas diretas a gestores ou formuladores de política."
+  }
+ }
+}

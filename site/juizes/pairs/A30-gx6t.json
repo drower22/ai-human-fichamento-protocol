@@ -1,0 +1,742 @@
+{
+ "demo": false,
+ "article_id": "A30",
+ "round": 2,
+ "title": "Gerenciamento de Riscos em Born globals: o caso das Cervejarias Artesanais Brasileiras",
+ "authors": "Fabricio Stocker, Gustavo Abib",
+ "year": 2019,
+ "venue": "BBR. Brazilian Business Review 16(4)",
+ "A": {
+  "executive_summary": "O artigo analisa como ocorre o gerenciamento de riscos no processo de internacionalização de born globals brasileiras, tendo como campo as cervejarias artesanais. O problema parte da constatação de que, na literatura de negócios internacionais, o risco foi tratado de forma superficial, com foco em riscos políticos e cambiais, e de que poucos estudos abordam a gestão de riscos na internacionalização. Os autores também sustentam que born globals percebem e gerenciam riscos de modo distinto de outras empresas. A fundamentação articula a classificação de riscos de Cavusgil, Knight e Riesenberger (2010), com quatro tipos: comercial, monetário, país e intercultural. Articula também o conceito de percepção de risco de Sitkin e Weingart (1995), o Modelo de Uppsala, a abordagem de redes e o modelo de gestão de risco de Oviatt, Shrader e McDougall (2004). O método é qualitativo e exploratório, com estudo de casos múltiplos de sete cervejarias artesanais selecionadas por setor, ano de fundação, internacionalização desde a origem e premiações. Foram realizadas nove entrevistas semiestruturadas com fundadores e diretores, em 2016, além de pesquisa documental e observação não participante. A análise foi feita por análise de conteúdo (Bardin), com apoio do Atlas.ti. Os resultados indicam que o background internacional dos empreendedores reduz a percepção de risco. Riscos monetário e país foram vistos como os mais relevantes e incontroláveis, por serem externos à empresa. Já os riscos comerciais e interculturais foram considerados gerenciáveis e de menor influência. As empresas mitigam riscos com análise ambiental, pesquisa de mercado, planejamento, construção de cenários, escolha de parceiros, redes de negócios e participação em missões e festivais. Não foram identificadas ações formais e sistematizadas de gestão de risco. A principal contribuição é a proposição de um modelo integrativo de gestão de risco em born globals, que inclui redes de negócios, estratégias de entrada e velocidade de internacionalização.",
+  "research_question": "O artigo não formula uma questão de pesquisa explícita. O objetivo declarado é analisar como ocorre a gestão de riscos no processo de internacionalização de born globals brasileiras, com dois objetivos específicos: (a) descrever os fatores de risco percebidos na internacionalização pelos empreendedores das empresas estudadas; e (b) verificar as ações e estratégias de gestão de risco nesse processo.",
+  "theories": [
+   {
+    "name": "Modelo de Uppsala de internacionalização e Abordagem de Redes nos Negócios Internacionais",
+    "tradition": "Teorias comportamentais/processuais de internacionalização",
+    "role": "Fundamentam a discussão sobre incerteza, falta de conhecimento e experiência no mercado externo, distância psíquica e riscos da interculturalidade. Figueira-de-Lemos, Johanson e Vahlne (2011) relacionam a incerteza do modelo ao conceito de risco de March e Shapira (1987). O artigo contrasta esse processo gradual com o das born globals.",
+    "source_refs": [
+     "p.3/L121-125",
+     "p.3/L137-144"
+    ]
+   },
+   {
+    "name": "Teorias econômicas de internacionalização (Ciclo do Produto, Poder de Mercado, Internacionalização e Paradigma Eclético)",
+    "tradition": "Economia / negócios internacionais",
+    "role": "São citadas como teorias nas quais as decisões de internacionalização estão fortemente relacionadas a riscos e questões comerciais, monetárias e políticas dos países de destino.",
+    "source_refs": [
+     "p.3/L116-120"
+    ]
+   },
+   {
+    "name": "Modelo de gestão de risco na internacionalização de novos empreendimentos (Oviatt, Shrader e McDougall, 2004), baseado na gestão integrada de risco de Miller (1992)",
+    "tradition": "Empreendedorismo internacional / gestão de risco em negócios internacionais",
+    "role": "É a base do modelo integrativo proposto. Estabelece proposições sobre meio ambiente, condições da indústria, características pessoais dos empreendedores (traços psicológicos e redes) e processo de internacionalização. Distingue três grupos de risco: ambiental geral, de indústria/segmento e específico da empresa.",
+    "source_refs": [
+     "p.5/L229-244",
+     "p.12/L722-727"
+    ]
+   },
+   {
+    "name": "Modelo de pesquisa em born globals (Madsen e Servais, 1997)",
+    "tradition": "Born globals / empreendedorismo internacional",
+    "role": "Seus pilares de análise (histórico do empreendedor, competência organizacional, ambiente competitivo e de negócios e inovação) compõem o modelo integrativo proposto.",
+    "source_refs": [
+     "p.12/L722-731"
+    ]
+   }
+  ],
+  "theory_verdicts": [
+   {
+    "item_id": "T1",
+    "name": "Born globals / novos empreendimentos internacionais (INV)",
+    "verdict": "uses",
+    "source_refs": [
+     "p.2/L064",
+     "p.3/L126",
+     "p.12/L722",
+     "p.13/L746"
+    ],
+    "quote": "",
+    "note": "Born globals é o objeto central e estrutura o modelo integrativo."
+   },
+   {
+    "item_id": "T2",
+    "name": "Classificação dos riscos em negócios internacionais (comercial, monetário, país, intercultural)",
+    "verdict": "uses",
+    "source_refs": [
+     "p.3/L149",
+     "p.3/L156",
+     "p.10/L601",
+     "p.13/L738"
+    ],
+    "quote": "",
+    "note": "A classificação de Cavusgil et al. estrutura a codificação, a análise e o modelo."
+   },
+   {
+    "item_id": "T3",
+    "name": "Percepção de risco (Sitkin & Weingart)",
+    "verdict": "uses",
+    "source_refs": [
+     "p.4/L169",
+     "p.4/L170",
+     "p.9/L565",
+     "p.9/L573"
+    ],
+    "quote": "",
+    "note": "O conceito de percepção de risco de Sitkin & Weingart sustenta a análise do artigo."
+   },
+   {
+    "item_id": "T4",
+    "name": "Modelo de gestão de risco na internacionalização de novos empreendimentos (Oviatt, Shrader & McDougall)",
+    "verdict": "uses",
+    "source_refs": [
+     "p.5/L229",
+     "p.5/L234",
+     "p.12/L722"
+    ],
+    "quote": "",
+    "note": "O modelo de Oviatt et al. é a base do modelo integrativo proposto."
+   },
+   {
+    "item_id": "T5",
+    "name": "Modelo de Uppsala e incerteza na internacionalização",
+    "verdict": "discusses",
+    "source_refs": [
+     "p.3/L123",
+     "p.3/L137",
+     "p.3/L140"
+    ],
+    "quote": "",
+    "note": "Discute a incerteza e a falta de distinção entre risco e incerteza no Uppsala, mas contrasta com o argumento de born globals e não o estrutura."
+   },
+   {
+    "item_id": "T6",
+    "name": "Orientação internacional do empreendedor",
+    "verdict": "uses",
+    "source_refs": [
+     "p.4/L173",
+     "p.9/L561",
+     "p.9/L565"
+    ],
+    "quote": "",
+    "note": "A orientação internacional reduz a percepção de risco e é usada na análise dos achados."
+   },
+   {
+    "item_id": "T7",
+    "name": "Abordagem de redes nos negócios internacionais",
+    "verdict": "discusses",
+    "source_refs": [
+     "p.3/L123",
+     "p.12/L696",
+     "p.12/L699",
+     "p.13/L742"
+    ],
+    "quote": "",
+    "note": "Redes aparecem como mitigação de risco e item do modelo, mas a abordagem teórica de redes não estrutura o argumento."
+   },
+   {
+    "item_id": "T8",
+    "name": "Teorias econômicas de internacionalização (ciclo do produto, poder de mercado, internalização, paradigma eclético)",
+    "verdict": "discusses",
+    "source_refs": [
+     "p.3/L116",
+     "p.3/L119"
+    ],
+    "quote": "",
+    "note": "Cita as teorias econômicas e as relaciona aos riscos comerciais, monetários e políticos, só para contrastar com a ênfase intercultural."
+   },
+   {
+    "item_id": "T9",
+    "name": "Gestão estratégica de riscos (enterprise risk management)",
+    "verdict": "uses",
+    "source_refs": [
+     "p.4/L179",
+     "p.4/L183",
+     "p.11/L671"
+    ],
+    "quote": "",
+    "note": "O conceito de gestão estratégica de riscos de Frigo & Anderson define gerenciamento de risco no artigo."
+   },
+   {
+    "item_id": "T10",
+    "name": "Risco × incerteza (March & Shapira; Knight)",
+    "verdict": "discusses",
+    "source_refs": [
+     "p.3/L140",
+     "p.3/L142",
+     "p.3/L145"
+    ],
+    "quote": "",
+    "note": "Mobiliza as definições de risco e incerteza de March & Shapira e Sitkin & Weingart, mas apenas como apoio conceitual."
+   },
+   {
+    "item_id": "T11",
+    "name": "Metodologia de estudos de caso múltiplos e rigor qualitativo",
+    "verdict": "uses",
+    "source_refs": [
+     "p.5/L254",
+     "p.7/L423",
+     "p.8/L509",
+     "p.9/L558"
+    ],
+    "quote": "",
+    "note": "Estudo de caso múltiplo com protocolo, diário de campo, matriz de amarração e análise de conteúdo estrutura o método."
+   },
+   {
+    "item_id": "T12",
+    "name": "Capacidades dinâmicas na internacionalização acelerada",
+    "verdict": "does_not_use",
+    "source_refs": [],
+    "quote": "",
+    "note": "Aparece só em referências (Weerawardena et al.; Cavusgil & Knight) sem mobilização no texto."
+   },
+   {
+    "item_id": "T13",
+    "name": "Liability of foreignness",
+    "verdict": "does_not_use",
+    "source_refs": [],
+    "quote": "",
+    "note": ""
+   },
+   {
+    "item_id": "T14",
+    "name": "Teoria institucional / isomorfismo",
+    "verdict": "does_not_use",
+    "source_refs": [],
+    "quote": "",
+    "note": "Há menções a ambiente institucional, mas sem a lógica de isomorfismo."
+   },
+   {
+    "item_id": "T15",
+    "name": "Visão baseada em recursos (RBV)",
+    "verdict": "does_not_use",
+    "source_refs": [],
+    "quote": "",
+    "note": ""
+   }
+  ],
+  "key_concepts": [
+   {
+    "concept": "Born global",
+    "definition": "Empresa com visão global desde sua fundação e com produtos e serviços com potencial global, o que acelera o processo de internacionalização. A literatura citada supõe maior propensão a riscos devido à velocidade de internacionalização em curto período.",
+    "quote": "as empresas born globals são aquelas com visão global desde sua fundação e com produtos e serviços com potencial global para a aceleração do processo de internacionalização",
+    "source_refs": [
+     "p.3"
+    ]
+   },
+   {
+    "concept": "Percepção de risco",
+    "definition": "Avaliação do nível de risco inerente a uma situação, associada à sua incerteza e ao controle que os indivíduos têm sobre os resultados. Segundo Acedo e Jones (2007), relaciona-se à orientação internacional, ao conhecimento, à experiência, à escolaridade e ao domínio de línguas do indivíduo.",
+    "quote": "Tal conceito refere-se à avaliação do nível de risco inerente a uma situação, associado à sua incerteza e ao controle que os indivíduos têm sobre os possíveis resultados.",
+    "source_refs": [
+     "p.4"
+    ]
+   },
+   {
+    "concept": "Classificação dos riscos nos negócios internacionais (comercial, monetário, país e intercultural)",
+    "definition": "Tipologia de Cavusgil, Knight e Riesenberger (2010), adotada pelo estudo. O risco comercial abrange parceiros, intensidade competitiva e problemas operacionais e estratégicos. O monetário abrange ativos, tributação, preço, inflação e exposição monetária. O risco-país abrange questões governamentais, sociais e políticas. O intercultural abrange questões éticas, culturais e estilos decisórios e de gestão.",
+    "quote": "o processo de internacionalização está envolvido a quatro tipos principais de risco: risco comercial, risco monetário, risco-país e risco intercultural",
+    "source_refs": [
+     "p.3",
+     "p.4"
+    ]
+   },
+   {
+    "concept": "Gerenciamento de risco",
+    "definition": "Processo contínuo de identificar, avaliar e gerenciar riscos para proteger e criar valor, que deve estar interligado às estratégias e métodos de decisão da organização (Frigo e Anderson, 2011).",
+    "quote": "o gerenciamento de risco é um processo para identificar, avaliar e gerenciar riscos com o objetivo principal de proteger e criar valor para a empresa",
+    "source_refs": [
+     "p.4"
+    ]
+   }
+  ],
+  "methodology": {
+   "study_type": "empírico, qualitativo e exploratório",
+   "design": "Estudo de casos múltiplos (Eisenhardt, 1989), com caso-piloto (Caso 1) depois integrado à base de dados. O setor é a indústria de bebidas, mercado de cervejas artesanais. Os critérios de seleção foram: internacionalização até sete anos de fundação, design ou processo de internacionalização desde a fundação e premiações nacionais e internacionais. O design de pesquisa (Tabela 4) é aplicado, de campo, com corte transversal e aproximação longitudinal. Foram entrevistados fundadores e diretores, principais tomadores de decisão e responsáveis pela internacionalização. Foram realizadas nove entrevistas em sete cervejarias; a Tabela 1 também lista o gestor do projeto 'Polo Cervejeiro' do Sebrae RS, e o texto não esclarece como essa entrada se relaciona às sete cervejarias (layout da tabela confuso). O número de casos (7) é usado como sample_size.",
+   "sample_type": "Intencional, por critérios (ano de fundação, internacionalização desde a origem e premiações); sete cervejarias artesanais de relevância e proeminência nacional.",
+   "sample_size": 7,
+   "sector": "Indústria de bebidas – cervejarias artesanais (Brasil)",
+   "period": "Coleta de dados em 2016: entrevistas datadas de 15/07/2016 a 28/11/2016. O texto menciona seis meses de coleta, entre junho e novembro de 2016, e aproximação prévia ao campo.",
+   "methods": [
+    "Aproximação ao campo e seleção dos casos por observação em eventos do setor (Festival da Cerveja Brasileira e Concurso Brasileiro de Cervejas em Blumenau, Copa Sulamericana da Cerveja em Curitiba, visita técnica à indústria de malte da Cooperativa Agroindustrial Agrícola no Paraná), que também orientou a definição das questões das entrevistas",
+    "Definição dos critérios de seleção dos casos (setor, tipo de organização, ano de fundação/internacionalização, início das atividades internacionais, premiações)",
+    "Estudo de caso-piloto (Caso 1) para refinar o instrumento de coleta e identificar unidades de análise, depois integrado à base de dados",
+    "Pesquisa documental (documentos internos e dados secundários)",
+    "Nove entrevistas semiestruturadas com fundadores/diretores (50 a 65 min nas gravadas; duas, do caso-piloto, sem gravação, com anotações à mão)",
+    "Observação não participante em eventos do setor e nas empresas",
+    "Transcrição das entrevistas gravadas e transferência para o Atlas.ti",
+    "Codificação no Atlas.ti em unidade hermenêutica, com famílias de códigos (percepção do risco, riscos, gestão do risco) e códigos como empreendedor, organização, ambiente, risco comercial, intercultural, monetário e do país (Tabela 3)",
+    "Geração de relatórios do Atlas.ti a partir dos dados codificados e construção da análise dos resultados",
+    "Análise de conteúdo segundo Bardin (2006)",
+    "Procedimentos de validade e confiabilidade: protocolo do estudo, diários de campo, informantes-chave para revisão dos pontos da fase exploratória, revisão das entrevistas, base de dados e matriz de amarração teórica e metodológica (Telles, 2001)"
+   ],
+   "analysis_note": "A análise de conteúdo (Bardin, 2006) foi apoiada pelo Atlas.ti. O texto não detalha ciclos de codificação além das famílias de códigos da Tabela 3. A Tabela 4 lista validade de conteúdo, de constructo, interna e externa. A classificação de risco de Cavusgil et al. (2010) serviu de base para os códigos e foi adaptada com base na pesquisa (Figura 1).",
+   "source_refs": [
+    "p.5",
+    "p.6",
+    "p.7",
+    "p.8",
+    "p.9"
+   ]
+  },
+  "main_findings": [
+   {
+    "finding": "O background internacional dos empreendedores (formação, cursos e experiências no exterior, viagens e feiras) acentua a orientação internacional e reduz a percepção de que a atividade global é arriscada. Os fundadores têm perfil relativamente homogêneo, e por isso a identificação e a percepção dos riscos são semelhantes entre os casos.",
+    "type": "empirical",
+    "quote": "a orientação internacional para o negócio é acentuada, e com isso a percepção de que a atividade global será arriscada, torna-se reduzida.",
+    "source_refs": [
+     "p.9/L561-564",
+     "p.9/L568-572"
+    ]
+   },
+   {
+    "finding": "Os entrevistados consideram o risco monetário e o risco-país como de alto risco e externos à organização, portanto incontroláveis. A empresa pode identificá-los, monitorá-los e reagir, mas não gerenciá-los. Os riscos comerciais e culturais foram vistos como controláveis/gerenciáveis (fatores internos).",
+    "type": "empirical",
+    "quote": "os entrevistados afirmaram que o risco monetário e o risco-país são considerados como fatores de alto risco porque são variáveis externas à organização e, portanto, não são controláveis ou gerenciáveis.",
+    "source_refs": [
+     "p.9/L582-590",
+     "p.11"
+    ]
+   },
+   {
+    "finding": "A percepção de instabilidade política e econômica do Brasil (risco-país) norteou as estratégias de projeto e crescimento de várias empresas. Retraiu projetos de expansão e ações de internacionalização já programadas, deixando em segundo plano o crescimento das intenções e a melhoria de processos internos.",
+    "type": "empirical",
+    "quote": "a identificação e avaliação do risco país norteou as estratégias de projeto e crescimento de várias empresas.",
+    "source_refs": [
+     "p.11/L655-661"
+    ]
+   },
+   {
+    "finding": "As principais ações de mitigação são análise do ambiente, estudo do setor e pesquisa de mercado. Elas apoiam a identificação de riscos e o planejamento de outras ações: estruturação do portfólio internacional, fortalecimento de redes, escolha de parceiros e intermediários (por exemplo, uso de distribuidores para 'terceirizar' riscos). Também incluem a participação em missões e festivais internacionais, que fortalecem redes e permitem testar a aceitação de marcas. Em síntese, os autores citam também planejamento e construção de cenários.",
+    "type": "empirical",
+    "quote": "a análise do ambiente, estudo do setor e pesquisa de mercado foram os mais utilizados pela maioria das empresas.",
+    "source_refs": [
+     "p.12/L691-704",
+     "p.11/L673-680",
+     "p.14/L783-786"
+    ]
+   },
+   {
+    "finding": "Não foram identificadas ações sistematizadas e formais de gestão de risco. Os autores, apoiados em outros estudos, concluem que considerar as etapas de identificação, análise e classificação já indica um processo de gestão de riscos. Embora a gestão de PMEs seja frequentemente intuitiva e baseada na experiência, as atividades internacionais nas cervejarias são realizadas com planejamento.",
+    "type": "empirical",
+    "quote": "Embora não tenham sido identificadas ações sistematizadas e formais de gestão de risco das empresas, pode-se concluir que",
+    "source_refs": [
+     "p.12/L705-709",
+     "p.8/L520-526"
+    ]
+   },
+   {
+    "finding": "As born globals estudadas apresentam maior propensão ao risco e maior nível de planejamento do que outras pequenas empresas tradicionais. As atividades internacionais exigem maior preparação, mais recursos e mais tempo de planejamento.",
+    "type": "empirical",
+    "quote": "foi possível perceber uma maior propensão ao risco e ao nível de planejamento com relação a outras pequenas empresas tradicionais.",
+    "source_refs": [
+     "p.13/L755-762"
+    ]
+   },
+   {
+    "finding": "No contexto brasileiro, os fatores monetários (câmbio, legislação tributária, transações financeiras) e de risco-país (instabilidade política e econômica, intervenção governamental, burocracia, ambiente institucional) receberam maior ênfase. Os riscos comerciais e interculturais foram identificados, mas com menor influência nas estratégias e decisões. Os autores afirmam que, em born globals de países emergentes, os riscos monetário e país diferem dos de empresas de países desenvolvidos, citando estudos anteriores.",
+    "type": "empirical",
+    "quote": "maior ênfase é dada aos fatores de risco monetários, tais como flutuação cambial, legislação",
+    "source_refs": [
+     "p.13/L763-765",
+     "p.14/L766-779"
+    ]
+   },
+   {
+    "finding": "Os autores propõem um modelo integrativo de gestão de risco em born globals (Figura 2), apoiado em Oviatt, Shrader e McDougall (2004), Madsen e Servais (1997) e Cavusgil, Knight e Riesenberger (2010). Inclui os fatores de risco (comercial, intercultural, monetário e país) e três itens relevantes no processo: uso de redes de negócios, escolha de estratégias de internacionalização e velocidade da internacionalização.",
+    "type": "model",
+    "quote": "esta pesquisa pretende contribuir para apresentar um novo modelo integrativo de gestão de risco em born globals (Figura 2)",
+    "source_refs": [
+     "p.12/L722-732",
+     "p.13/L738-745"
+    ]
+   }
+  ],
+  "contribution": {
+   "theoretical": "Propõe um modelo integrativo para a análise do risco na internacionalização de novos empreendimentos born global, combinando o modelo de gestão de risco de Oviatt et al. (2004), o modelo de pesquisa de Madsen e Servais (1997) e a classificação de riscos de Cavusgil et al. (2010). O modelo destaca redes de negócios, estratégias de internacionalização e velocidade do processo. O estudo também identifica o background internacional dos gestores e o uso de redes como fatores que reduzem a percepção de risco e ampliam o comprometimento com a internacionalização. Descreve como os riscos são percebidos e classificados (monetário e país como externos e incontroláveis) e quais estratégias de mitigação são usadas. Aponta ainda diferenças nos fatores de risco de born globals de países emergentes e indica como agenda futura a investigação das redes globais, do grau de internacionalização e de outros setores além do de tecnologia.",
+   "practical": "O texto não traz uma seção explícita de implicações gerenciais. Declara, na introdução, que o tema pode produzir resultados úteis para aplicações gerenciais. Os achados descrevem práticas das cervejarias que podem servir de referência: análise ambiental e pesquisa de mercado, planejamento e construção de cenários, escolha de parceiros e distribuidores, fortalecimento de redes e participação em missões e festivais internacionais. O artigo cita ainda Jin, Jung e Jeong (2018) para afirmar que a gestão de riscos deve ser uma prática do empreendimento independentemente de tamanho, comportamento de risco e grau de internacionalização."
+  }
+ },
+ "B": {
+  "executive_summary": "O presente estudo busca analisar como acontece no processo de internacionalização de born globals brasileiras a gestão de risco. Para isso, foi realizada uma pesquisa de abordagem qualitativa, utilizando a estratégia de estudo de casos múltiplos. Para operacionalizar foram escolhidas sete cervejaria. Nesse contexto, a coleta de dados aconteceu por meio de três técnicas: pesquisa documental com documentos internos e dados secundários, 9 entrevistas semiestruturadas com fundadores e diretores, observação não participante em ventos do setor e nas empresas estudadas. Os dados foram analisados por meio da técnica análise de conteúdo. Os resultados evidenciaram que embora a intuição e experiencia dos gerentes sejam utilizadas na gestão, denota-se que as empresas, principalmente nas atividades internacionais realizam o planejamento, e os riscos observados são tratados. Além disso, a percepção de risco de abertura e os processos de internacionalização são baseadas na experencia do empreendedor e de outros fundadores. Assim como, devido as experiencias dos empreendedores, a percepção deles torna-se reduzida sobre a atividade global ser arriscada. Inclusive, foi destacado pelos empregadores que o risco monetário e o risco-país são considerados fatores de alto risco pois foge dos controles deles, por ser externo a organização.  Já os riscos culturais e comerciais são mais fáceis de serem controlados pelas organizações, já que são fatores internos. Ainda, o risco pais norteou a estratégia de algumas empresas. Também foi identificado que a maioria das empresas utiliza análise do ambiente, estudo do setor e pesquisa de mercado, ajudando na gestão de riscos e outras atividades. Esses acanhados, bem como os dados apresentados buscam contribuir ao apresentar um novo modelo integrativo de gestão de risco em born globals.",
+  "research_question": "Como acontece no processo de internacionalização de born globals brasileiras a gestão de risco?",
+  "theories": [],
+  "theory_verdicts": [
+   {
+    "item_id": "T1",
+    "name": "Born globals / novos empreendimentos internacionais (INV)",
+    "verdict": "uses",
+    "source_refs": [
+     "p.2 L059",
+     "L060",
+     "L061",
+     "L062",
+     "L063",
+     "L064",
+     "L065",
+     "L066",
+     "L067",
+     "L068",
+     "L069",
+     "p.12 L722",
+     "L723",
+     "p.13 L755",
+     "L756",
+     "L757"
+    ],
+    "quote": "A mudança ambiental no comércio internacional por conta da internacionalização dos mercados presença cada vez maior de empresas e profissionais com experiências internacionais e fortalecimento das redes de relacionamento pelo mundo tem impulsionado o surgimento de novos empreendimentos com atuação estrangeira e visão global desde o início as Born globals o que tem sido investigado por diversos autores como Knight e Cavusgil 2004 Oviatt e McDougall 2005 Weerawardena Mort Liesch e Knight 2007 Gabrielsson Kirpalani Dimitratos Solberg e Zucchella 2008 Dib Rocha e Silva 2010 Trudgen e Freeman 2014 Dimitratos Johnson Plakoyiannaki e Young 2016 Cahen Oliveira e Borini 2017 Dzikowski 2018 entre outros. Com base na análise dos dados e achados do trabalho esta pesquisa pretende contribuir para apresentar um novo modelo integrativo de gestão de risco em born globals. Com base no propósito de analisar o gerenciamento de risco no processo de internacionalização de empresas born globals do Brasil foi possível perceber uma maior propensão ao risco e ao nível de planejamento com relação a outras pequenas empresas tradicionais",
+    "note": ""
+   },
+   {
+    "item_id": "T2",
+    "name": "Classificação dos riscos em negócios internacionais (comercial, monetário, país, intercultural)",
+    "verdict": "uses",
+    "source_refs": [
+     "p.3 L149",
+     "L150",
+     "L151",
+     "L152",
+     "L153",
+     "L154",
+     "L155"
+    ],
+    "quote": "Para esta pesquisa é utilizada a classificação dos riscos nos negócios internacionais apresentada por Cavulsgil Knight e Riesenberger 2010 os quais afirmam que o processo de internacionalização está envolvido a quatro tipos principais de risco: risco comercial risco monetário risco país e risco intercultural. De acordo com os autores os riscos envolvidos nos negócios internacionais não são controláveis e inevitáveis no entanto por meio da sua percepção e avaliação os gestores podem direcionar ações para a mitigação dos seus efeitos.",
+    "note": ""
+   },
+   {
+    "item_id": "T3",
+    "name": "Percepção de risco (Sitkin & Weingart)",
+    "verdict": "uses",
+    "source_refs": [
+     "p.4 L169",
+     "L170",
+     "L171",
+     "L172"
+    ],
+    "quote": "A maioria dos estudos de risco utiliza o conceito de percepção de risco proposto por Sitkin e Weingart 1995 . Tal conceito refere se à avaliação do nível de risco inerente a uma situação associado à sua incerteza e ao controle que os indivíduos têm sobre os possíveis resultados.",
+    "note": ""
+   },
+   {
+    "item_id": "T4",
+    "name": "Modelo de gestão de risco na internacionalização de novos empreendimentos (Oviatt, Shrader & McDougall)",
+    "verdict": "uses",
+    "source_refs": [
+     "p.5 L214",
+     "L215",
+     "L216",
+     "L217",
+     "L218",
+     "L219",
+     "L220",
+     "L221",
+     "L222"
+    ],
+    "quote": "Oviatt Shrader e McDougall 2004 indicam que a gestão de risco é encontrada na literatura de internacionalização com a intenção de explorar como os riscos inerentes às operações estrangeiras são gerenciados por seus gestores em novos empreendimentos internacionais. Assim não é simples para gestores e empreendedores identificar e aceitar os riscos que podem estar expostos em atividades internacionais mas precisam atuar e gerenciá los para mitigar seu possível impacto no desempenho e nos resultados da empresa Oviatt Shrader & McDougall 2004 .",
+    "note": ""
+   },
+   {
+    "item_id": "T5",
+    "name": "Modelo de Uppsala e incerteza na internacionalização",
+    "verdict": "uses",
+    "source_refs": [
+     "p.3 L137",
+     "L138",
+     "L139",
+     "L140",
+     "L141",
+     "L142",
+     "L143",
+     "L144"
+    ],
+    "quote": "O modelo de internacionalização de Uppsala de Johanson e Vahlne ao tratar da incerteza refere se ao contingente da incerteza causada pela falta de conhecimento e experiência no mercado internacional ainda que sem distinção entre risco e incerteza. No entanto Figueira de Lemos Johanson e Vahlne 2011 reconhecem que a intenção da discussão de incerteza proposta pelo modelo está relacionada com o conceito de risco apresentado por March e Shapira 1987 sendo o risco a significância de resultados indesejáveis em função de fontes de incerteza derivadas de fatores externos ambiente ou internos própria organização .",
+    "note": ""
+   },
+   {
+    "item_id": "T6",
+    "name": "Orientação internacional do empreendedor",
+    "verdict": "uses",
+    "source_refs": [
+     "p.9 L565",
+     "L566",
+     "L567",
+     "L568"
+    ],
+    "quote": "Diferentes características dos empreendedores como orientação internacional experiência pessoal e profissional entre outros segundo autores como Acedo e Jones 2007 Liesch Welch e Buckley 2011 afetam a percepção de risco no momento da internacionalização",
+    "note": ""
+   },
+   {
+    "item_id": "T7",
+    "name": "Abordagem de redes nos negócios internacionais",
+    "verdict": "discusses",
+    "source_refs": [
+     "p.3 L121",
+     "L122",
+     "L123",
+     "L124",
+     "L125"
+    ],
+    "quote": "Portanto fica claro que há uma preocupação mais significativa com os riscos da interculturalidade relacionados às diferenças culturais e à distância psíquica evidenciada pelos estudos do Modelo de Uppsala Johanson & Vahlne 1977 e Abordagem de Redes nos Negócios Internacionais Andersson Johanson & Vahlne 1997 do que as teorias de abordagem econômica",
+    "note": ""
+   },
+   {
+    "item_id": "T8",
+    "name": "Teorias econômicas de internacionalização (ciclo do produto, poder de mercado, internalização, paradigma eclético)",
+    "verdict": "discusses",
+    "source_refs": [
+     "p.3 L116",
+     "L117",
+     "L118",
+     "L119",
+     "L120"
+    ],
+    "quote": "Em teorias econômicas de internacionalização como a Teoria do Ciclo do Produto Vernon 1966 a Teoria do Poder do Mercado Hymer 1976 a Teoria da Internacionalização Buckley & Casson 1976 e a Teoria do Paradigma Eclético Dunning 1979 as decisões de internacionalização estão fortemente relacionadas aos riscos e questões comerciais monetárias e políticas dos países onde a expansão internacional ocorrerá.",
+    "note": ""
+   },
+   {
+    "item_id": "T9",
+    "name": "Gestão estratégica de riscos (enterprise risk management)",
+    "verdict": "uses",
+    "source_refs": [
+     "p.5 L223",
+     "L224",
+     "L225",
+     "L226",
+     "L227",
+     "L228"
+    ],
+    "quote": ". Os riscos envolvidos nos negócios internacionais estão frequentemente relacionados ao fato de as empresas se aventurarem no desconhecido onde a falta de conhecimento do mercado pode muitas vezes resultar em desperdício de recursos tempo e investimentos Frigo & Anderson 2011 . Torna se evidente a importância de ações relacionadas à análise ambiental ao setor e às capacidades internas da empresa para uma melhor gestão de risco Grazzi & Moschella 2018 .",
+    "note": ""
+   },
+   {
+    "item_id": "T10",
+    "name": "Risco × incerteza (March & Shapira; Knight)",
+    "verdict": "discusses",
+    "source_refs": [
+     "p.3 L139",
+     "L140",
+     "L141",
+     "L142",
+     "L143",
+     "L144"
+    ],
+    "quote": "No entanto Figueira de Lemos Johanson e Vahlne 2011 reconhecem que a intenção da discussão de incerteza proposta pelo modelo está relacionada com o conceito de risco apresentado por March e Shapira 1987 sendo o risco a significância de resultados indesejáveis em função de fontes de incerteza derivadas de fatores externos ambiente ou internos própria organização .",
+    "note": ""
+   },
+   {
+    "item_id": "T11",
+    "name": "Metodologia de estudos de caso múltiplos e rigor qualitativo",
+    "verdict": "discusses",
+    "source_refs": [
+     "p.5 L254",
+     "L255",
+     "L256"
+    ],
+    "quote": "Para essa pesquisa qualitativa adotou se uma estratégia de pesquisa em estudos de casos múltiplos Eisenhardt 1989 .",
+    "note": ""
+   },
+   {
+    "item_id": "T12",
+    "name": "Capacidades dinâmicas na internacionalização acelerada",
+    "verdict": "does_not_use",
+    "source_refs": [],
+    "quote": "",
+    "note": ""
+   },
+   {
+    "item_id": "T13",
+    "name": "Liability of foreignness",
+    "verdict": "does_not_use",
+    "source_refs": [],
+    "quote": "",
+    "note": ""
+   },
+   {
+    "item_id": "T14",
+    "name": "Teoria institucional / isomorfismo",
+    "verdict": "does_not_use",
+    "source_refs": [],
+    "quote": "",
+    "note": ""
+   },
+   {
+    "item_id": "T15",
+    "name": "Visão baseada em recursos (RBV)",
+    "verdict": "does_not_use",
+    "source_refs": [],
+    "quote": "",
+    "note": ""
+   }
+  ],
+  "key_concepts": [
+   {
+    "concept": "Born globals",
+    "definition": "(p.3 L126 - L127- L128) Segundo Gabrielsson et al. (2008), as empresas born globals são aquelas com visão global desde sua fundação e com produtos e serviços com potencial global para a aceleração\ndo processo de internacionalização.",
+    "quote": "",
+    "source_refs": [
+     "p.3 L126",
+     "L127",
+     "L128"
+    ]
+   },
+   {
+    "concept": "Classificação dos riscos",
+    "definition": "(p.3 L149 - L150-  L151 -  L152 - L153 - L154 - L155)  Para esta pesquisa, é utilizada a classificação dos riscos nos negócios internacionais apresentada por Cavulsgil, Knight e Riesenberger (2010), os quais afirmam que o processo de internacionalização está envolvido a quatro tipos principais de risco: risco comercial, risco monetário, risco-país e risco intercultural. De acordo com os autores, os riscos envolvidos nos negócios internacionais não são controláveis e inevitáveis, no entanto, por meio da sua percepção e avaliação, os gestores podem direcionar ações para a mitigação dos seus efeitos.",
+    "quote": "",
+    "source_refs": [
+     "p.3 L149",
+     "L150",
+     "L151",
+     "L152",
+     "L153",
+     "L154",
+     "L155"
+    ]
+   },
+   {
+    "concept": "Risco comercial",
+    "definition": "(p.3 L156 - L157)  a fragilidade dos parceiros, a intensidade competitiva, problemas operacionais e estratégicos",
+    "quote": "",
+    "source_refs": [
+     "p.3 L156",
+     "L157"
+    ]
+   },
+   {
+    "concept": "Riscos monetários",
+    "definition": "(p.3 L158 - L159) são considerados questões sobre os ativos, tributação estrangeira, preço, inflação e exposição monetária",
+    "quote": "",
+    "source_refs": [
+     "p.3 L158",
+     "L159"
+    ]
+   },
+   {
+    "concept": "Risco-País",
+    "definition": "(p.3 L159 - p.4 L160) refere-se a questões governamentais, sociais e políticas",
+    "quote": "",
+    "source_refs": [
+     "p.3 L159",
+     "p.4 L160"
+    ]
+   },
+   {
+    "concept": "Risco Cultural",
+    "definition": "(p.4 L160 - L161) são as questões éticas, culturais e também sobre os estilos decisórios e de gestão das empresas presentes no país.",
+    "quote": "",
+    "source_refs": [
+     "p.4 L160",
+     "L161"
+    ]
+   },
+   {
+    "concept": "A percepção de risco",
+    "definition": "(p.4 L173- L174 -L175 - L176 - L177- L178) Está relacionada à orientação internacional do indivíduo, seu nível de conhecimento, experiência internacional pessoal e internacional, níveis de escolaridade e habilidade com línguas estrangeiras. E essa orientação internacional pode ser acentuada, seja com a participação de viagens, cursos, contratação de pessoal especializado, desenvolvimento de novas experiências, e poder com isso ter uma percepção de risco reduzida",
+    "quote": "",
+    "source_refs": [
+     "p.4 L173",
+     "L174",
+     "L175",
+     "L176",
+     "L177",
+     "L178"
+    ]
+   }
+  ],
+  "methodology": {
+   "study_type": "empírico",
+   "design": "abordagem qualitativa, estratégia de estudo de caso múltiplo",
+   "sample_type": "9 entrevistas com fundadores e diretores",
+   "sample_size": null,
+   "sector": "Indústria de Bebidas, cervejarias",
+   "period": "",
+   "methods": [
+    "pesquisa documental",
+    "entrevistas semiestruturadas",
+    "observação não participante"
+   ],
+   "analysis_note": "",
+   "source_refs": [
+    "p.5 L253",
+    "L254"
+   ]
+  },
+  "main_findings": [
+   {
+    "finding": "As cervejarias, principalmente nas atividades internacionais realizam o planejamento, e os riscos observados são tratados.",
+    "type": "empirical",
+    "quote": "Kubíčková Votoupalová e Toulová 2014 argumentam que em geral nas PME a falta de pessoal treinado tempo e recursos faz a avaliação de risco bem como o trabalho de gestão realizado de forma intuitiva e com base na experiência dos gestores. Embora a intuição e a experiência dos gerentes de negócios sejam de fato muito utilizadas na gestão de cervejarias pode se observar que nesses empreendimentos principalmente as atividades internacionais são realizadas com planejamento e os riscos percebidos e identificados ao longo do processo são tratados.",
+    "source_refs": [
+     "p.8 L520",
+     "L521",
+     "L522",
+     "L523",
+     "L524",
+     "L525",
+     "L526"
+    ]
+   },
+   {
+    "finding": "A percepção de risco de abertura e de internacionalização são sustentados pela experencia do empreendedor e de outros fundadores",
+    "type": "empirical",
+    "quote": "A percepção do risco de abertura do negócio e os processos de internacionalização da empresa conforme observado no discurso dos entrevistados são sustentados pela experiência do empreendedor e de outros parceiros fundadores.",
+    "source_refs": [
+     "p.8 L527",
+     "L528",
+     "L529"
+    ]
+   },
+   {
+    "finding": "Devido aa experiencias dos empreendedores, a percepção deles torna-se reduzida sobre a atividade global ser arriscada.",
+    "type": "empirical",
+    "quote": "com experiência internacional tendo realizado cursos e qualificações fora do país de origem participaram de viagens e feiras em diferentes países a orientação internacional para o negócio é acentuada e com isso a percepção de que a atividade global será arriscada torna se reduzida.",
+    "source_refs": [
+     "p.9 L561",
+     "L562",
+     "L563",
+     "L564"
+    ]
+   },
+   {
+    "finding": "Os empregadores destacaram que o risco monetário e o risco-país são considerados fatores de alto risco pois foge dos controles deles, por ser externo a organização.",
+    "type": "empirical",
+    "quote": "Outro fator de análise emergiu após as entrevistas sobre a classificação dos riscos segundo o modelo utilizado e adaptado Figura 1 e também na medida em que os entrevistados avaliaram o nível de risco entre os diversos fatores apresentados. Em vários momentos os entrevistados afirmaram que o risco monetário e o risco país são considerados como fatores de alto risco porque são variáveis externas à organização e portanto não são controláveis ou gerenciáveis.",
+    "source_refs": [
+     "p.9 L580",
+     "L581",
+     "L582",
+     "L583",
+     "L584",
+     "L585"
+    ]
+   },
+   {
+    "finding": "Os riscos culturais e comerciais são mais fáceis de serem controlados pelas organizações, já que são fatores internos.",
+    "type": "empirical",
+    "quote": "Na percepção dos entrevistados fatores de risco comerciais e culturais podem ser controlados / gerenciados pela organização portanto esses fatores pertencem a um agrupamento mais extenso de “Fatores internos”.",
+    "source_refs": [
+     "p.9 L586",
+     "L587",
+     "L588"
+    ]
+   },
+   {
+    "finding": "A maioria das empresas utiliza análise do ambiente, estudo do setor e pesquisa de mercado, ajudando na gestão de riscos e outras atividades.",
+    "type": "empirical",
+    "quote": "P.12 Nesse sentido as ações centrais e estratégias de mitigação de risco desenvolvidas pelas empresas estudadas são: a análise do ambiente estudo do setor e pesquisa de mercado foram os mais utilizados pela maioria das empresas. Essas atividades de análise e pesquisa auxiliam os gestores corporativos na identificação de riscos e no planejamento de outras ações de gestão como a estruturação do portfólio de produtos internacionais a necessidade de fortalecimento das redes sociais as redes e a estratégia de escolha de parceiros e intermediários especialmente em operações internacionais.",
+    "source_refs": [
+     "L691",
+     "L692",
+     "L693",
+     "L694",
+     "L695",
+     "L696",
+     "L697"
+    ]
+   }
+  ],
+  "contribution": {
+   "theoretical": "Em relação as contribuições, está relacionada as experiências e conexões dos empreendedores. Devido a isso, há uma percepção de menor risco, permitindo um maior envolvimento com o processo de internacionalização. Alem dessa contribuição, denota-se que os fatores de risco em born globals são diferentes dos riscos das empresas tradicionais, uma vez que há diferenças de analise interna e externa.\n\nOutra contribuição apresentada esta relacionada ao modelo integrativo apresentado, a qual apresenta a avaliação dos três itens: uso de redes de negócios, a escolha de estratégias de internacionalização e a velocidade do processo de internacionalização. Esses itens agrupados com outros fatores apresentaram impacto tanto no processo de internacionalização quanto em como a gestão de riscos é realizada nos novos empreendimentos internacionais.",
+   "practical": "Não encontrei"
+  }
+ }
+}

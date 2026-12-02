@@ -1,0 +1,534 @@
+{
+ "demo": false,
+ "article_id": "A28",
+ "round": 2,
+ "title": "Talking About Routines: The Role of Reflective Talk in Routine Change",
+ "authors": "Katharina Dittrich, Stéphane Guérard, David Seidl",
+ "year": 2016,
+ "venue": "Organization Science 27(3), 678-697",
+ "A": {
+  "executive_summary": "As conversas são as bases fundamentais das organizações no contexto que podem gerar mudanças no processo da organização, são a base das decisões diárias e que moldam as estratégias da mesma. É necessário entender que principalmente na gestão da organização é por via oral em que os principais debates ocorrem na organização. Muito desses diálogos geram as estratégias baseadas em práticas, pois muito desses diálogos formulam novas estratégias ou podem alterar as já existentes. O estudo visa compreender de qual maneira diálogos reflexivos alteram a rotina organizacional, e como eles afetam as estratégias da organização de maneira direta ou indireta.",
+  "research_question": "Como as conversas reflexivas afetam as estratégias organizacionais?",
+  "theories": [],
+  "theory_verdicts": [
+   {
+    "item_id": "T1",
+    "name": "Rotinas na visão prática (ostensivo × performativo)",
+    "verdict": "does_not_use",
+    "source_refs": [],
+    "quote": "",
+    "note": ""
+   },
+   {
+    "item_id": "T2",
+    "name": "Talk como ação e reflexão coletiva",
+    "verdict": "uses",
+    "source_refs": [],
+    "quote": "in this paper we examine the role of reflective talk in how routines change. We argue that talk enables routine participants _to collectively reflect on the routine and work out new ways of enacting it.",
+    "note": ""
+   },
+   {
+    "item_id": "T3",
+    "name": "Modelo evolucionário de mudança endógena de rotinas (variação e retenção seletiva)",
+    "verdict": "does_not_use",
+    "source_refs": [],
+    "quote": "",
+    "note": ""
+   },
+   {
+    "item_id": "T4",
+    "name": "O 'paradoxo do mundo (n)unca mutável' — consistência e mudança",
+    "verdict": "discusses",
+    "source_refs": [],
+    "quote": "The performative and ostensive aspects represent the two sides of the \"paradox of the n ever changing world_ Cohen 2007 p. 781",
+    "note": ""
+   },
+   {
+    "item_id": "T5",
+    "name": "Reflexão grupal e aprendizagem em equipe na mudança de rotinas",
+    "verdict": "discusses",
+    "source_refs": [],
+    "quote": "manufacturing company. Edmondson and her colleagues 2001 p. 705",
+    "note": ""
+   },
+   {
+    "item_id": "T6",
+    "name": "Sensemaking coletivo",
+    "verdict": "discusses",
+    "source_refs": [],
+    "quote": "it has been shown to enable collective sensemaking collective learning and more generally collective reflection Garud et al. 2011 Rerup 2009 Weick et al. 2005 .",
+    "note": ""
+   },
+   {
+    "item_id": "T7",
+    "name": "Effortful accomplishment e reflexividade nas rotinas",
+    "verdict": "does_not_use",
+    "source_refs": [],
+    "quote": "",
+    "note": ""
+   },
+   {
+    "item_id": "T8",
+    "name": "Espaços institucionalizados de reflexão (episódios estratégicos, debriefings)",
+    "verdict": "discusses",
+    "source_refs": [],
+    "quote": "It has also been observed that routine participants often talk about the routine's pattern which allows them to collectively work out new ways of performing the routine. For example Edmondson et al.",
+    "note": ""
+   },
+   {
+    "item_id": "T9",
+    "name": "Rotinas como memória procedimental e SOPs",
+    "verdict": "does_not_use",
+    "source_refs": [],
+    "quote": "",
+    "note": ""
+   },
+   {
+    "item_id": "T10",
+    "name": "Gêneros de comunicação organizacional",
+    "verdict": "does_not_use",
+    "source_refs": [],
+    "quote": "",
+    "note": ""
+   },
+   {
+    "item_id": "T11",
+    "name": "Poder e política na reflexão coletiva",
+    "verdict": "does_not_use",
+    "source_refs": [],
+    "quote": "",
+    "note": ""
+   },
+   {
+    "item_id": "T12",
+    "name": "Análise crítica do discurso / aspectos linguísticos",
+    "verdict": "does_not_use",
+    "source_refs": [],
+    "quote": "",
+    "note": ""
+   },
+   {
+    "item_id": "T13",
+    "name": "Isomorfismo institucional",
+    "verdict": "does_not_use",
+    "source_refs": [],
+    "quote": "",
+    "note": ""
+   },
+   {
+    "item_id": "T14",
+    "name": "Teoria ator-rede",
+    "verdict": "does_not_use",
+    "source_refs": [],
+    "quote": "",
+    "note": ""
+   },
+   {
+    "item_id": "T15",
+    "name": "Visão baseada em recursos (RBV)",
+    "verdict": "does_not_use",
+    "source_refs": [],
+    "quote": "",
+    "note": ""
+   }
+  ],
+  "key_concepts": [
+   {
+    "concept": "Dialogo corporativo",
+    "definition": "É a base contextual do artigo, sobre como os diálogos são fundamentais para a organização.",
+    "quote": "",
+    "source_refs": []
+   }
+  ],
+  "methodology": {
+   "study_type": "empírico",
+   "design": "Estudo de caso único exploratório e análise documental",
+   "sample_type": "Profissionais de empresa",
+   "sample_size": null,
+   "sector": "Farmaceutica",
+   "period": "Não localizei o período abrangido dos documentos",
+   "methods": [
+    "entrevistas semiestruturadas",
+    "análise documental"
+   ],
+   "analysis_note": "",
+   "source_refs": []
+  },
+  "main_findings": [
+   {
+    "finding": "As conversas reflexivas afetam a rotina organização e resolver os problemas organizacionais de maneira mais breve.",
+    "type": "empirical",
+    "quote": "How reflective talk facilitates routine change: In this instance reflective talk facilitates the flexible adaptation of the specific performance by enabling the participants to solve the problem of having to send an unusual number of shipments to the United States by taking advantage of John's travel. Jointly reflecting on the situated actions the performative aspect allows John Chris and Susan to develop an elaborate idea of how John can take the 30 individual shipments with him. By introducing other relevant aspects of the performance e.g. the free samples need to be put into a box the participants recreate the established pattern to the greatest extent possible. They also recognize the idiosyncratic nature of this variation as Chris's offer to pay for the admission fee to Disney World for John and his partner shows.",
+    "source_refs": []
+   }
+  ],
+  "contribution": {
+   "theoretical": "O impacto das conversas na orgnaização não podem ser ignorados.",
+   "practical": "A compreensão de como essas conversas podem impactar as rotinas organizacionais de maneira positiva ou negativa"
+  }
+ },
+ "B": {
+  "executive_summary": "O artigo investiga o papel da fala reflexiva na mudança de rotinas organizacionais. Parte da constatação de que a literatura indica a importância da fala para a mudança de rotinas, mas não especifica os processos ou mecanismos pelos quais ela atua. Os autores adotam a perspectiva baseada em prática sobre rotinas, que as concebe como a interação recursiva entre o aspecto performativo (ações específicas) e o aspecto ostensivo (padrão abstrato). Também recorrem ao modelo evolutivo de variação e retenção seletiva e a estudos de prática de inspiração heideggeriana sobre a fala. O método é um estudo etnográfico de um ano na CellCo, uma start-up farmacêutica com 18 funcionários, centrado na rotina de expedição. A coleta incluiu observação de 2 a 3 dias por semana, gravações de áudio (150 horas), 30 entrevistas semiestruturadas e cerca de 8.000 documentos. A análise ocorreu em cinco etapas iterativas, com codificação descritiva e focada e uso de vinhetas. Os achados mostram que a fala viabiliza a reflexão coletiva por três vias: nomear e situar a questão, imaginar e explorar alternativas, e avaliar e questionar sugestões. Há duas formas complementares de fala reflexiva. Uma foca ações situadas (performativo) e é típica da adaptação de uma performance específica. A outra foca o padrão da rotina (ostensivo), e as mudanças de padrão combinam as duas formas, com alternância frequente entre elas. O desdobramento progressivo da conversa abre oportunidades de mudança, e discussões muito prolongadas em nível abstrato podem impedir a promulgação das mudanças. A fala também pode reconfirmar o padrão e impedir variações. A contribuição teórica é triplice: avança a compreensão da reflexão coletiva em rotinas, estende o modelo evolutivo ao mostrar a fala como fonte de variação e mecanismo de seleção, e mostra como a reflexão coletiva equilibra consistência e mudança. Para a prática, sugere reconhecer a fala reflexiva como parte integral da execução de rotinas e prover espaços para ela.",
+  "research_question": "O artigo não formula uma questão de pesquisa explícita em formato interrogativo. O objetivo declarado é examinar como a fala reflexiva contribui para a mudança de rotinas (\"the present study examines how reflective talk contributes to routine change\"). Os autores também afirmam que o estudo foi motivado pelo desejo de entender o papel da fala reflexiva na promulgação da mudança de rotinas.",
+  "theories": [
+   {
+    "name": "Perspectiva baseada em prática sobre rotinas organizacionais (aspectos performativo e ostensivo)",
+    "tradition": "Dinâmica de rotinas / teoria da prática (Feldman e Pentland)",
+    "role": "Lente teórica central. Concebe rotinas como interação recursiva entre o aspecto performativo e o ostensivo, e permite captar a fala reflexiva como um tipo particular de ação nas rotinas.",
+    "source_refs": [
+     "p.2/L71-86",
+     "p.3/L186-217"
+    ]
+   },
+   {
+    "name": "Modelo evolutivo de mudança endógena de rotinas (variação e retenção seletiva)",
+    "tradition": "Teoria evolutiva de rotinas (Nelson e Winter; Feldman e Pentland)",
+    "role": "Modelo que o artigo estende. Mostra que a fala reflexiva contribui tanto para a variação das performances quanto para a retenção seletiva de variações no padrão abstrato da rotina.",
+    "source_refs": [
+     "p.3/L151-156",
+     "p.3/L218-232",
+     "p.15/L1548-1562",
+     "p.16/L1564-1587"
+    ]
+   },
+   {
+    "name": "Teoria da prática de inspiração heideggeriana sobre a fala e a reflexividade",
+    "tradition": "Estudos baseados em prática (Dreyfus, Tsoukas)",
+    "role": "Literatura consultada na segunda etapa da análise para conceituar a fala como tipo específico de ação e como expressão da reflexividade dos atores. Informou a identificação dos três aspectos da fala que sustentam a reflexão coletiva.",
+    "source_refs": [
+     "p.3/L122-125",
+     "p.5/L432-441"
+    ]
+   }
+  ],
+  "theory_verdicts": [
+   {
+    "item_id": "T1",
+    "name": "Rotinas na visão prática (ostensivo × performativo)",
+    "verdict": "uses",
+    "source_refs": [
+     "p.2/L081",
+     "p.3/L199",
+     "p.15/L1490"
+    ],
+    "quote": "",
+    "note": "A distinção performativo/ostensivo estrutura toda a análise e as duas formas de talk reflexivo."
+   },
+   {
+    "item_id": "T2",
+    "name": "Talk como ação e reflexão coletiva",
+    "verdict": "uses",
+    "source_refs": [
+     "p.2/L071",
+     "p.5/L387",
+     "p.5/L438",
+     "p.5/L445"
+    ],
+    "quote": "",
+    "note": "O talk como ação específica que promulga reflexão coletiva é o foco do artigo, com base na perspectiva prática heideggeriana."
+   },
+   {
+    "item_id": "T3",
+    "name": "Modelo evolucionário de mudança endógena de rotinas (variação e retenção seletiva)",
+    "verdict": "uses",
+    "source_refs": [
+     "p.3/L151",
+     "p.3/L225",
+     "p.15/L1549",
+     "p.16/L1566"
+    ],
+    "quote": "",
+    "note": "O artigo estende explicitamente o modelo evolucionário de variação e retenção seletiva, e isso é uma de suas três contribuições."
+   },
+   {
+    "item_id": "T4",
+    "name": "O 'paradoxo do mundo (n)unca mutável' — consistência e mudança",
+    "verdict": "uses",
+    "source_refs": [
+     "p.3/L157",
+     "p.3/L204",
+     "p.16/L1625",
+     "p.17/L1685"
+    ],
+    "quote": "",
+    "note": "O equilíbrio entre consistência e mudança é a terceira contribuição, discutida com pattern-in-variety e family resemblance."
+   },
+   {
+    "item_id": "T5",
+    "name": "Reflexão grupal e aprendizagem em equipe na mudança de rotinas",
+    "verdict": "uses",
+    "source_refs": [
+     "p.4/L248",
+     "p.15/L1477",
+     "p.15/L1530"
+    ],
+    "quote": "",
+    "note": "A reflexão coletiva em nível de grupo, com debriefings e conversas, é central ao argumento."
+   },
+   {
+    "item_id": "T6",
+    "name": "Sensemaking coletivo",
+    "verdict": "discusses",
+    "source_refs": [
+     "p.2/L54",
+     "p.2/L64"
+    ],
+    "quote": "",
+    "note": "O sensemaking aparece só na introdução, como função do talk (Weick), e não estrutura a análise. É borderline, mas há mobilização substantiva do conceito de colapso do sensemaking."
+   },
+   {
+    "item_id": "T7",
+    "name": "Effortful accomplishment e reflexividade nas rotinas",
+    "verdict": "uses",
+    "source_refs": [
+     "p.3/L191",
+     "p.9/L817",
+     "p.17/L1685"
+    ],
+    "quote": "",
+    "note": "Effortful accomplishment é usado para interpretar a vignette, e a family resemblance é mobilizada na discussão."
+   },
+   {
+    "item_id": "T8",
+    "name": "Espaços institucionalizados de reflexão (episódios estratégicos, debriefings)",
+    "verdict": "discusses",
+    "source_refs": [
+     "p.15/L1530",
+     "p.15/L1535"
+    ],
+    "quote": "",
+    "note": "Debriefings e episódios estratégicos são discutidos como espaços institucionalizados de reflexão, que o estudo corrobora e estende."
+   },
+   {
+    "item_id": "T9",
+    "name": "Rotinas como memória procedimental e SOPs",
+    "verdict": "discusses",
+    "source_refs": [
+     "p.3/L177",
+     "p.3/L181",
+     "p.4/L313"
+    ],
+    "quote": "",
+    "note": "A visão clássica das rotinas como comportamento automático é apresentada para contraste, com o argumento de que ela foi desafiada pela visão prática."
+   },
+   {
+    "item_id": "T10",
+    "name": "Gêneros de comunicação organizacional",
+    "verdict": "discusses",
+    "source_refs": [
+     "p.17/L1736",
+     "p.17/L1739"
+    ],
+    "quote": "",
+    "note": "Gêneros de comunicação (documentos, e-mails, síncrono/assíncrono) aparecem como direção futura de pesquisa, com um breve contraste. Pode ser tratado como menção de passagem, mas há mobilização do contraste."
+   },
+   {
+    "item_id": "T11",
+    "name": "Poder e política na reflexão coletiva",
+    "verdict": "discusses",
+    "source_refs": [
+     "p.17/L1751",
+     "p.17/L1759",
+     "p.17/L1765"
+    ],
+    "quote": "",
+    "note": "Poder e política são discutidos como limitação, com expectativas sobre quem participa e quem é ouvido. Não estruturam o argumento."
+   },
+   {
+    "item_id": "T12",
+    "name": "Análise crítica do discurso / aspectos linguísticos",
+    "verdict": "does_not_use",
+    "source_refs": [],
+    "quote": "",
+    "note": "Aspectos linguísticos aparecem só como menção em pesquisa futura (retórica, persuasão), sem uso de análise crítica do discurso."
+   },
+   {
+    "item_id": "T13",
+    "name": "Isomorfismo institucional",
+    "verdict": "does_not_use",
+    "source_refs": [],
+    "quote": "",
+    "note": ""
+   },
+   {
+    "item_id": "T14",
+    "name": "Teoria ator-rede",
+    "verdict": "does_not_use",
+    "source_refs": [],
+    "quote": "",
+    "note": ""
+   },
+   {
+    "item_id": "T15",
+    "name": "Visão baseada em recursos (RBV)",
+    "verdict": "does_not_use",
+    "source_refs": [],
+    "quote": "",
+    "note": ""
+   }
+  ],
+  "key_concepts": [
+   {
+    "concept": "Fala reflexiva e reflexão coletiva",
+    "definition": "Fala em que os atores se engajam como forma de reflexão coletiva sobre a rotina, para definir novas maneiras de executá-la. Apoia-se em três aspectos: nomear e situar a questão, imaginar e explorar alternativas, e avaliar e questionar as sugestões.",
+    "quote": "We argue that talk enables routine participants to collectively reﬂect on the routine and work out new ways of enacting it.",
+    "source_refs": [
+     "p.2/L039-040"
+    ]
+   },
+   {
+    "concept": "Aspectos performativo e ostensivo das rotinas",
+    "definition": "O aspecto performativo são as ações específicas pelas quais a rotina é executada. O aspecto ostensivo é o padrão abstrato e generalizado que os atores discernem entre as performances. A interação entre os dois sustenta a estabilidade e a mudança.",
+    "quote": "the interplay between a performative aspect—the speciﬁc actions through which the routine is performed—and an ostensive aspect—the abstract, generalized pattern that actors discern across performances",
+    "source_refs": [
+     "p.3/L198-203"
+    ]
+   },
+   {
+    "concept": "Duas formas de fala reflexiva",
+    "definition": "A primeira forma foca em imaginar e avaliar ações situadas alternativas (aspecto performativo) contra o pano de fundo do padrão estabelecido. A segunda foca em imaginar e avaliar padrões alternativos da rotina (aspecto ostensivo) contra o pano de fundo de performances concretas ou imaginadas. Associam-se, respectivamente, à adaptação flexível de uma performance e à mudança do padrão.",
+    "quote": "the ﬁrst form focuses on envisaging and evaluating alternative situated actions—i.e., the performative aspect—against the background of the established ostensive aspect",
+    "source_refs": [
+     "p.3/L131-135"
+    ]
+   },
+   {
+    "concept": "Paradoxo do mundo (n)ever-changing: consistência e mudança",
+    "definition": "Tensão em que cada performance da rotina é diferente, mas os participantes percebem um \"padrão na variedade\" e as reconhecem como a mesma rotina. Os autores mostram como a fala reflexiva ajuda a equilibrar as pressões por consistência e por mudança.",
+    "quote": "Our study also speaks to the “paradox of the (n)ever-changing world”",
+    "source_refs": [
+     "p.3",
+     "p.16"
+    ]
+   }
+  ],
+  "methodology": {
+   "study_type": "empírico (qualitativo)",
+   "design": "Estudo etnográfico longitudinal de caso único, com duração de um ano, na CellCo (pseudônimo), uma start-up farmacêutica spin-off universitária criada dois anos antes e com 18 funcionários. O foco recaiu sobre a rotina de expedição (envio de placas e de tecidos celulares), com mais de 100 performances observadas em 12 meses. O interesse inicial era em como as rotinas se desenvolvem; o foco na fala emergiu durante o trabalho de campo. Não há N amostral claro de participantes do estudo, por isso sample_size é null.",
+   "sample_type": "Caso único, selecionado como cenário atrativo para estudar a mudança de rotinas. Seis rotinas foram acompanhadas mais de perto (montagem de placas, produção padronizada de tecidos celulares, armazenagem, expedição, gestão da qualidade e gestão de projetos). A análise aprofundou a rotina de expedição.",
+   "sample_size": null,
+   "sector": "Indústria farmacêutica (start-up de tecidos celulares e placas plásticas para cultivo)",
+   "period": "Um ano (12 meses) de trabalho de campo",
+   "methods": [
+    "Observação etnográfica: a primeira autora esteve 2 a 3 dias inteiros por semana no campo durante um ano, sem participar das atividades de trabalho",
+    "Notas de campo detalhadas, estendidas e completadas em até 24 horas",
+    "Gravação em áudio de reuniões regulares e não agendadas e de falas durante a execução das rotinas (fala \"naturalmente ocorrente\"), adotada ao longo da coleta",
+    "30 entrevistas semiestruturadas com membros-chave (30 min a 2,5 h) e discussões informais",
+    "Coleta de documentos e dados de arquivo (cerca de 8.000 documentos internos)",
+    "Corpus total: cerca de 1.000 páginas de notas de campo e 3.000 páginas de transcrições (150 horas de áudio)",
+    "Análise iterativa em cinco etapas: (1) linha do tempo de eventos-chave para cada uma das seis rotinas e escolha da expedição; (2) códigos descritivos sobre as formas de falar a respeito da rotina e ampliação da literatura para estudos de prática, o que levou ao foco na fala reflexiva; (3) identificação das ocorrências de fala ligadas a executar a expedição de modo diferente ou mudá-la, com codificação focada em três categorias (nomear e situar; imaginar e explorar; avaliar e questionar); (4) comparação das ocorrências de fala reflexiva e distinção de duas formas, conforme as alternativas fossem ações situadas ou sequências descontextualizadas de ações; (5) análise de como as duas formas se relacionam aos tipos de mudança (adaptação flexível versus mudança de padrão), com análise de sequências de fala e vinhetas detalhadas sobre as alternâncias entre as formas"
+   ],
+   "analysis_note": "Abordagem iterativa que circula entre o material empírico, as interpretações emergentes e a literatura. Os resultados são ilustrados por duas vinhetas principais, e o apêndice traz um exemplo adicional para cada forma de mudança. Os autores reconhecem como limitação o cenário único e pequeno, com cultura empreendedora e comunicação oral frequente, e a pouca presença de disputas de poder.",
+   "source_refs": [
+    "p.4/L306-342",
+    "p.5/L358-446",
+    "p.5/L447-456",
+    "p.7/L560-627",
+    "p.7/L630-633",
+    "p.17/L1724-1773"
+   ]
+  },
+  "main_findings": [
+   {
+    "finding": "A fala viabiliza a reflexão coletiva por três vias interligadas: nomear e situar um problema ou oportunidade, imaginar e explorar alternativas, e avaliar e questionar as sugestões. Na prática, os três aspectos aparecem entrelaçados ao longo da conversa.",
+    "type": "empirical",
+    "quote": "we identiﬁed three aspects through which talk enables collective reﬂection: situating and naming a problem or an opportunity, envisaging",
+    "source_refs": [
+     "p.14/L1439-1441"
+    ]
+   },
+   {
+    "finding": "A fala dá origem a duas formas distintas, porém complementares, de reflexão coletiva. Uma foca variações nas ações situadas de uma performance específica (aspecto performativo). A outra foca variações no padrão da rotina (aspecto ostensivo).",
+    "type": "empirical",
+    "quote": "talk gives rise to two distinct but complementary forms of collective reﬂection",
+    "source_refs": [
+     "p.15/L1445-1447"
+    ]
+   },
+   {
+    "finding": "Ao adaptar uma performance específica, os participantes recorrem sobretudo à primeira forma de fala reflexiva. Ao introduzir e promulgar mudanças no padrão da rotina, tendem a combinar as duas formas e a alternar entre elas.",
+    "type": "empirical",
+    "quote": "routine participants frequently engage in the ﬁrst form of reﬂective talk when adapting a speciﬁc performance but tend to combine and shift between the two forms of reﬂective talk when introducing and enacting changes",
+    "source_refs": [
+     "p.15/L1453-1458"
+    ]
+   },
+   {
+    "finding": "Na adaptação de uma performance, a fala reflexiva permite reconhecer a variação como idiossincrática e manter a consistência futura. Reforça implicitamente o padrão estabelecido e alinha as linhas de ação individuais.",
+    "type": "empirical",
+    "quote": "reﬂective talk allows the participants to adapt a speciﬁc performance and at the same time maintain consistency in future performances",
+    "source_refs": [
+     "p.9/L826-829"
+    ]
+   },
+   {
+    "finding": "A fala reflexiva também pode impedir a variação e promover consistência. Exemplos: John impede Chris de desviar do padrão exigindo o process router, e a sugestão de eliminar a membrana respirável é rejeitada, mantendo-se o padrão.",
+    "type": "empirical",
+    "quote": "In this example, reﬂective talk reconﬁrms the existing pattern and",
+    "source_refs": [
+     "p.12/L1099-1100"
+    ]
+   },
+   {
+    "finding": "Nas mudanças de padrão, a fala reflexiva pode envolver atores pouco ou nada envolvidos na rotina, que trazem perspectivas e padrões vividos em outros contextos (por exemplo, o uso de um corretor sugerido por Carol).",
+    "type": "empirical",
+    "quote": "reﬂective talk might include actors who are only tangentially involved or not involved at all in performing the routine",
+    "source_refs": [
+     "p.12/L1142-1145"
+    ]
+   },
+   {
+    "finding": "O desdobramento progressivo da fala abre oportunidades distintas de mudança. Ele permite levantar problemas já percebidos mas não tratados e estabelece conexões antes não percebidas, como a inutilidade da membrana quando a placa já é selada em saco.",
+    "type": "empirical",
+    "quote": "reﬂective talk also provided distinct opportunities for routine change by highlighting the relevance of other elements",
+    "source_refs": [
+     "p.12/L1172-1174"
+    ]
+   },
+   {
+    "finding": "Alternar entre as duas formas de fala reflexiva facilita a mudança do padrão ao longo do tempo. O foco passa do problema específico para o padrão geral, e depois volta a performances específicas para recontextualizar e, às vezes, modificar as mudanças imaginadas.",
+    "type": "empirical",
+    "quote": "the two forms of reﬂective talk complemented each other when it came to introducing and enacting changes to the routine’s pattern",
+    "source_refs": [
+     "p.13/L1285-1287"
+    ]
+   },
+   {
+    "finding": "Os dados sugerem que prolongar discussões abstratas sobre mudanças no padrão, tentando prever todas as contingências, pode impedir a promulgação das mudanças. Agir e tratar as questões à medida que surgem em performances específicas ajuda a obter fechamento pragmático.",
+    "type": "empirical",
+    "quote": "Prolonging discussions about envisioned changes to the routine’s pattern may thus prevent actors from enacting the changes.",
+    "source_refs": [
+     "p.14"
+    ]
+   },
+   {
+    "finding": "Os atores imaginam e exploram variações na fala e eliminam algumas antes de qualquer promulgação, de modo que as variações de uma rotina não se limitam às efetivamente executadas. A fala é limitada, porque a execução pode revelar riscos que ela não revelou. Variações não promulgadas podem ser esquecidas ou retomadas depois.",
+    "type": "empirical",
+    "quote": "actors envisage and explore a number of variations (i.e., alternative courses of action) in talk and eliminate some of these before they enact any changes",
+    "source_refs": [
+     "p.16"
+    ]
+   },
+   {
+    "finding": "Extensão do modelo evolutivo: a fala reflexiva é fonte de variação, quando os atores imaginam e exploram alternativas, e mecanismo de seleção, quando eliminam alternativas ao avaliá-las e escolhem outras. Os atores também podem gerar deliberadamente variações no aspecto ostensivo, e a fala pode ser entendida como uma etapa adicional do processo de seleção.",
+    "type": "proposition",
+    "quote": "reﬂective talk acts as a mechanism of selection when actors eliminate certain alternatives by evaluating and questioning them",
+    "source_refs": [
+     "p.16/L1569-1571"
+    ]
+   },
+   {
+    "finding": "A reflexão coletiva é um modo adicional de equilibrar pressões por consistência e mudança. A fala sobre variações situadas preserva o padrão. A fala sobre variações no padrão torna inteligíveis novas ações, cria continuidade com o padrão passado e permite restaurar rapidamente a consistência.",
+    "type": "proposition",
+    "quote": "Our results extend this research by identifying collective reﬂection as an additional way in which organizational members balance the dual pressures of consistency and change.",
+    "source_refs": [
+     "p.16/L1645-1648"
+    ]
+   }
+  ],
+  "contribution": {
+   "theoretical": "Primeiro, avança a compreensão da reflexão em rotinas ao mostrar como a fala origina formas diferentes e complementares de reflexão coletiva e como elas facilitam a mudança. Segundo, estende o modelo evolutivo de mudança endógena de rotinas (Feldman e Pentland) ao mostrar que a fala reflexiva contribui tanto para a variação das performances quanto para a retenção seletiva no padrão abstrato. Terceiro, avança a compreensão de como os membros organizacionais lidam com o \"paradoxo do mundo (n)ever-changing\", ao mostrar que a fala reflexiva permite equilibrar as pressões conflitantes por consistência e mudança.",
+   "practical": "Para os praticantes, o estudo sugere reconhecer as diferenças e a complementaridade entre as formas de fala reflexiva e combiná-las com outras ações na promulgação da mudança. A fala reflexiva pode ser vista como parte integral da execução das rotinas, e não como atividade separada. Os praticantes podem examinar a presença ou ausência dessas formas de fala em sua organização. Prover espaços para a fala reflexiva pode aumentar a variabilidade das rotinas sem aumentar necessariamente o risco de impactos negativos diretos. Permite experimentar ideias antes de promulgar mudanças e, diante de mudanças radicais, construir coletivamente uma sensação de continuidade."
+  }
+ }
+}

@@ -136,6 +136,7 @@ sua familiaridade com o artigo.</li>
 já abre com o par certo (depois do aceite do TCLE). Você pode avaliar na
 ordem que quiser e voltar aqui para abrir o próximo.</p>
 {links}
+{pend_note}
 </section>
 
 <p class="foot">Dúvidas: ismar.drower@ufpr.br · Protocolo de validação
@@ -163,6 +164,10 @@ fetch('/api/status?r={r}').then(r=>r.json()).then(d=>{{
 def build(round_: int, prazo: str) -> None:
     for slug, (jid, nome) in JUDGES.items():
         arts = articles_of(round_, jid)
+        pending = [a["article_id"] for a in arts
+                   if not (SITE / "juizes" / "pairs"
+                           / f"{a['article_id']}-{slug}.json").exists()]
+        arts = [a for a in arts if a["article_id"] not in pending]
         links = ""
         for a in arts:
             art = a["article_id"]
@@ -178,11 +183,15 @@ def build(round_: int, prazo: str) -> None:
                       f'<span class="aid">Artigo {art}</span>'
                       f'<span class="ttl"><b>{e(a["title"])}</b>{e(cit)}</span>'
                       f'{badge}<span class="arrow">→</span></a>')
+        pend_note = (f'<p class="cta" style="margin-top:10px;color:#92400e">'
+                     f'<b>Pendente:</b> o par do artigo {" e ".join(pending)} '
+                     f'ainda não entrou (fichamento em atraso). Ele aparece '
+                     f'aqui assim que estiver disponível.</p>') if pending else ""
         out = SITE / "juizes" / "j" / slug
         out.mkdir(parents=True, exist_ok=True)
         (out / "index.html").write_text(
             PAGE.format(r=round_, nome=e(nome), n=len(arts), slug=slug,
-                        links=links, prazo=e(prazo)))
+                        links=links, prazo=e(prazo), pend_note=pend_note))
         n_done = sum(eval_done(round_, a["article_id"], slug) for a in arts)
         print(f"{jid} ({slug}): {len(arts)} pares, {n_done} enviados "
               f"-> {out}/index.html")

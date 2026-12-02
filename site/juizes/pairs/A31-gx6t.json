@@ -1,0 +1,567 @@
+{
+ "demo": false,
+ "article_id": "A31",
+ "round": 2,
+ "title": "Strategy-as-practice: A review and future directions for the field",
+ "authors": "Paula Jarzabkowski, Andreas Paul Spee",
+ "year": 2009,
+ "venue": "International Journal of Management Reviews 11(1), 69-95",
+ "A": {
+  "executive_summary": "Jarzabkowski e Spee (2009) apresentam uma revisão crítica da literatura em strategy-as-practice (s-as-p), campo que estuda o fazer da estratégia: quem o faz, o que faz, como faz e com que implicações. O campo cresce a partir da insatisfação com a pesquisa convencional em estratégia, dominada por análises multivariadas de efeitos da firma ou da indústria sobre o desempenho, na qual há pouco espaço para atores humanos. A revisão se organiza em torno de três conceitos inter-relacionados, praticantes, práxis e práticas, e de duas questões recorrentes na agenda: a ligação entre micro e macro e a necessidade de desenvolver resultados (outcomes). O artigo não formula questão de pesquisa explícita; declara o objetivo de mapear e avaliar criticamente o campo. A revisão inclui trabalhos teóricos e empíricos publicados ou no prelo, em inglês, que se identificam explicitamente com o s-as-p, inclusive por citarem cinco estudos tidos como fundacionais. Os autores classificam os trabalhos segundo o tipo de praticante (indivíduo interno, agregado interno, agregado externo) e o nível de práxis (micro, meso, macro), o que gera uma tipologia de nove domínios. Mostram que a produção empírica se concentra nos domínios A, B, D e E, com destaque para E (atores agregados e meso-práxis). Há pouca pesquisa sobre atores extraorganizacionais e sobre a práxis macro. Quanto às práticas, não há visão dominante: predominam as abordagens discursivas e episódicas, e faltam estudos sobre práticas materiais, corporificadas, institucionalizadas e sobre feixes de práticas. Quanto aos resultados, identificam cinco categorias (pessoais, de grupo, do processo de strategizing, organizacionais e institucionais) e propõem dois tipos de explicação: mecanismos generativos em caso único e métodos comparativos. A contribuição é fornecer um mapa do campo, expor lacunas empíricas e sugerir recursos teóricos de outras áreas (teoria institucional, antropologia, etnometodologia, dramaturgia e teoria crítica) para enfrentá-las.",
+  "research_question": "O artigo não formula uma questão de pesquisa explícita. O objetivo declarado é mapear e avaliar criticamente o crescente corpo de pesquisa em strategy-as-practice, examinando os conceitos de praticantes, práxis e práticas, bem como as questões da ligação micro-macro e dos resultados, e indicar direções futuras para o campo.",
+  "theories": [
+   {
+    "name": "Teoria da prática social / teorias da prática (Schatzki, Reckwitz, Orlikowski, Chia)",
+    "tradition": "Teoria social da prática; sociologia e filosofia da prática",
+    "role": "Fundamenta a discussão do conceito de práticas: feixes de práticas e arranjos materiais (Schatzki), práticas como sociomateriais (Orlikowski) e como comportamentos rotinizados com dimensões corporais, mentais e de conhecimento de fundo (Reckwitz). Também embasa a noção de práticas como repositório de 'background coping skills' (Chia). Os autores sintetizam essas visões para caracterizar as práticas estratégicas.",
+    "source_refs": [
+     "p.21/L622-640",
+     "p.22/L642-656"
+    ]
+   },
+   {
+    "name": "Teoria institucional / neo-institucionalismo e trabalho institucional",
+    "tradition": "Teoria institucional",
+    "role": "Indicada como recurso teórico para incorporar agência à análise e para estudar a práxis macro, a emergência, difusão e mudança de campos institucionais. Os autores citam chamadas recentes por vínculos entre teoria da prática e teoria institucional.",
+    "source_refs": [
+     "p.13/L358-363",
+     "p.20/L599-606"
+    ]
+   },
+   {
+    "name": "Teoria de episódios de Luhmann / teoria social de sistemas e teoria do ritual",
+    "tradition": "Teoria de sistemas sociais; estudos de ritual",
+    "role": "Sustenta a abordagem emergente que trata reuniões e workshops como práticas episódicas, isto é, episódios concentrados da práxis estratégica mais ampla.",
+    "source_refs": [
+     "p.23/L680-691"
+    ]
+   },
+   {
+    "name": "Perspectivas da antropologia, etnometodologia, dramaturgia e teoria crítica",
+    "tradition": "Antropologia; etnometodologia; dramaturgia; estudos críticos de gestão",
+    "role": "Sugeridas pelos autores como fontes teóricas e metodológicas para preencher lacunas no estudo de práticas culturalmente e historicamente embutidas e de como os atores se constituem como estrategistas.",
+    "source_refs": [
+     "p.25/L745-753"
+    ]
+   }
+  ],
+  "theory_verdicts": [
+   {
+    "item_id": "T1",
+    "name": "Strategy-as-practice: practitioners, practices e praxis",
+    "verdict": "uses",
+    "source_refs": [
+     "p.5/L114-120",
+     "p.9/L246-254"
+    ],
+    "quote": "",
+    "note": "Practitioners, practices e praxis estruturam toda a revisão e a tipologia."
+   },
+   {
+    "item_id": "T2",
+    "name": "Teoria social da prática (bundles, sociomaterialidade, corpo)",
+    "verdict": "uses",
+    "source_refs": [
+     "p.21/L622-640",
+     "p.22/L642-656",
+     "p.25/L737-744"
+    ],
+    "quote": "",
+    "note": "Bundles, sociomaterialidade e corporificação (Schatzki, Orlikowski, Reckwitz) estruturam a seção de practices e a agenda de bundles."
+   },
+   {
+    "item_id": "T3",
+    "name": "Praxis como síntese dialética micro-macro (Sztompka)",
+    "verdict": "uses",
+    "source_refs": [
+     "p.9/L223-235"
+    ],
+    "quote": "",
+    "note": "A definição de praxis de Sztompka fundamenta os níveis micro/meso/macro da tipologia."
+   },
+   {
+    "item_id": "T4",
+    "name": "Pesquisa de processo em estratégia (process tradition)",
+    "verdict": "discusses",
+    "source_refs": [
+     "p.4/L88-93",
+     "p.5/L94-96",
+     "p.19/L575-579"
+    ],
+    "quote": "",
+    "note": "Debate sobre a distinção entre SAP e a tradição de processo, mas não estrutura o argumento."
+   },
+   {
+    "item_id": "T5",
+    "name": "RBV e dynamic capabilities",
+    "verdict": "discusses",
+    "source_refs": [
+     "p.4/L67-69",
+     "p.4/L84-87"
+    ],
+    "quote": "",
+    "note": "RBV e dynamic capabilities são criticadas pela ausência do ator e a SAP é proposta para desvendar o dinamismo."
+   },
+   {
+    "item_id": "T6",
+    "name": "Práticas discursivas / virada linguística",
+    "verdict": "discusses",
+    "source_refs": [
+     "p.23/L673-679"
+    ],
+    "quote": "",
+    "note": "A abordagem discursiva é apresentada como a mais comum de practices, com discussão de seus fundamentos."
+   },
+   {
+    "item_id": "T7",
+    "name": "Episódios estratégicos: reuniões e workshops como práticas",
+    "verdict": "discusses",
+    "source_refs": [
+     "p.23/L680-691"
+    ],
+    "quote": "",
+    "note": "Reuniões e workshops como práticas episódicas, com base na teoria de episódios de Luhmann e na teoria do ritual."
+   },
+   {
+    "item_id": "T8",
+    "name": "Institucionalização da estratégia e teoria institucional",
+    "verdict": "discusses",
+    "source_refs": [
+     "p.18/L541-545",
+     "p.20/L599-606",
+     "p.13/L360-363"
+    ],
+    "quote": "",
+    "note": "Estratégia como campo institucional, institucionalização de práticas e chamada a ligar teoria da prática e teoria institucional."
+   },
+   {
+    "item_id": "T9",
+    "name": "Sensemaking organizacional",
+    "verdict": "discusses",
+    "source_refs": [
+     "p.14/L391-393",
+     "p.11/L310-313"
+    ],
+    "quote": "",
+    "note": "Sensemaking dos gerentes médios aparece como conteúdo dos estudos revisados, sem estruturar a revisão."
+   },
+   {
+    "item_id": "T10",
+    "name": "Etnometodologia e análise conversacional",
+    "verdict": "discusses",
+    "source_refs": [
+     "p.10/L276-279",
+     "p.25/L746-749"
+    ],
+    "quote": "",
+    "note": "Samra-Fredericks com etnometodologia, citada também como recurso teórico futuro."
+   },
+   {
+    "item_id": "T11",
+    "name": "Mecanismos generativos e métodos comparativos para outcomes",
+    "verdict": "discusses",
+    "source_refs": [
+     "p.26/L777-786",
+     "p.32/L983-987"
+    ],
+    "quote": "",
+    "note": "Propõe mecanismos generativos em caso único e métodos comparativos para explicar outcomes."
+   },
+   {
+    "item_id": "T12",
+    "name": "Identidade do estrategista",
+    "verdict": "discusses",
+    "source_refs": [
+     "p.10/L272-275",
+     "p.24/L728-731",
+     "p.27/L800-805"
+    ],
+    "quote": "",
+    "note": "Identidade e construção de si como atores estratégicos, ilustradas por Beech e Johnson, e como lacuna."
+   },
+   {
+    "item_id": "T13",
+    "name": "Teoria da estruturação (Giddens) e agência-estrutura",
+    "verdict": "discusses",
+    "source_refs": [
+     "p.13/L360-363"
+    ],
+    "quote": "",
+    "note": "Giddens e Bourdieu citados como recursos sobre a reciprocidade agência-estrutura para a praxis macro."
+   },
+   {
+    "item_id": "T14",
+    "name": "Teoria ator-rede",
+    "verdict": "does_not_use",
+    "source_refs": [],
+    "quote": "",
+    "note": ""
+   },
+   {
+    "item_id": "T15",
+    "name": "Teoria da atividade (activity theory)",
+    "verdict": "does_not_use",
+    "source_refs": [],
+    "quote": "",
+    "note": "Activity theory aparece apenas na Tabela 1 e nas referências, sem mobilização no texto."
+   }
+  ],
+  "key_concepts": [
+   {
+    "concept": "Praticantes (practitioners)",
+    "definition": "Pessoas que fazem o trabalho da estratégia. Na literatura, podem ser indivíduos ou atores agregados, internos ou externos à organização. Os autores categorizam três tipos: indivíduos internos, agregados internos e agregados externos.",
+    "quote": "practitioners (those people who do the work of strategy); practices (the social, symbolic and material tools through which strategy work is done); and praxis (the flow of activity in which strategy is accomplished)",
+    "source_refs": [
+     "p.5/L115-117",
+     "p.7/L177-181",
+     "p.8/L217-218"
+    ]
+   },
+   {
+    "concept": "Práxis (praxis)",
+    "definition": "Fluxo de atividade em que a estratégia é realizada ao longo do tempo. Interliga as microações de indivíduos e grupos com as instituições mais amplas. É classificada em três níveis: micro (episódio específico), meso (organizacional ou suborganizacional) e macro (institucional).",
+    "quote": "a stream of activity that interconnects the micro actions of individuals and groups with the wider institutions in which those actions are located and to which they contribute",
+    "source_refs": [
+     "p.8/L219-221",
+     "p.9/L223-245"
+    ]
+   },
+   {
+    "concept": "Práticas (practices)",
+    "definition": "Feixe complexo de modos sociais, materiais e corporificados de fazer, inter-relacionados e nem sempre articulados ou conscientes para o ator. No s-as-p, abrangem rotinas, discursos, conceitos e tecnologias pelos quais o trabalho de estratégia se torna possível. O campo não tem visão dominante sobre o conceito.",
+    "quote": "practices are a complex bundle involving social, material and embodied ways of doing, that are interrelated and not always articulated or conscious to the actor involved in doing",
+    "source_refs": [
+     "p.22/L654-662",
+     "p.23/L671"
+    ]
+   },
+   {
+    "concept": "Resultados (outcomes)",
+    "definition": "Aquilo que os estudos de s-as-p explicam. Os autores identificam cinco categorias (pessoais, de grupo, do processo de strategizing, organizacionais e institucionais) e dois tipos de explicação: mecanismos generativos em caso único e variação por métodos comparativos.",
+    "quote": "Five types of outcomes are found within the current literature – personal, group, strategizing process, organizational and institutional outcomes.",
+    "source_refs": [
+     "p.7/L160-162",
+     "p.26/L777-794"
+    ]
+   }
+  ],
+  "methodology": {
+   "study_type": "teórico (revisão crítica de literatura)",
+   "design": "Revisão da literatura do campo strategy-as-practice organizada em três partes (praticantes e práxis; práticas; resultados). Os trabalhos foram classificados segundo duas dimensões, tipo de praticante e nível de práxis, e depois segundo conceitos de práticas e categorias de resultados. A revisão cobre trabalhos teóricos e empíricos, e os autores não reportam um número total de estudos analisados. As contagens por domínio na Figura 1 incluem artigos que aparecem em mais de um domínio.",
+   "sample_type": "Artigos e capítulos de livro, teóricos e empíricos, publicados ou no prelo, em língua inglesa, que se identificam explicitamente com a perspectiva s-as-p, inclusive por citarem um ou mais de cinco estudos fundacionais (Hendry 2000; Johnson et al. 2003; Jarzabkowski 2004; Whittington 1996; 2003).",
+   "sample_size": null,
+   "sector": "Campo de pesquisa em estratégia organizacional (strategy-as-practice); a revisão não se restringe a um setor empírico específico",
+   "period": "Não informado de forma explícita para a busca de literatura; o texto afirma apenas que o corpo de trabalho empírico se origina na última década.",
+   "methods": [
+    "Seleção de trabalhos publicados ou no prelo, teóricos e empíricos, em inglês, que se identificam com o s-as-p, inclusive via citação de um ou mais de cinco estudos fundacionais",
+    "Identificação de trabalhos no prelo por meio da bibliografia do site strategy-as-practice.org, buscas no Google e chamadas na lista de discussão s-as-p",
+    "Classificação dos trabalhos em duas dimensões ontológicas de praticante: indivíduo vs. ator agregado e interno vs. externo à organização",
+    "Distinção de três níveis de práxis (micro, meso, macro) com base em Jarzabkowski et al. (2007), Reckwitz (2002) e Sztompka (1991)",
+    "Construção de uma tipologia de nove domínios (A-I) cruzando três tipos de praticante com três níveis de práxis, com contagem de artigos empíricos e teóricos por domínio (Figura 1) e uma questão de pesquisa ilustrativa por domínio",
+    "Mapeamento e categorização dos conceitos de práticas usados nos estudos, com identificação de lacunas",
+    "Identificação de cinco categorias de resultados, elicitadas pela pergunta 'o que este estudo explica?', considerando apenas resultados baseados em pesquisa empírica",
+    "Síntese em tabela (Tabela 1) de cada artigo, com domínio, abordagem, práticas e resultados"
+   ],
+   "analysis_note": "O texto não descreve procedimento formal de codificação nem critérios de confiabilidade. Os autores reconhecem limitações de escopo: seleção apenas de trabalhos publicados ou no prelo, restrição à língua inglesa, a possibilidade de terem perdido trabalhos no prelo e a exclusão de estudos em andamento. A análise é interpretativa e qualitativa; as contagens da Figura 1 incluem sobreposições entre domínios.",
+   "source_refs": [
+    "p.6/L139-151",
+    "p.7/L175-181",
+    "p.9/L246-254",
+    "p.26/L787-794",
+    "p.30/L924-926",
+    "p.44/L1639-1645"
+   ]
+  },
+  "main_findings": [
+   {
+    "finding": "A literatura pode ser mapeada em uma tipologia de nove domínios, resultante do cruzamento de três tipos de praticante (indivíduo interno, agregado interno, agregado externo) com três níveis de práxis (micro, meso, macro). Os domínios não são mutuamente exclusivos e servem como dispositivo organizador para identificar áreas desenvolvidas e lacunas.",
+    "type": "model",
+    "quote": "we developed a typology of nine domains of s-as-p research, based on the three types of practitioner",
+    "source_refs": [
+     "p.9/L246-254",
+     "p.10/L257-262"
+    ]
+   },
+   {
+    "finding": "Empiricamente, o campo é dominado por estudos nos Domínios A, B, D e E, com ênfase em atores agregados e meso-práxis (Domínio E), o que se alinha à herança da pesquisa em processo estratégico e alimenta o debate sobre a distinção do s-as-p.",
+    "type": "empirical",
+    "quote": "the s-as-p field empirically has been dominated by studies in Domains A, B, D and E",
+    "source_refs": [
+     "p.19/L572-579",
+     "p.40"
+    ]
+   },
+   {
+    "finding": "Há pouca atenção a atores extraorganizacionais (Domínios G e H), embora a ampliação da definição de estrategista seja parte explícita da agenda. Os poucos trabalhos que os mencionam o fazem de forma periférica ou incidental.",
+    "type": "empirical",
+    "quote": "the lack of attention to extra-organizational actors, particularly in Domains G and H is a matter of concern",
+    "source_refs": [
+     "p.17/L490-492",
+     "p.18/L529-532",
+     "p.20/L585-588"
+    ]
+   },
+   {
+    "finding": "Há pouca evidência empírica sobre a práxis macro (Domínios C, G e I), apesar do interesse conceitual no nível macro, em especial no Domínio I. Isso contrasta com a intenção declarada de ligar micro e macro.",
+    "type": "empirical",
+    "quote": "there is little empirical evidence in Domains C, G and I",
+    "source_refs": [
+     "p.20/L595-599"
+    ]
+   },
+   {
+    "finding": "Não há visão dominante sobre práticas no s-as-p. Empiricamente, predominam as abordagens discursivas e, mais recentemente, as práticas episódicas (reuniões, workshops). Há também estudos sobre práticas exploratórias e conservadoras de atores periféricos e corporativos e sobre práticas administrativas.",
+    "type": "empirical",
+    "quote": "Perhaps the most common approach to practices is grounded within the linguistic turn in practice theory",
+    "source_refs": [
+     "p.22/L668-669",
+     "p.23/L671-701",
+     "p.24/L702-703",
+     "p.25/L754-758"
+    ]
+   },
+   {
+    "finding": "Persistem lacunas no estudo de práticas: pouca atenção empírica à difusão e ao papel das práticas gerenciais institucionalizadas e das práticas culturais e históricas embutidas, às práticas materiais, às práticas corporificadas e intangíveis (know-how, emoções, motivações) e à análise sistemática de feixes de práticas.",
+    "type": "empirical",
+    "quote": "few studies have set out empirically to examine practice bundles in a systematic way",
+    "source_refs": [
+     "p.24/L704-734",
+     "p.25/L735-736",
+     "p.25/L737-744"
+    ]
+   },
+   {
+    "finding": "O s-as-p já substancia resultados de cinco categorias (pessoais, de grupo, do processo de strategizing, organizacionais e institucionais), associadas aos níveis de práxis. Os resultados do processo de strategizing são os mais comuns; os institucionais são pouco pesquisados. Muitos estudos abrangem resultados em múltiplos níveis.",
+    "type": "empirical",
+    "quote": "s-as-p can and already does furnish outcomes",
+    "source_refs": [
+     "p.26/L790-794",
+     "p.28/L846-848",
+     "p.30/L895-896",
+     "p.30/L918-921"
+    ]
+   },
+   {
+    "finding": "Os autores propõem que os resultados do s-as-p sejam fundamentados em dois tipos de explicação, adequados à natureza idiográfica do campo: o método de mecanismos generativos em caso único e os métodos comparativos que explicam a variação decorrente desses mecanismos.",
+    "type": "proposition",
+    "quote": "the single-case generative mechanisms method and comparative methods that seek to explain variance arising from those mechanisms",
+    "source_refs": [
+     "p.26/L772-786",
+     "p.32/L983-987"
+    ]
+   },
+   {
+    "finding": "Praticante nem sempre significa indivíduo: a literatura abrange também classes de praticantes. Os autores propõem que se examine, no futuro, a possibilidade de estudar atores externos como indivíduos, e não só como classes agregadas.",
+    "type": "proposition",
+    "quote": "the research agenda might examine these external actors as individuals, not only as aggregate classes of actor",
+    "source_refs": [
+     "p.20/L592-594",
+     "p.31/L946-947"
+    ]
+   }
+  ],
+  "contribution": {
+   "theoretical": "A revisão oferece um mapa do campo a partir de sua própria terminologia (praticantes, práxis e práticas), com uma tipologia de nove domínios. Expõe lacunas, especialmente empíricas (atores extraorganizacionais, práxis macro, práticas materiais e corporificadas, feixes de práticas e variação nos resultados). Propõe também recursos teóricos de outras áreas (teoria institucional, antropologia, etnometodologia, dramaturgia, teoria crítica) para enfrentá-las, além de duas formas de explicação de resultados (mecanismos generativos em caso único e comparação).",
+   "practical": "Os autores indicam que os resultados já substanciados pelo s-as-p podem dialogar com os praticantes sobre seu próprio desempenho na estratégia e informar processos e resultados organizacionais e suborganizacionais. Compreender melhor os resultados pessoais e suas variações (identidade, propósito, poder, potencial de carreira) contribui para desenvolver a competência dos praticantes de estratégia."
+  }
+ },
+ "B": {
+  "executive_summary": "Problema: Revisar criticamente o corpo de pesquisa da estratégica como prática\nAbordagem teórica: Estratégia como prática\nMétodo: Revisão crítica.\nAchados e contribuições: Apresentação de uma tipologia com nove domínios sobre o desenvolvimento das pesquisas em estratégia como prática, baseado na forma como os autores conceituam praticantes e praxis. Mapeamento dos vários conceitos de práticas que formam o campo de pesquisa da estratégia como prática. Propõe uma agenda de pesquisa para desenvolvimento do conceito de práxis estratégica.",
+  "research_question": "Como foi a evolução do campo de pesquisa da Estratégia como Prática até agora, quais são as definições usadas para seus principais conceitos e quais são as agendas de pesquisa futura?",
+  "theories": [],
+  "theory_verdicts": [
+   {
+    "item_id": "T1",
+    "name": "Strategy-as-practice: practitioners, practices e praxis",
+    "verdict": "uses",
+    "source_refs": [],
+    "quote": "",
+    "note": ""
+   },
+   {
+    "item_id": "T2",
+    "name": "Teoria social da prática (bundles, sociomaterialidade, corpo)",
+    "verdict": "uses",
+    "source_refs": [],
+    "quote": "",
+    "note": ""
+   },
+   {
+    "item_id": "T3",
+    "name": "Praxis como síntese dialética micro-macro (Sztompka)",
+    "verdict": "discusses",
+    "source_refs": [],
+    "quote": "",
+    "note": ""
+   },
+   {
+    "item_id": "T4",
+    "name": "Pesquisa de processo em estratégia (process tradition)",
+    "verdict": "discusses",
+    "source_refs": [],
+    "quote": "",
+    "note": ""
+   },
+   {
+    "item_id": "T5",
+    "name": "RBV e dynamic capabilities",
+    "verdict": "discusses",
+    "source_refs": [],
+    "quote": "",
+    "note": ""
+   },
+   {
+    "item_id": "T6",
+    "name": "Práticas discursivas / virada linguística",
+    "verdict": "discusses",
+    "source_refs": [],
+    "quote": "",
+    "note": ""
+   },
+   {
+    "item_id": "T7",
+    "name": "Episódios estratégicos: reuniões e workshops como práticas",
+    "verdict": "discusses",
+    "source_refs": [],
+    "quote": "",
+    "note": ""
+   },
+   {
+    "item_id": "T8",
+    "name": "Institucionalização da estratégia e teoria institucional",
+    "verdict": "discusses",
+    "source_refs": [],
+    "quote": "",
+    "note": ""
+   },
+   {
+    "item_id": "T9",
+    "name": "Sensemaking organizacional",
+    "verdict": "does_not_use",
+    "source_refs": [],
+    "quote": "",
+    "note": ""
+   },
+   {
+    "item_id": "T10",
+    "name": "Etnometodologia e análise conversacional",
+    "verdict": "discusses",
+    "source_refs": [],
+    "quote": "",
+    "note": ""
+   },
+   {
+    "item_id": "T11",
+    "name": "Mecanismos generativos e métodos comparativos para outcomes",
+    "verdict": "discusses",
+    "source_refs": [],
+    "quote": "",
+    "note": ""
+   },
+   {
+    "item_id": "T12",
+    "name": "Identidade do estrategista",
+    "verdict": "does_not_use",
+    "source_refs": [],
+    "quote": "",
+    "note": ""
+   },
+   {
+    "item_id": "T13",
+    "name": "Teoria da estruturação (Giddens) e agência-estrutura",
+    "verdict": "does_not_use",
+    "source_refs": [],
+    "quote": "",
+    "note": ""
+   },
+   {
+    "item_id": "T14",
+    "name": "Teoria ator-rede",
+    "verdict": "does_not_use",
+    "source_refs": [],
+    "quote": "",
+    "note": ""
+   },
+   {
+    "item_id": "T15",
+    "name": "Teoria da atividade (activity theory)",
+    "verdict": "does_not_use",
+    "source_refs": [],
+    "quote": "",
+    "note": ""
+   }
+  ],
+  "key_concepts": [
+   {
+    "concept": "strategy",
+    "definition": "“as a situated, socially accomplished activity” (p.5 L111)",
+    "quote": "",
+    "source_refs": [
+     "p.5 L111"
+    ]
+   },
+   {
+    "concept": "strategizing",
+    "definition": "“while strategizing comprises those actions, interactions and negotiations of multiple actors and the situated practices that they draw upon in accomplishing that activity” (p.5 L112 - L113",
+    "quote": "",
+    "source_refs": [
+     "p.5 L112",
+     "L113"
+    ]
+   },
+   {
+    "concept": "practitioners",
+    "definition": "“those people who do the work of strategy” (p.5 L115)",
+    "quote": "",
+    "source_refs": [
+     "p.5 L115"
+    ]
+   },
+   {
+    "concept": "practices",
+    "definition": "“the social, symbolic and material tools through which strategy work is done” (p.5 L116)",
+    "quote": "",
+    "source_refs": [
+     "p.5 L116"
+    ]
+   },
+   {
+    "concept": "praxis",
+    "definition": "“the flow of activity in which strategy is accomplished” (p.5 L117)",
+    "quote": "",
+    "source_refs": [
+     "p.5 L117"
+    ]
+   }
+  ],
+  "methodology": {
+   "study_type": "revisão",
+   "design": "Revisão bibliográfica critica co proposição de estruturas de classificações futuras de pesquisa e com proposição de agendas de pesquisa futuras",
+   "sample_type": "",
+   "sample_size": null,
+   "sector": "Estudos sobre estratéia como prática que citam um dos 5 trabalhos selecionados como as principais bases teóricas",
+   "period": "",
+   "methods": [],
+   "analysis_note": "",
+   "source_refs": []
+  },
+  "main_findings": [
+   {
+    "finding": "Proposição dos nove domínios de pesquisa em estratégia como prática com base no cruzamento entre praticantes e práxis",
+    "type": "model",
+    "quote": "",
+    "source_refs": []
+   },
+   {
+    "finding": "Ênfase das pesquisas em descrever as atividades estratégicas",
+    "type": "empirical",
+    "quote": "",
+    "source_refs": []
+   }
+  ],
+  "contribution": {
+   "theoretical": "Os autores organizam o conhecimento produzido pelo campo da Estratégia como Prática, reforçam os estudos como um campo do conhecimeno ao compilar definições sobre seus princiapis conceitos e a forma com os pesquisadores da área os utilizam.",
+   "practical": "."
+  }
+ }
+}

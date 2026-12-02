@@ -1,0 +1,545 @@
+{
+ "demo": false,
+ "article_id": "A29",
+ "round": 2,
+ "title": "Validity in Qualitative Research: A Processual Approach",
+ "authors": "Paulo Hayashi Jr, Gustavo Abib, Norberto Hoppen",
+ "year": 2019,
+ "venue": "The Qualitative Report 24(1), 98-112",
+ "A": {
+  "executive_summary": "O artigo parte da constatação de que a validade é bem estabelecida na pesquisa quantitativa, mas não há critérios universalmente aceitos para a qualitativa, cuja utilidade chega a ser questionada (p.3 L056-061). Os autores argumentam que a validade qualitativa não deve ser um teste único nem uma etapa final, e sim algo construído em todas as fases da pesquisa (p.3 L061-064; p.4 L090-093). Para sustentar isso, percorrem a literatura: o debate sobre abandonar ou manter o termo \"validade\" (p.5 L152-162), a proliferação de vocabulários, com 17 termos, as cinco validades de Maxwell, os quatro critérios de trustworthiness de Lincoln e Guba e os cinco critérios de Paiva, Leão e Mello (p.5 L170-172; p.6 L212-222), e os estudos de métodos mistos, que, segundo eles, não enfrentaram a questão central (p.7 L275-281). Apoiados em Pettigrew, em Mintzberg e na crítica de Morse et al. às verificações apenas post hoc, propõem um modelo de cinco etapas (A–E) recursivas (p.7 L285-287; p.8 L300-304; p.9 L338-355).",
+  "research_question": "O artigo não aponta uma pergunta de pesquisa explicitamente; traz uma pergunta retórica e um objetivo, a partir dos quais reconstruí a questão (implícita). Ela seria: por que um pesquisador qualitativo deveria adotar uma abordagem processual de validade, em vez da abordagem tradicional, em que a validade é produto de um teste ou de uma etapa final? A pergunta retórica aparece em (p.3 L087-089), o objetivo de analisar o aspecto processual da validade em (p.3 L085-086), e a resposta antecipada, de que a validade deve estar em todas as etapas, em (p.4 L090-093).",
+  "theories": [],
+  "theory_verdicts": [
+   {
+    "item_id": "T1",
+    "name": "Trustworthiness (credibilidade, transferibilidade, dependabilidade, confirmabilidade)",
+    "verdict": "discusses",
+    "source_refs": [
+     "p.6 L214-215",
+     "p.8 L298-299"
+    ],
+    "quote": "\"credibility transferability dependability and confirmability\" \"aligned with the definition of trustworthiness stated by Lincoln and Guba 1985 \".",
+    "note": ""
+   },
+   {
+    "item_id": "T2",
+    "name": "Tipologia de validades de Maxwell (descritiva, interpretativa, teórica, generalização, avaliativa)",
+    "verdict": "discusses",
+    "source_refs": [
+     "p.5 L171-172",
+     "p.6 L205-206"
+    ],
+    "quote": "\"Maxwell 1992 identified five different types of validity\" \"descriptive interpretative and theoretical validities\".",
+    "note": ""
+   },
+   {
+    "item_id": "T3",
+    "name": "Abordagem processual / filosofia do processo",
+    "verdict": "uses",
+    "source_refs": [
+     "p.7 L285-286"
+    ],
+    "quote": "\"in qualitative studies it should be processual\" \"A processual approach aims to have a temporal interconnected search for holistic explanations\".",
+    "note": ""
+   },
+   {
+    "item_id": "T4",
+    "name": "Estratégias de verificação durante a pesquisa (Morse et al.)",
+    "verdict": "discusses",
+    "source_refs": [
+     "p.10 L401-402"
+    ],
+    "quote": "\"reliability and validity are actively attained\".",
+    "note": ""
+   },
+   {
+    "item_id": "T5",
+    "name": "Triangulação",
+    "verdict": "uses",
+    "source_refs": [
+     "p.6 L222-223",
+     "p.11 L471-472"
+    ],
+    "quote": "\"Triangulation may be the best known criterion for qualitative researchers\" \"triangulation technique was applied in different aspects\".",
+    "note": ""
+   },
+   {
+    "item_id": "T6",
+    "name": "Saturação de dados",
+    "verdict": "discusses",
+    "source_refs": [
+     "p.6 L241-242",
+     "p.11 L474-475"
+    ],
+    "quote": "\"no new data appear and all concepts in the theory are well developed\" \"reach a certain level of saturation\".",
+    "note": ""
+   },
+   {
+    "item_id": "T7",
+    "name": "Os cinco critérios de Paiva, Leão & Mello",
+    "verdict": "discusses",
+    "source_refs": [
+     "p.6 L219-220"
+    ],
+    "quote": "\"proposed five validity criteria in qualitative research\".",
+    "note": ""
+   },
+   {
+    "item_id": "T8",
+    "name": "Descrição densa (thick description)",
+    "verdict": "discusses",
+    "source_refs": [
+     "p.7 L247-248"
+    ],
+    "quote": "\"provision of a dense description of the phenomenon\".",
+    "note": ""
+   },
+   {
+    "item_id": "T9",
+    "name": "Validade em métodos mistos / framework unificado",
+    "verdict": "discusses",
+    "source_refs": [
+     "p.7 L280-281"
+    ],
+    "quote": "\"the main issue was not discussed\".",
+    "note": ""
+   },
+   {
+    "item_id": "T10",
+    "name": "Reflexividade crítica e o papel do pesquisador",
+    "verdict": "discusses",
+    "source_refs": [
+     "p.11 L452-453"
+    ],
+    "quote": "\"critical reflexivity developed by the researcher serves as a personal strategy\".",
+    "note": ""
+   },
+   {
+    "item_id": "T11",
+    "name": "Peer review como garantia de validade",
+    "verdict": "discusses",
+    "source_refs": [
+     "p.11 L481-482"
+    ],
+    "quote": "\"peer review represents one of the fundamental pillars of science\".",
+    "note": ""
+   },
+   {
+    "item_id": "T12",
+    "name": "Big data e IA na pesquisa qualitativa",
+    "verdict": "does_not_use",
+    "source_refs": [],
+    "quote": "",
+    "note": ""
+   },
+   {
+    "item_id": "T13",
+    "name": "Grounded theory (Glaser & Strauss)",
+    "verdict": "does_not_use",
+    "source_refs": [],
+    "quote": "",
+    "note": ""
+   },
+   {
+    "item_id": "T14",
+    "name": "Metodologia Gioia (estrutura de dados 1ª/2ª ordem)",
+    "verdict": "does_not_use",
+    "source_refs": [],
+    "quote": "",
+    "note": ""
+   },
+   {
+    "item_id": "T15",
+    "name": "Teoria institucional / isomorfismo",
+    "verdict": "does_not_use",
+    "source_refs": [],
+    "quote": "",
+    "note": ""
+   }
+  ],
+  "key_concepts": [
+   {
+    "concept": "Validade Processual",
+    "definition": "Para o artigo, a validade não resulta de um teste ou de medidas preventivas, mas é construída continuamente, do início da pesquisa até a publicação, sem teste único (p.8 L293-299). Evidência: \"validity is something that is being constantly built throughout the research\" (p.8 L325-326).",
+    "quote": "",
+    "source_refs": [
+     "p.8 L293-299",
+     "p.8 L325-326"
+    ]
+   },
+   {
+    "concept": "Etapas A–E e recursividade",
+    "definition": "O modelo tem cinco etapas: projeto, organização da coleta, codificação e análise, análise com múltiplas fontes e discussão com retorno à teoria. O movimento entre elas é cíclico, sobretudo entre B, C e D e entre D, E e A (p.9 L338-355; p.8 L327-335).",
+    "quote": "",
+    "source_refs": [
+     "p.9 L338-355",
+     "p.8 L327-335"
+    ]
+   }
+  ],
+  "methodology": {
+   "study_type": "outro",
+   "design": "Ilustração de um caso único. Tese de doutorado de um coautor, de natureza qualitativa e descritiva (p.10 L384-388).",
+   "sample_type": "Entrevistados da cadeiaa do vinho (45 pessoas) e pbservação com representantes comerciais e lojistas.",
+   "sample_size": null,
+   "sector": "Vitivinicultura",
+   "period": "O artigo não informa o período da coleta. Só informa três meses de observação participante prévia em uma loja de vinhos (p.10 L433-435).",
+   "methods": [
+    "Entrevistas semiestruturadas gravadas",
+    "transcritas e codificadas; observação não participante; observação participante em loja de vinhos; teste piloto em outra vinícola (p.10 L386-390",
+    "L433-435; p.11 L459-462)."
+   ],
+   "analysis_note": "",
+   "source_refs": []
+  },
+  "main_findings": [
+   {
+    "finding": "A validade qualitativa não é produto nem teste único. É um processo contínuo, que deve acompanhar todas as etapas e vai além de uma verificação final.",
+    "type": "proposition",
+    "quote": "\"validity is something that is being constantly built throughout the research\"",
+    "source_refs": [
+     "p.8 L325-326"
+    ]
+   },
+   {
+    "finding": "A literatura é dividida porque há ceticismo sobre o termo, 17 vocabulários e múltiplas tipologias (Maxwell, Lincoln e Guba, Paiva et al.). Os autores concluem que isso mostra a necessidade de novas formas de pensar o tema.",
+    "type": "proposition",
+    "quote": "\"Dellinger and Leech 2007 found seventeen different terms related to the concept of validity\"",
+    "source_refs": [
+     "p.5 L170-171"
+    ]
+   }
+  ],
+  "contribution": {
+   "theoretical": "O artigo direciona a pesquisa qualitativa para outro patamar. Ao invés de ser um teste ou uma checagem no fim do trabalho, ela passa a ser uma atividade espalhada por todas as etapas, com idas e vindas entre elas (p.8 L293-299; p.9 L338-355). Os autores também ligam essa ideia às teorias e ontologias processuais da literatura organizacional (p.12 L503-505). O avanço é conceitual e de síntese: eles organizam debates que já existiam e propõem um modelo, mas não o testam. O próprio texto diz que a abordagem pode exigir novos paradigmas (p.12 L500-502), maas a única base empírica é um caso ilustrativo (p.10 L384-395).",
+   "practical": "O artigo dá ao pesquisador um roteiro de ações de validade para cada fase do trabalho, resumido na Tabela 1: imersão no campo e piloto antes da coleta, triangulações, retorno aos informantes e saturação durante, e evento científico e revisão por pares depois (p.10 L405-432; p.11 L471-489). É um guia que cada pesquisador pode adaptar, especialmente quem faz tese.. Os autores admitem que isso custa tempo e que o modelo não é uma regra fixa (p.12 L513-523)."
+  }
+ },
+ "B": {
+  "executive_summary": "O artigo, publicado como \"How To Article\" na The Qualitative Report, parte do problema de que validade e confiabilidade são elementos centrais da qualidade da pesquisa organizacional, mas são mais bem evidenciadas em estudos quantitativos. Na pesquisa qualitativa não há critério universalmente aceito para avaliar validade, e até a utilidade do conceito é questionada. Os autores defendem que a validade qualitativa deve ser vista como processo contínuo, presente em todas as etapas da pesquisa, e não como produto de um único teste ou de uma etapa isolada. A fundamentação combina uma revisão da literatura e uma discussão conceitual. A revisão cobre a validade e a confiabilidade de origem quantitativa e as versões qualitativas: os cinco tipos de validade de Maxwell (descritiva, interpretativa, teórica, generalização e avaliativa), os critérios de confiabilidade (trustworthiness) de Lincoln e Guba, e os cinco critérios de Paiva, Leão e Mello (triangulação, corpus de pesquisa/saturação, descrição densa, surpresa e feedback dos informantes). A discussão apoia-se na análise processual (Pettigrew, Mintzberg) e em ontologias de processo. O modelo proposto tem cinco passos (A a E), do projeto de pesquisa à discussão dos resultados e ao retorno à teoria, com recursividade entre eles. Para ilustrar, os autores descrevem a pesquisa de doutorado de um dos coautores sobre a cadeia produtiva do vinho (45 entrevistados, observação não participante), na qual a validade foi buscada antes, durante e depois da coleta. As medidas foram imersão prévia de três meses, teste piloto, triangulação de dados e teórica, descrição rica, feedback de informantes e especialistas, exposição prolongada, saturação, apresentação em congresso internacional e revisão por três pares. Os autores concluem que a abordagem processual corroborou a qualidade do processo e dos resultados. Como contribuição, propõem tratar a validade como instrumento de aprendizado e de reflexão do pesquisador, que equilibra criatividade e rigor, e recomendam mais estudos com foco primário em validade.",
+  "research_question": "O artigo não formula uma questão de pesquisa formal. O objetivo declarado é \"analisar o aspecto processual da validade na pesquisa qualitativa\". Os autores também colocam uma pergunta retórica para introduzir o argumento: por que o pesquisador deveria adotar uma abordagem processual, e não uma abordagem tradicional de validade.",
+  "theories": [
+   {
+    "name": "Abordagem/visão processual (análise processual)",
+    "tradition": "Estudos organizacionais e filosofias de processo, com raízes citadas na filosofia do devir, nas teorias sistêmicas e cibernéticas e nas teorias pós-estruturalistas",
+    "role": "Sustenta a tese central do artigo: a validade qualitativa deve ser construída ao longo de todo o processo de pesquisa, e não verificada por um teste final. Pettigrew define a abordagem processual como busca temporal e interconectada por explicações holísticas. Mintzberg a descreve como um conjunto de elementos mutuamente sustentadores e adaptáveis ao contexto.",
+    "source_refs": [
+     "p.7/L282-287",
+     "p.8/L311-319",
+     "p.9/L359-365"
+    ]
+   },
+   {
+    "name": "Trustworthiness (critérios de Lincoln e Guba)",
+    "tradition": "Pesquisa qualitativa/naturalística",
+    "role": "Alternativa ao termo validade: credibilidade, transferibilidade, dependência e confirmabilidade. Segundo Onwuegbuzie e Johnson, os três primeiros correspondem a validade interna, validade externa e confiabilidade, e o quarto à objetividade. Os autores alinham a ideia de ausência de teste único com essa definição.",
+    "source_refs": [
+     "p.6/L209-218",
+     "p.8/L296-299"
+    ]
+   },
+   {
+    "name": "Tipologia de validade de Maxwell (1992)",
+    "tradition": "Pesquisa qualitativa",
+    "role": "Apresenta cinco tipos de validade (descritiva, interpretativa, teórica, generalização e avaliativa), dos quais os três primeiros são os mais importantes para estudos qualitativos. Fundamenta a revisão sobre as versões qualitativas de validade.",
+    "source_refs": [
+     "p.5/L170-172",
+     "p.5/L173-195",
+     "p.6/L196-208"
+    ]
+   }
+  ],
+  "theory_verdicts": [
+   {
+    "item_id": "T1",
+    "name": "Trustworthiness (credibilidade, transferibilidade, dependabilidade, confirmabilidade)",
+    "verdict": "discusses",
+    "source_refs": [
+     "p.6/L209-218",
+     "p.8/L297-299"
+    ],
+    "quote": "",
+    "note": "Apresenta os quatro critérios de Lincoln e Guba e o que cada um substitui; relaciona a abordagem processual à definição de trustworthiness. Não estrutura o argumento."
+   },
+   {
+    "item_id": "T2",
+    "name": "Tipologia de validades de Maxwell (descritiva, interpretativa, teórica, generalização, avaliativa)",
+    "verdict": "discusses",
+    "source_refs": [
+     "p.5/L171-190",
+     "p.6/L196-208"
+    ],
+    "quote": "",
+    "note": "Descreve em detalhe os cinco tipos de validade de Maxwell, mas na revisão de literatura, sem estruturar o modelo."
+   },
+   {
+    "item_id": "T3",
+    "name": "Abordagem processual / filosofia do processo",
+    "verdict": "uses",
+    "source_refs": [
+     "p.7/L285-287",
+     "p.8/L300-326",
+     "p.9/L352-358"
+    ],
+    "quote": "",
+    "note": "A abordagem processual é a tese central e estrutura o modelo (Figura 1, etapas A-E, recursividade)."
+   },
+   {
+    "item_id": "T4",
+    "name": "Estratégias de verificação durante a pesquisa (Morse et al.)",
+    "verdict": "uses",
+    "source_refs": [
+     "p.8/L300-304",
+     "p.10/L396-404"
+    ],
+    "quote": "",
+    "note": "Morse et al. embasam o argumento contra critérios apenas post hoc e fundamentam a Tabela 1 de medidas durante a pesquisa."
+   },
+   {
+    "item_id": "T5",
+    "name": "Triangulação",
+    "verdict": "uses",
+    "source_refs": [
+     "p.6/L222-234",
+     "p.10/L412-414",
+     "p.11/L471-476"
+    ],
+    "quote": "",
+    "note": "Triangulação é descrita na revisão e aplicada como medida de validade no caso ilustrativo (triangulação de dados e teórica)."
+   },
+   {
+    "item_id": "T6",
+    "name": "Saturação de dados",
+    "verdict": "uses",
+    "source_refs": [
+     "p.6/L238-242",
+     "p.11/L474-478"
+    ],
+    "quote": "",
+    "note": "A saturação é discutida na revisão e aplicada como medida de validade na ilustração (Tabela 1, 'gold standard')."
+   },
+   {
+    "item_id": "T7",
+    "name": "Os cinco critérios de Paiva, Leão & Mello",
+    "verdict": "discusses",
+    "source_refs": [
+     "p.6/L219-225",
+     "p.6/L235-242",
+     "p.7/L245-269"
+    ],
+    "quote": "",
+    "note": "Os cinco critérios são expostos um a um; a ilustração prática usa vários deles (triangulação, saturação, descrição, feedback), mas o modelo não se estrutura neles."
+   },
+   {
+    "item_id": "T8",
+    "name": "Descrição densa (thick description)",
+    "verdict": "discusses",
+    "source_refs": [
+     "p.7/L245-248",
+     "p.10/L416"
+    ],
+    "quote": "",
+    "note": "A descrição densa aparece como critério, com citação de Geertz e uso na Tabela 1, mas sem desenvolvimento teórico próprio."
+   },
+   {
+    "item_id": "T9",
+    "name": "Validade em métodos mistos / framework unificado",
+    "verdict": "discusses",
+    "source_refs": [
+     "p.7/L275-281"
+    ],
+    "quote": "",
+    "note": "Menciona os esforços de métodos mistos por um framework unificador e os critica por não tratarem a questão principal."
+   },
+   {
+    "item_id": "T10",
+    "name": "Reflexividade crítica e o papel do pesquisador",
+    "verdict": "discusses",
+    "source_refs": [
+     "p.8/L305-310",
+     "p.11/L452-453",
+     "p.12/L517-520"
+    ],
+    "quote": "",
+    "note": "Reflexividade crítica e co-participação do pesquisador sustentam a necessidade da validade processual; é um argumento de apoio, não o eixo."
+   },
+   {
+    "item_id": "T11",
+    "name": "Peer review como garantia de validade",
+    "verdict": "discusses",
+    "source_refs": [
+     "p.11/L479-489"
+    ],
+    "quote": "",
+    "note": "A revisão por pares é citada como pilar da ciência e aplicada como medida ex post na etapa final do caso."
+   },
+   {
+    "item_id": "T12",
+    "name": "Big data e IA na pesquisa qualitativa",
+    "verdict": "does_not_use",
+    "source_refs": [],
+    "quote": "",
+    "note": "Big data e IA aparecem em uma menção breve (p.5/L143-150), sem papel no argumento."
+   },
+   {
+    "item_id": "T13",
+    "name": "Grounded theory (Glaser & Strauss)",
+    "verdict": "does_not_use",
+    "source_refs": [],
+    "quote": "",
+    "note": "Grounded theory não é mobilizada; há só referência a método comparativo constante nas referências."
+   },
+   {
+    "item_id": "T14",
+    "name": "Metodologia Gioia (estrutura de dados 1ª/2ª ordem)",
+    "verdict": "does_not_use",
+    "source_refs": [],
+    "quote": "",
+    "note": ""
+   },
+   {
+    "item_id": "T15",
+    "name": "Teoria institucional / isomorfismo",
+    "verdict": "does_not_use",
+    "source_refs": [],
+    "quote": "",
+    "note": ""
+   }
+  ],
+  "key_concepts": [
+   {
+    "concept": "Validade processual",
+    "definition": "Visão segundo a qual a validade na pesquisa qualitativa não é produto de um teste isolado, mas um processo contínuo construído da concepção do projeto até a publicação, com cinco passos (A a E) recursivos.",
+    "quote": "in qualitative studies, validity cannot be seen as a product or something isolated.",
+    "source_refs": [
+     "p.8",
+     "p.9"
+    ]
+   },
+   {
+    "concept": "Tipos de validade em estudos qualitativos (Maxwell)",
+    "definition": "Tipologia de cinco formas de validade: descritiva, interpretativa, teórica, generalização e avaliativa. As três primeiras são consideradas as mais importantes para estudos qualitativos.",
+    "quote": "Maxwell (1992) identified five different types of validity: descriptive, interpretive, theoretical, generalization and evaluative.",
+    "source_refs": [
+     "p.5",
+     "p.6"
+    ]
+   },
+   {
+    "concept": "Trustworthiness (confiabilidade/credibilidade da pesquisa)",
+    "definition": "Termo proposto em substituição a validade e confiabilidade na pesquisa qualitativa. Lincoln e Guba o operacionalizam em credibilidade, transferibilidade, dependência e confirmabilidade.",
+    "quote": "These authors proposed specific criteria to be used as a guideline to trustworthiness: credibility, transferability, dependability and confirmability.",
+    "source_refs": [
+     "p.6"
+    ]
+   },
+   {
+    "concept": "Triangulação e saturação de dados",
+    "definition": "Triangulação é a inter-relação de informações obtidas de diferentes fontes para ampliar a compreensão e a confiabilidade dos resultados. Saturação é a amostragem e análise de dados até que não surjam novos dados e os conceitos da teoria estejam bem desenvolvidos. Ambos são critérios operacionais de validade.",
+    "quote": "The researcher has continued sampling and analyzing data until no new data appear and all concepts in the theory are well-developed.",
+    "source_refs": [
+     "p.6",
+     "p.11"
+    ]
+   }
+  ],
+  "methodology": {
+   "study_type": "teórico-conceitual (artigo \"how to\"), com ilustração prática baseada em pesquisa qualitativa prévia de um dos coautores",
+   "design": "Artigo estruturado em quatro partes: (1) descrição da validade de origem quantitativa; (2) revisão das versões de validade aplicadas a estudos qualitativos; (3) discussão que culmina na proposição de uma abordagem processual de validade, com cinco passos (A a E) e recursividade entre B-C-D e D-E-A; (4) ilustração com a pesquisa de doutorado de um dos coautores (Hayashi, 2011) sobre os elos da cadeia produtiva do vinho de uma das maiores vinícolas brasileiras. A pesquisa ilustrada é qualitativa, com intenções descritivas, e envolveu 45 entrevistados. O artigo em si não reporta amostra própria, por isso sample_size é null.",
+   "sample_type": "Não aplicável ao artigo teórico. Na pesquisa ilustrada, entrevistados da cadeia do vinho (45 pessoas) e observação não participante com representantes comerciais e um lojista.",
+   "sample_size": null,
+   "sector": "Vitivinicultura (cadeia produtiva do vinho no Brasil)",
+   "period": "Não informado para a coleta da pesquisa ilustrada. O texto cita apenas imersão prévia de três meses como observador participante em uma loja de vinhos em Porto Alegre. O artigo é de 2019 e a tese ilustrada, de 2011.",
+   "methods": [
+    "Revisão da literatura sobre validade e confiabilidade quantitativa e qualitativa",
+    "Discussão conceitual e proposição do modelo processual em cinco passos (A a E)",
+    "Ilustração com pesquisa de doutorado (Hayashi, 2011): entrevistas semiestruturadas com 45 pessoas, gravadas, transcritas e codificadas",
+    "Observação não participante na vinícola, com representantes comerciais e um lojista",
+    "Imersão prévia no campo: três meses como observador participante em uma loja de vinhos, antes da coleta",
+    "Teste piloto do questionário semiestruturado em empresa com características semelhantes",
+    "Triangulação de dados (método único, estudo de caso) e triangulação teórica",
+    "Exposição prolongada no campo (mais de 40 entrevistas) até certo nível de saturação",
+    "Descrição rica e detalhada do campo, com feedback de informantes e de especialistas do setor",
+    "Apresentação de dois artigos em conferência internacional, com feedback usado para refinar a discussão dos resultados",
+    "Revisão por pares: três pesquisadores independentes (dois doutorandos em Administração e um doutor em Agronegócio) analisaram criticamente a tese, e as críticas foram discutidas com o pesquisador até a resolução ou satisfação dos envolvidos"
+   ],
+   "analysis_note": "As medidas de validade da pesquisa ilustrada foram organizadas por estágio (antes da coleta, durante a coleta e análise, após a análise) e relacionadas aos passos A a E do modelo (Tabela 1). Há uma inconsistência interna: o texto atribui a revisão por pares ao estágio D, enquanto a Tabela 1 associa D-E às ações pós-análise. Não há análise estatística nem teste empírico do modelo, que é apresentado apenas de forma ilustrativa.",
+   "source_refs": [
+    "p.4/L117-123",
+    "p.9/L338-358",
+    "p.9/L382-383",
+    "p.10/L384-395",
+    "p.10/L405-432",
+    "p.10/L433-439",
+    "p.11/L459-465",
+    "p.11/L471-489"
+   ]
+  },
+  "main_findings": [
+   {
+    "finding": "Na pesquisa qualitativa, a validade deve ser entendida como um processo construído continuamente ao longo de toda a pesquisa, e não como resultado isolado de um teste, de métricas ou de medidas preventivas.",
+    "type": "proposition",
+    "quote": "Thus, validity is something that is being constantly built throughout the research and not the isolated result of a test, metrics or preventive measures (Figure 1).",
+    "source_refs": [
+     "p.8"
+    ]
+   },
+   {
+    "finding": "A operacionalização processual da validade compreende cinco passos: (A) atenção ao projeto de pesquisa; (B) organização da coleta de dados; (C) codificação e análise; (D) análise com múltiplas fontes; (E) discussão dos resultados e retorno à teoria. O processo é recursivo, em especial entre B, C e D e entre D, E e A.",
+    "type": "model",
+    "quote": "This process is recursive, particularly between steps B, C and D and between steps D, E and A.",
+    "source_refs": [
+     "p.9"
+    ]
+   },
+   {
+    "finding": "A revisão da literatura mostra grande diversidade terminológica e de critérios sobre validade qualitativa (por exemplo, dezessete termos identificados por Dellinger e Leech). Os autores concluem que a validade é um atributo necessário da pesquisa qualitativa e que essa variedade indica a necessidade de novas formas de organizar o tema.",
+    "type": "proposition",
+    "quote": "we concluded that validity is a necessary attribute of qualitative research",
+    "source_refs": [
+     "p.5",
+     "p.7"
+    ]
+   },
+   {
+    "finding": "Apoiando-se em Morse et al. (2002), os autores sustentam que a qualidade da pesquisa não pode ser assegurada apenas por medidas post hoc. As estratégias de verificação devem ser incorporadas ao processo de investigação.",
+    "type": "proposition",
+    "quote": "the quality of research cannot be assured only with post hoc measures.",
+    "source_refs": [
+     "p.10"
+    ]
+   },
+   {
+    "finding": "Na pesquisa ilustrativa sobre a cadeia do vinho, a validade foi buscada em vários estágios por meio de medidas como imersão prévia, teste piloto, triangulação de dados e teórica, descrição rica do campo, feedback de informantes e especialistas, exposição prolongada, saturação, exposição em evento científico e revisão por pares.",
+    "type": "empirical",
+    "quote": "In this research, validity was assured by several techniques and at several research stages, not only in the phase called evaluative or post hoc.",
+    "source_refs": [
+     "p.10",
+     "p.11"
+    ]
+   },
+   {
+    "finding": "A participação em conferência internacional (dois artigos aprovados) e a revisão por três pesquisadores independentes serviram para refinar a discussão dos resultados da tese. Segundo o resumo, isso corroborou a qualidade da abordagem processual e dos resultados obtidos.",
+    "type": "empirical",
+    "quote": "Additionally, the participation and feedback received during the conference served to refine the thesis discussion of the results further.",
+    "source_refs": [
+     "p.2",
+     "p.11"
+    ]
+   },
+   {
+    "finding": "Nas considerações finais, os autores afirmam que a validade processual deixa de ser um produto verificado ao final por testes numéricos e passa a funcionar como instrumento de aprendizado do pesquisador, equilibrando criatividade e rigor.",
+    "type": "proposition",
+    "quote": "Validity ceases to be a product that is verified only at the end using numerical tests and begins to serve as a learning instrument for the researcher himself.",
+    "source_refs": [
+     "p.12"
+    ]
+   }
+  ],
+  "contribution": {
+   "theoretical": "Propõe uma visão processual da validade em pesquisa qualitativa, apresentada como alternativa à ideia de validade como produto de um teste único ou de uma etapa final. Articula a revisão de tipologias e critérios de validade qualitativa (Maxwell; Lincoln e Guba; Paiva et al.) com a perspectiva processual dos estudos organizacionais e com um modelo de cinco passos recursivos (A a E). Defende que a abordagem pode exigir novos paradigmas e se alinha a ontologias processuais da literatura organizacional.",
+   "practical": "Oferece ao pesquisador qualitativo um conjunto de ações concretas, ilustradas na pesquisa sobre a cadeia do vinho, distribuídas antes, durante e depois da coleta: imersão prévia, teste piloto, triangulação, saturação, feedback de informantes, exposição em evento científico e revisão por pares. Destaca a transparência em todas as etapas e o tempo e o trabalho recursivo necessários para resultados maduros. Recomenda mais estudos com foco primário em validade."
+  }
+ }
+}
