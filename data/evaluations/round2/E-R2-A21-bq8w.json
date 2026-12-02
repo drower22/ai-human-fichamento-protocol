@@ -1,0 +1,96 @@
+{
+  "kind": "evaluation",
+  "judge_id": "bq8w",
+  "round": 2,
+  "article_id": "A21",
+  "consent": "aceito",
+  "scores": {
+    "A": {
+      "executive_summary": 5,
+      "research_question": 3,
+      "theories": 7,
+      "key_concepts": 4,
+      "methodology": 4,
+      "main_findings": 3,
+      "contribution": 3
+    },
+    "B": {
+      "executive_summary": 7,
+      "research_question": 7,
+      "theories": 7,
+      "key_concepts": 6,
+      "methodology": 7,
+      "main_findings": 7,
+      "contribution": 7
+    }
+  },
+  "qualitative": {
+    "A": {
+      "question_would_ask": "Questionaria o problema/objetivo de pesquisa e as contribuições, me parece uma leitura superficial do que realmente o artigo se propõe.",
+      "missing": "O fichamento A criou um problema/objetivo, não sendo fiel ao artigo, confundiu contribuição com a problemática. Nos conceitos chaves esqueceu elementos importantes como hibridimos, declarado e não declarado. Nos achados, reduziu o estudo a enculturação, quando na verdade a contribuição é a recursividade."
+    },
+    "B": {
+      "question_would_ask": "Não, um excelente fichamento.",
+      "missing": "A unica questão que faltou foi a respeito do conceito chave de teatro como prática social."
+    },
+    "preferred": "B",
+    "why": "O fichamento B é fiel ao artigo e ao que propus, compreendeu bem as contribuições e a forma como o estudo foi conduzido. o fichamento A não corresponde a uma leitura atenta do estudo.",
+    "confidence": "alta"
+  },
+  "error_taxonomy": {
+    "A": {
+      "by_section": {
+        "executive_summary": {
+          "codes": [
+            "omission",
+            "misinterpretation"
+          ],
+          "other_note": ""
+        },
+        "research_question": {
+          "codes": [
+            "hallucination"
+          ],
+          "other_note": ""
+        },
+        "key_concepts": {
+          "codes": [
+            "omission"
+          ],
+          "other_note": ""
+        },
+        "methodology": {
+          "codes": [
+            "omission"
+          ],
+          "other_note": ""
+        },
+        "main_findings": {
+          "codes": [
+            "omission"
+          ],
+          "other_note": ""
+        },
+        "contribution": {
+          "codes": [
+            "omission"
+          ],
+          "other_note": ""
+        }
+      },
+      "note": ""
+    },
+    "B": {
+      "by_section": {
+        "key_concepts": {
+          "codes": [
+            "omission"
+          ],
+          "other_note": ""
+        }
+      },
+      "note": ""
+    }
+  },
+  "notes": ""
+}
