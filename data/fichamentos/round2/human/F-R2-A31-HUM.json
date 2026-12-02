@@ -1,0 +1,228 @@
+{
+  "article_id": "A31",
+  "participant_id": "S12",
+  "consent": "aceito",
+  "elapsed_minutes": 180,
+  "full_name": "Rafael Bittencourt Riscarolli",
+  "age": "36",
+  "gender": "Masculino",
+  "program": "Doutorado",
+  "executive_summary": "Problema: Revisar criticamente o corpo de pesquisa da estratégica como prática\nAbordagem teórica: Estratégia como prática\nMétodo: Revisão crítica.\nAchados e contribuições: Apresentação de uma tipologia com nove domínios sobre o desenvolvimento das pesquisas em estratégia como prática, baseado na forma como os autores conceituam praticantes e praxis. Mapeamento dos vários conceitos de práticas que formam o campo de pesquisa da estratégia como prática. Propõe uma agenda de pesquisa para desenvolvimento do conceito de práxis estratégica.",
+  "research_question": "Como foi a evolução do campo de pesquisa da Estratégia como Prática até agora, quais são as definições usadas para seus principais conceitos e quais são as agendas de pesquisa futura?",
+  "theory_verdicts": [
+    {
+      "item_id": "T1",
+      "name": "Strategy-as-practice: practitioners, practices e praxis",
+      "verdict": "uses",
+      "source_refs": [],
+      "quote": "",
+      "note": ""
+    },
+    {
+      "item_id": "T2",
+      "name": "Teoria social da prática (bundles, sociomaterialidade, corpo)",
+      "verdict": "uses",
+      "source_refs": [],
+      "quote": "",
+      "note": ""
+    },
+    {
+      "item_id": "T3",
+      "name": "Praxis como síntese dialética micro-macro (Sztompka)",
+      "verdict": "discusses",
+      "source_refs": [],
+      "quote": "",
+      "note": ""
+    },
+    {
+      "item_id": "T4",
+      "name": "Pesquisa de processo em estratégia (process tradition)",
+      "verdict": "discusses",
+      "source_refs": [],
+      "quote": "",
+      "note": ""
+    },
+    {
+      "item_id": "T5",
+      "name": "RBV e dynamic capabilities",
+      "verdict": "discusses",
+      "source_refs": [],
+      "quote": "",
+      "note": ""
+    },
+    {
+      "item_id": "T6",
+      "name": "Práticas discursivas / virada linguística",
+      "verdict": "discusses",
+      "source_refs": [],
+      "quote": "",
+      "note": ""
+    },
+    {
+      "item_id": "T7",
+      "name": "Episódios estratégicos: reuniões e workshops como práticas",
+      "verdict": "discusses",
+      "source_refs": [],
+      "quote": "",
+      "note": ""
+    },
+    {
+      "item_id": "T8",
+      "name": "Institucionalização da estratégia e teoria institucional",
+      "verdict": "discusses",
+      "source_refs": [],
+      "quote": "",
+      "note": ""
+    },
+    {
+      "item_id": "T9",
+      "name": "Sensemaking organizacional",
+      "verdict": "does_not_use",
+      "source_refs": [],
+      "quote": "",
+      "note": ""
+    },
+    {
+      "item_id": "T10",
+      "name": "Etnometodologia e análise conversacional",
+      "verdict": "discusses",
+      "source_refs": [],
+      "quote": "",
+      "note": ""
+    },
+    {
+      "item_id": "T11",
+      "name": "Mecanismos generativos e métodos comparativos para outcomes",
+      "verdict": "discusses",
+      "source_refs": [],
+      "quote": "",
+      "note": ""
+    },
+    {
+      "item_id": "T12",
+      "name": "Identidade do estrategista",
+      "verdict": "does_not_use",
+      "source_refs": [],
+      "quote": "",
+      "note": ""
+    },
+    {
+      "item_id": "T13",
+      "name": "Teoria da estruturação (Giddens) e agência-estrutura",
+      "verdict": "does_not_use",
+      "source_refs": [],
+      "quote": "",
+      "note": ""
+    },
+    {
+      "item_id": "T14",
+      "name": "Teoria ator-rede",
+      "verdict": "does_not_use",
+      "source_refs": [],
+      "quote": "",
+      "note": ""
+    },
+    {
+      "item_id": "T15",
+      "name": "Teoria da atividade (activity theory)",
+      "verdict": "does_not_use",
+      "source_refs": [],
+      "quote": "",
+      "note": ""
+    }
+  ],
+  "theories": [],
+  "key_concepts": [
+    {
+      "concept": "strategy",
+      "definition": "“as a situated, socially accomplished activity” (p.5 L111)",
+      "quote": "",
+      "source_refs": [
+        "p.5 L111"
+      ]
+    },
+    {
+      "concept": "strategizing",
+      "definition": "“while strategizing comprises those actions, interactions and negotiations of multiple actors and the situated practices that they draw upon in accomplishing that activity” (p.5 L112 - L113",
+      "quote": "",
+      "source_refs": [
+        "p.5 L112",
+        "L113"
+      ]
+    },
+    {
+      "concept": "practitioners",
+      "definition": "“those people who do the work of strategy” (p.5 L115)",
+      "quote": "",
+      "source_refs": [
+        "p.5 L115"
+      ]
+    },
+    {
+      "concept": "practices",
+      "definition": "“the social, symbolic and material tools through which strategy work is done” (p.5 L116)",
+      "quote": "",
+      "source_refs": [
+        "p.5 L116"
+      ]
+    },
+    {
+      "concept": "praxis",
+      "definition": "“the flow of activity in which strategy is accomplished” (p.5 L117)",
+      "quote": "",
+      "source_refs": [
+        "p.5 L117"
+      ]
+    }
+  ],
+  "methodology": {
+    "study_type": "revisão",
+    "design": "Revisão bibliográfica critica co proposição de estruturas de classificações futuras de pesquisa e com proposição de agendas de pesquisa futuras",
+    "sample_type": "",
+    "sample_size": null,
+    "sector": "Estudos sobre estratéia como prática que citam um dos 5 trabalhos selecionados como as principais bases teóricas",
+    "period": "",
+    "methods": [],
+    "analysis_note": "",
+    "source_refs": []
+  },
+  "main_findings": [
+    {
+      "finding": "Proposição dos nove domínios de pesquisa em estratégia como prática com base no cruzamento entre praticantes e práxis",
+      "type": "model",
+      "quote": "",
+      "source_refs": []
+    },
+    {
+      "finding": "Ênfase das pesquisas em descrever as atividades estratégicas",
+      "type": "empirical",
+      "quote": "",
+      "source_refs": []
+    }
+  ],
+  "contribution": {
+    "theoretical": "Os autores organizam o conhecimento produzido pelo campo da Estratégia como Prática, reforçam os estudos como um campo do conhecimeno ao compilar definições sobre seus princiapis conceitos e a forma com os pesquisadores da área os utilizam.",
+    "practical": "."
+  },
+  "self_assessment": {
+    "executive_summary": 4,
+    "research_question": 3,
+    "theories": 4,
+    "key_concepts": 4,
+    "methodology": 4,
+    "main_findings": 4,
+    "contribution": 4
+  },
+  "reflection_log": {
+    "q1": "A barreira da língua é uma dificuldade que me fez demorar mais tempo para ler o mesmo artigo que eu leria mais rápido se estivesse na minha língua vernácula. O texto em lingua estrangeira pode ter me levado a entender algum conceito de forma errada ou não te deixado claro alguma ideia.",
+    "q2": "Dá bastante trabalho separar a informação pedida e ainda copiar o código (p.N Lnnn) dela.",
+    "q3": "Não mudaria nada. Persebi que fui aumentando a habilidade em coletar as informações específicas no formato que esse fichamento pede que façamos a medida que fui fichando mais vezes.",
+    "q4": "Usei as ferramentas de busca do drive (Ctrl + F), usei duas telas de computador."
+  },
+  "r2_warmup": {
+    "r1_article": "A13",
+    "pair_preference": "B",
+    "learned": "A IA tem maior capacidade para buscar, selecionar e juntar informações que eu. Particularmente, a minha questão de pesquisa ficou melhor que a feita pela IA, pois a pergunta de pesquisa não estava explícita no texto, exigia interpretação e criatividade para formulá-la. \nVisivelmente eu comecei bem o fichamento, mas \"cansei\" no meio para frente e fichei informações mais curtas e menos completas que a IA. A IA não cansa e é mais rápida. Na parte do fichamento que falamos sobre o \"uso ou não das teorias\", eu descordo da informação prestatada pela IA, acho que Drifting da tecnologia e Dualidade da tecnologia estão presentes no texto e são importantes para demonstrar as conclusões apresentadas pelos autores.",
+    "redo": "O fichamento da IA está mais completo e com mais informações que o meu. Se tivesse tempo disponível, para melhorar o fichamento, faria mais completa a parte dos conceitos-chave e dos achados de pesquisa."
+  }
+}

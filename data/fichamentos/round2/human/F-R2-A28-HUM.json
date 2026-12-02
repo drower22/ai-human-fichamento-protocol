@@ -1,0 +1,190 @@
+{
+  "article_id": "A28",
+  "participant_id": "S14",
+  "consent": "aceito",
+  "elapsed_minutes": 100,
+  "full_name": "Arthur Lezan Fernandes",
+  "age": "25",
+  "gender": "Masculino",
+  "program": "Mestrado",
+  "executive_summary": "As conversas são as bases fundamentais das organizações no contexto que podem gerar mudanças no processo da organização, são a base das decisões diárias e que moldam as estratégias da mesma. É necessário entender que principalmente na gestão da organização é por via oral em que os principais debates ocorrem na organização. Muito desses diálogos geram as estratégias baseadas em práticas, pois muito desses diálogos formulam novas estratégias ou podem alterar as já existentes. O estudo visa compreender de qual maneira diálogos reflexivos alteram a rotina organizacional, e como eles afetam as estratégias da organização de maneira direta ou indireta.",
+  "research_question": "Como as conversas reflexivas afetam as estratégias organizacionais?",
+  "theory_verdicts": [
+    {
+      "item_id": "T1",
+      "name": "Rotinas na visão prática (ostensivo × performativo)",
+      "verdict": "does_not_use",
+      "source_refs": [],
+      "quote": "",
+      "note": ""
+    },
+    {
+      "item_id": "T2",
+      "name": "Talk como ação e reflexão coletiva",
+      "verdict": "uses",
+      "source_refs": [],
+      "quote": "in this paper we examine the role of reflective talk in how routines change. We argue that talk enables routine participants _to collectively reflect on the routine and work out new ways of enacting it.",
+      "note": ""
+    },
+    {
+      "item_id": "T3",
+      "name": "Modelo evolucionário de mudança endógena de rotinas (variação e retenção seletiva)",
+      "verdict": "does_not_use",
+      "source_refs": [],
+      "quote": "",
+      "note": ""
+    },
+    {
+      "item_id": "T4",
+      "name": "O 'paradoxo do mundo (n)unca mutável' — consistência e mudança",
+      "verdict": "discusses",
+      "source_refs": [],
+      "quote": "The performative and ostensive aspects represent the two sides of the \"paradox of the n ever changing world_ Cohen 2007 p. 781",
+      "note": ""
+    },
+    {
+      "item_id": "T5",
+      "name": "Reflexão grupal e aprendizagem em equipe na mudança de rotinas",
+      "verdict": "discusses",
+      "source_refs": [],
+      "quote": "manufacturing company. Edmondson and her colleagues 2001 p. 705",
+      "note": ""
+    },
+    {
+      "item_id": "T6",
+      "name": "Sensemaking coletivo",
+      "verdict": "discusses",
+      "source_refs": [],
+      "quote": "it has been shown to enable collective sensemaking collective learning and more generally collective reflection Garud et al. 2011 Rerup 2009 Weick et al. 2005 .",
+      "note": ""
+    },
+    {
+      "item_id": "T7",
+      "name": "Effortful accomplishment e reflexividade nas rotinas",
+      "verdict": "does_not_use",
+      "source_refs": [],
+      "quote": "",
+      "note": ""
+    },
+    {
+      "item_id": "T8",
+      "name": "Espaços institucionalizados de reflexão (episódios estratégicos, debriefings)",
+      "verdict": "discusses",
+      "source_refs": [],
+      "quote": "It has also been observed that routine participants often talk about the routine's pattern which allows them to collectively work out new ways of performing the routine. For example Edmondson et al.",
+      "note": ""
+    },
+    {
+      "item_id": "T9",
+      "name": "Rotinas como memória procedimental e SOPs",
+      "verdict": "does_not_use",
+      "source_refs": [],
+      "quote": "",
+      "note": ""
+    },
+    {
+      "item_id": "T10",
+      "name": "Gêneros de comunicação organizacional",
+      "verdict": "does_not_use",
+      "source_refs": [],
+      "quote": "",
+      "note": ""
+    },
+    {
+      "item_id": "T11",
+      "name": "Poder e política na reflexão coletiva",
+      "verdict": "does_not_use",
+      "source_refs": [],
+      "quote": "",
+      "note": ""
+    },
+    {
+      "item_id": "T12",
+      "name": "Análise crítica do discurso / aspectos linguísticos",
+      "verdict": "does_not_use",
+      "source_refs": [],
+      "quote": "",
+      "note": ""
+    },
+    {
+      "item_id": "T13",
+      "name": "Isomorfismo institucional",
+      "verdict": "does_not_use",
+      "source_refs": [],
+      "quote": "",
+      "note": ""
+    },
+    {
+      "item_id": "T14",
+      "name": "Teoria ator-rede",
+      "verdict": "does_not_use",
+      "source_refs": [],
+      "quote": "",
+      "note": ""
+    },
+    {
+      "item_id": "T15",
+      "name": "Visão baseada em recursos (RBV)",
+      "verdict": "does_not_use",
+      "source_refs": [],
+      "quote": "",
+      "note": ""
+    }
+  ],
+  "theories": [],
+  "key_concepts": [
+    {
+      "concept": "Dialogo corporativo",
+      "definition": "É a base contextual do artigo, sobre como os diálogos são fundamentais para a organização.",
+      "quote": "",
+      "source_refs": []
+    }
+  ],
+  "methodology": {
+    "study_type": "empírico",
+    "design": "Estudo de caso único exploratório e análise documental",
+    "sample_type": "Profissionais de empresa",
+    "sample_size": null,
+    "sector": "Farmaceutica",
+    "period": "Não localizei o período abrangido dos documentos",
+    "methods": [
+      "entrevistas semiestruturadas",
+      "análise documental"
+    ],
+    "analysis_note": "",
+    "source_refs": []
+  },
+  "main_findings": [
+    {
+      "finding": "As conversas reflexivas afetam a rotina organização e resolver os problemas organizacionais de maneira mais breve.",
+      "type": "empirical",
+      "quote": "How reflective talk facilitates routine change: In this instance reflective talk facilitates the flexible adaptation of the specific performance by enabling the participants to solve the problem of having to send an unusual number of shipments to the United States by taking advantage of John's travel. Jointly reflecting on the situated actions the performative aspect allows John Chris and Susan to develop an elaborate idea of how John can take the 30 individual shipments with him. By introducing other relevant aspects of the performance e.g. the free samples need to be put into a box the participants recreate the established pattern to the greatest extent possible. They also recognize the idiosyncratic nature of this variation as Chris's offer to pay for the admission fee to Disney World for John and his partner shows.",
+      "source_refs": []
+    }
+  ],
+  "contribution": {
+    "theoretical": "O impacto das conversas na orgnaização não podem ser ignorados.",
+    "practical": "A compreensão de como essas conversas podem impactar as rotinas organizacionais de maneira positiva ou negativa"
+  },
+  "self_assessment": {
+    "executive_summary": 4,
+    "research_question": 6,
+    "theories": 6,
+    "key_concepts": 6,
+    "methodology": 6,
+    "main_findings": 5,
+    "contribution": 5
+  },
+  "reflection_log": {
+    "q1": "O tema é interessante, nunca tinha pensando sobre o impacto que algo aparentemente tão banal tem na organizão",
+    "q2": "Eu acredito que o artigo poderia explicar melhor os documentos utilizados para a pesquisa.",
+    "q3": "Faria uma abordagem focando nos principais pontos, sem ler tudo, pois em alguns trechos me confundiu.",
+    "q4": "Não."
+  },
+  "r2_warmup": {
+    "r1_article": "A12",
+    "pair_preference": "A",
+    "learned": "Que a área do SAP apresenta uma forte ambiguidade em suas leituras, sem uma definição clara ou que seja absoluta.",
+    "redo": "Teria feito com mais clareza, alguns pontos eu não entendi do texto."
+  }
+}
