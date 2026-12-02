@@ -1,0 +1,77 @@
+{
+  "kind": "evaluation",
+  "judge_id": "bq8w",
+  "round": 2,
+  "article_id": "A22",
+  "consent": "aceito",
+  "scores": {
+    "A": {
+      "executive_summary": 7,
+      "research_question": 7,
+      "theories": 3,
+      "key_concepts": 4,
+      "methodology": 7,
+      "main_findings": 6,
+      "contribution": 7
+    },
+    "B": {
+      "executive_summary": 7,
+      "research_question": 7,
+      "theories": 5,
+      "key_concepts": 6,
+      "methodology": 7,
+      "main_findings": 7,
+      "contribution": 7
+    }
+  },
+  "qualitative": {
+    "A": {
+      "question_would_ask": "Conceitos chaves (há uma interpretação equivocada) e achados.",
+      "missing": "Os conceitos chaves há invenção de um mesmo conceito associado a outras palavras. Nas Teorias o fichamento coloca como 'não usa' teorias que são fundamentais ao estudo."
+    },
+    "B": {
+      "question_would_ask": "Os conceitos chave e as Teorias mobilizadas.",
+      "missing": "Nos conceitos chave o fichamento não aborda a ideologia, fundamental ao estudo. Nos conceitos chave falta financeirização da educação que também é a base."
+    },
+    "preferred": "B",
+    "why": "O fichamento B compreendeu o artigo, há uma leitura profunda e fiel, bem como o entendimento das contribuições.",
+    "confidence": "alta"
+  },
+  "error_taxonomy": {
+    "A": {
+      "by_section": {
+        "theories": {
+          "codes": [
+            "hallucination"
+          ],
+          "other_note": ""
+        },
+        "key_concepts": {
+          "codes": [
+            "misinterpretation"
+          ],
+          "other_note": ""
+        },
+        "main_findings": {
+          "codes": [
+            "omission"
+          ],
+          "other_note": ""
+        }
+      },
+      "note": ""
+    },
+    "B": {
+      "by_section": {
+        "key_concepts": {
+          "codes": [
+            "omission"
+          ],
+          "other_note": ""
+        }
+      },
+      "note": ""
+    }
+  },
+  "notes": ""
+}
