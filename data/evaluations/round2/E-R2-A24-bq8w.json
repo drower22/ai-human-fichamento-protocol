@@ -1,0 +1,58 @@
+{
+  "kind": "evaluation",
+  "judge_id": "bq8w",
+  "round": 2,
+  "article_id": "A24",
+  "consent": "aceito",
+  "scores": {
+    "A": {
+      "executive_summary": 7,
+      "research_question": 7,
+      "theories": 7,
+      "key_concepts": 7,
+      "methodology": 7,
+      "main_findings": 7,
+      "contribution": 6
+    },
+    "B": {
+      "executive_summary": 7,
+      "research_question": 7,
+      "theories": 5,
+      "key_concepts": 5,
+      "methodology": 7,
+      "main_findings": 7,
+      "contribution": 4
+    }
+  },
+  "qualitative": {
+    "A": {
+      "question_would_ask": "As contribuições teóricas.",
+      "missing": "O fichamento A esquece uma contribuição primordial do artigo: a conexão via tradução entre diferentes níveis analiticos."
+    },
+    "B": {
+      "question_would_ask": "Teorias, conceitos chave e contribuições práticas.",
+      "missing": "O fichamento B trata alguns conceitos como teorias, bem como nomeia erronamente, por exemplo, os quatro conceitos de Scott não se referem necessariamente as lógicas institucionais tal como Friedland e outros autores abordam. Ademais, há uma invenção de uma contribuição prática que o artigo não se propõe a fazer."
+    },
+    "preferred": "A",
+    "why": "O fichamento A compreende os elementos do artigo com maior profundidade, bem como destaca elementos teóricos e conceituais de forma correta.",
+    "confidence": "alta"
+  },
+  "error_taxonomy": {
+    "A": {
+      "by_section": {},
+      "note": ""
+    },
+    "B": {
+      "by_section": {
+        "contribution": {
+          "codes": [
+            "hallucination"
+          ],
+          "other_note": ""
+        }
+      },
+      "note": ""
+    }
+  },
+  "notes": ""
+}
