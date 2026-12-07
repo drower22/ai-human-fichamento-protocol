@@ -1,0 +1,51 @@
+{
+  "kind": "evaluation",
+  "judge_id": "mv3r",
+  "round": 2,
+  "article_id": "A25",
+  "consent": "aceito",
+  "scores": {
+    "A": {
+      "executive_summary": 7,
+      "research_question": 7,
+      "theories": 7,
+      "key_concepts": 7,
+      "methodology": 7,
+      "main_findings": 7,
+      "contribution": 7
+    },
+    "B": {
+      "executive_summary": 6,
+      "research_question": 6,
+      "theories": 3,
+      "key_concepts": 4,
+      "methodology": 3,
+      "main_findings": 2,
+      "contribution": 2
+    }
+  },
+  "qualitative": {
+    "A": {
+      "question_would_ask": "Não há nada que eu questionaria, pois o fichamento contemplou os aspectos principais do estudo.",
+      "missing": "Acho que não faltou nada."
+    },
+    "B": {
+      "question_would_ask": "Eu corrigiria a maneira como foi desenvolvida a escrita dos achados principais e contribuição, pois não permitem delimitar o que de fato o estudo apresentou.",
+      "missing": "Faltou uma descrição um pouco mais detalhada das informações de cada item que compõem o fichamento."
+    },
+    "preferred": "A",
+    "why": "O fichamento A apresenta uma estrutura mais completa, de modo a estruturar um fichamento que permite ao leitor compreender a proposta e estrutura central do estudo.",
+    "confidence": "alta"
+  },
+  "error_taxonomy": {
+    "A": {
+      "by_section": {},
+      "note": ""
+    },
+    "B": {
+      "by_section": {},
+      "note": ""
+    }
+  },
+  "notes": ""
+}
