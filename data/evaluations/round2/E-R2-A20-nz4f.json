@@ -1,0 +1,64 @@
+{
+  "kind": "evaluation",
+  "judge_id": "nz4f",
+  "round": 2,
+  "article_id": "A20",
+  "consent": "aceito",
+  "scores": {
+    "A": {
+      "executive_summary": 5,
+      "research_question": 5,
+      "theories": 6,
+      "key_concepts": 5,
+      "methodology": 5,
+      "main_findings": 6,
+      "contribution": 5
+    },
+    "B": {
+      "executive_summary": 7,
+      "research_question": 7,
+      "theories": 6,
+      "key_concepts": 6,
+      "methodology": 3,
+      "main_findings": 3,
+      "contribution": 6
+    }
+  },
+  "qualitative": {
+    "A": {
+      "question_would_ask": "Não corrigiria, pois não há erros de fato.",
+      "missing": "Detalhamento."
+    },
+    "B": {
+      "question_would_ask": "Como os elementos relativos à metodologia e ao achados não estão claramente definidos, o fichamento traz extrapolações que vão além do foco central do trabalho.",
+      "missing": "Parcimônia e foco no que o artigo se propõe."
+    },
+    "preferred": "A",
+    "why": "Porque, apesar de faltar detalhamento, ele está mais próximo das ideias centrais do trabalho.",
+    "confidence": "alta"
+  },
+  "error_taxonomy": {
+    "A": {
+      "by_section": {},
+      "note": ""
+    },
+    "B": {
+      "by_section": {
+        "methodology": {
+          "codes": [
+            "extrapolation"
+          ],
+          "other_note": "extrapolação"
+        },
+        "main_findings": {
+          "codes": [
+            "extrapolation"
+          ],
+          "other_note": ""
+        }
+      },
+      "note": ""
+    }
+  },
+  "notes": ""
+}
