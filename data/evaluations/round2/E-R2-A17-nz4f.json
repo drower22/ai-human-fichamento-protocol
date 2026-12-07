@@ -1,0 +1,51 @@
+{
+  "kind": "evaluation",
+  "judge_id": "nz4f",
+  "round": 2,
+  "article_id": "A17",
+  "consent": "aceito",
+  "scores": {
+    "A": {
+      "executive_summary": 7,
+      "research_question": 7,
+      "theories": 7,
+      "key_concepts": 7,
+      "methodology": 7,
+      "main_findings": 7,
+      "contribution": 7
+    },
+    "B": {
+      "executive_summary": 6,
+      "research_question": 7,
+      "theories": 7,
+      "key_concepts": 6,
+      "methodology": 5,
+      "main_findings": 5,
+      "contribution": 6
+    }
+  },
+  "qualitative": {
+    "A": {
+      "question_would_ask": "Não tenho questionamentos.",
+      "missing": "O fichamento A está bem completo."
+    },
+    "B": {
+      "question_would_ask": "Não tenho questionamentos, ele está correto, porém poderia estar mais completo.",
+      "missing": "Detalhamento. Foi bastante sintético na metodologia e nos achados."
+    },
+    "preferred": "A",
+    "why": "Porque ele está mais detalhado, com mais informações. O Fichamento B é correto, mas ele está bastante sucinto.",
+    "confidence": "alta"
+  },
+  "error_taxonomy": {
+    "A": {
+      "by_section": {},
+      "note": ""
+    },
+    "B": {
+      "by_section": {},
+      "note": ""
+    }
+  },
+  "notes": ""
+}
