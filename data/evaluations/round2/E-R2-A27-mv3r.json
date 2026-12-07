@@ -1,0 +1,51 @@
+{
+  "kind": "evaluation",
+  "judge_id": "mv3r",
+  "round": 2,
+  "article_id": "A27",
+  "consent": "aceito",
+  "scores": {
+    "A": {
+      "executive_summary": 7,
+      "research_question": 7,
+      "theories": 6,
+      "key_concepts": 7,
+      "methodology": 7,
+      "main_findings": 7,
+      "contribution": 7
+    },
+    "B": {
+      "executive_summary": 7,
+      "research_question": 7,
+      "theories": 6,
+      "key_concepts": 6,
+      "methodology": 5,
+      "main_findings": 6,
+      "contribution": 6
+    }
+  },
+  "qualitative": {
+    "A": {
+      "question_would_ask": "O fichamento A ficou muito bem estruturado, apesar que no quadro \"Teorias\" há uma confusão entre o que é teoria e o que é conceito. Ademais, o fichamento está adequado.",
+      "missing": "Uma melhor organização do texto dos achados principais, pois apresenta elementos específicos do estudo que não são relevantes para uma síntese de fichamento."
+    },
+    "B": {
+      "question_would_ask": "Assim como no fichamento A, destaco que no quadro \"Teorias\" há uma confusão entre o que é \"teoria\" e o que é \"conceito\". Na metodologia faltou destacar melhor a técnica de análise de dados.",
+      "missing": "Acredito que faltou apresentar um pouco sobre o que constitui os conceitos apresentados, não apenas nomeá-los."
+    },
+    "preferred": "A",
+    "why": "O fichamento A ficou mais completo e descritivo para a proposta de um fichamento.",
+    "confidence": "alta"
+  },
+  "error_taxonomy": {
+    "A": {
+      "by_section": {},
+      "note": "."
+    },
+    "B": {
+      "by_section": {},
+      "note": ""
+    }
+  },
+  "notes": ""
+}
