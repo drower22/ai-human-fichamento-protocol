@@ -1,0 +1,51 @@
+{
+  "kind": "evaluation",
+  "judge_id": "mv3r",
+  "round": 2,
+  "article_id": "A26",
+  "consent": "aceito",
+  "scores": {
+    "A": {
+      "executive_summary": 7,
+      "research_question": 4,
+      "theories": 7,
+      "key_concepts": 6,
+      "methodology": 4,
+      "main_findings": 2,
+      "contribution": 5
+    },
+    "B": {
+      "executive_summary": 7,
+      "research_question": 7,
+      "theories": 7,
+      "key_concepts": 7,
+      "methodology": 7,
+      "main_findings": 5,
+      "contribution": 6
+    }
+  },
+  "qualitative": {
+    "A": {
+      "question_would_ask": "Eu corrigiria a maneira como os achados foram delimitados, pois não permitem compreender o que de fato foi desenvolvido empiricamente no estudo. Apresentar trechos da análise não constitui uma síntese dos achados.",
+      "missing": "Considero que faltou um detalhamento maior nos achados e conclusões."
+    },
+    "B": {
+      "question_would_ask": "Acredito que o texto dos achados poderia ser um pouco mais sintético, de modo que não há necessidade de retomar elementos específicos das narrativas analisadas no estudo.",
+      "missing": "Faltou uma estrutura textual melhor na síntese dos achados principais."
+    },
+    "preferred": "B",
+    "why": "O fichamento B conseguiu contemplar mais elementos que o fichamento A não conseguiu, apesar da frágil síntese dos achados principais.",
+    "confidence": "alta"
+  },
+  "error_taxonomy": {
+    "A": {
+      "by_section": {},
+      "note": ""
+    },
+    "B": {
+      "by_section": {},
+      "note": ""
+    }
+  },
+  "notes": ""
+}
