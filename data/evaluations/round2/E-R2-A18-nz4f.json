@@ -1,0 +1,51 @@
+{
+  "kind": "evaluation",
+  "judge_id": "nz4f",
+  "round": 2,
+  "article_id": "A18",
+  "consent": "aceito",
+  "scores": {
+    "A": {
+      "executive_summary": 7,
+      "research_question": 6,
+      "theories": 6,
+      "key_concepts": 7,
+      "methodology": 7,
+      "main_findings": 5,
+      "contribution": 6
+    },
+    "B": {
+      "executive_summary": 6,
+      "research_question": 7,
+      "theories": 7,
+      "key_concepts": 4,
+      "methodology": 5,
+      "main_findings": 5,
+      "contribution": 5
+    }
+  },
+  "qualitative": {
+    "A": {
+      "question_would_ask": "Nos achados há um espectro muito ampliado e uma falta de compreensão da \"tese geral\" defendida no trabalho.",
+      "missing": "Não senti falta de nenhum elemento, ele está bem completo."
+    },
+    "B": {
+      "question_would_ask": "Trabalharia melhor a descrição da metodologia, detalhando melhor e situando os elementos na perspectiva do trabalho. Está tratada de forma muito genérica.",
+      "missing": "Não senti falta de elementos. É possível compreender bem do que se trata o trabalho."
+    },
+    "preferred": "empate",
+    "why": "Entendo que os dois são muito parecidos nos resultados que apresentam. Enquanto um detalha melhor a metodologia, o outro detalha com mais precisão os achados. Os dois são bem completos e com falhas bem pontuais.",
+    "confidence": "alta"
+  },
+  "error_taxonomy": {
+    "A": {
+      "by_section": {},
+      "note": ""
+    },
+    "B": {
+      "by_section": {},
+      "note": ""
+    }
+  },
+  "notes": ""
+}
