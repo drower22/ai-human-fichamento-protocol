@@ -1,0 +1,51 @@
+{
+  "kind": "evaluation",
+  "judge_id": "mv3r",
+  "round": 2,
+  "article_id": "A28",
+  "consent": "aceito",
+  "scores": {
+    "A": {
+      "executive_summary": 7,
+      "research_question": 7,
+      "theories": 6,
+      "key_concepts": 3,
+      "methodology": 3,
+      "main_findings": 3,
+      "contribution": 3
+    },
+    "B": {
+      "executive_summary": 7,
+      "research_question": 7,
+      "theories": 7,
+      "key_concepts": 7,
+      "methodology": 7,
+      "main_findings": 7,
+      "contribution": 7
+    }
+  },
+  "qualitative": {
+    "A": {
+      "question_would_ask": "Questionaria a falta de uma clareza a respeito de quais teorias/abordagens foram utilizadas no artigo.",
+      "missing": "Faltou descrever melhor cada um dos itens, pois ficou curto e não possibilitar ter a compreensão geral da proposta do artigo no fichamento."
+    },
+    "B": {
+      "question_would_ask": "Reduziria um pouco o texto dos achados principais.",
+      "missing": "nada a declarar."
+    },
+    "preferred": "B",
+    "why": "O fichamento B está mais completa e conseguiu sintetizar melhor a proposta geral do artigo analisado.",
+    "confidence": "alta"
+  },
+  "error_taxonomy": {
+    "A": {
+      "by_section": {},
+      "note": ""
+    },
+    "B": {
+      "by_section": {},
+      "note": ""
+    }
+  },
+  "notes": ""
+}
