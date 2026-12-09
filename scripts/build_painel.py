@@ -280,10 +280,18 @@ def card(round_: int, art: str, jid: str, live: bool, title: str = "",
     stu = ""
     if fich:
         g = fich.get("generator") or {}
+        content = fich.get("content")
+        if content is None:
+            # R2: submissão bruta do estudante — seções e metadados no topo
+            content = {k: fich.get(k) for k in
+                       ("executive_summary", "research_question", "theories",
+                        "theory_verdicts", "key_concepts", "methodology",
+                        "main_findings", "contribution")}
+            g = fich
         sid = g.get("participant_id", "")
         stu = (f'<details class="det"><summary>ver Fichamento '
                f'<span class="artt">(estudante {e(sid)})</span></summary>'
-               f'<div class="fich">{_fich_html(fich.get("content") or {})}</div>'
+               f'<div class="fich">{_fich_html(content)}</div>'
                f'{student_html(g.get("elapsed_minutes"), g.get("self_assessment"),
                                g.get("reflection_log"), REFL_R1)}</details>')
     else:
