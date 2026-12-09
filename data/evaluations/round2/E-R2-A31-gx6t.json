@@ -1,0 +1,58 @@
+{
+  "kind": "evaluation",
+  "judge_id": "gx6t",
+  "round": 2,
+  "article_id": "A31",
+  "consent": "aceito",
+  "scores": {
+    "A": {
+      "executive_summary": 7,
+      "research_question": 7,
+      "theories": 6,
+      "key_concepts": 7,
+      "methodology": 6,
+      "main_findings": 7,
+      "contribution": 7
+    },
+    "B": {
+      "executive_summary": 5,
+      "research_question": 5,
+      "theories": 4,
+      "key_concepts": 7,
+      "methodology": 4,
+      "main_findings": 3,
+      "contribution": 4
+    }
+  },
+  "qualitative": {
+    "A": {
+      "question_would_ask": "Nada pois o fichamento está completo",
+      "missing": "A discussão de alguns pontos teóciros"
+    },
+    "B": {
+      "question_would_ask": "Poderia explorar melhor os achados, quais domínios estão mais estruturados e apresentar o pontos que podem ser utilizados para pesquisa. A parte dos conceitos ficou a desejar. Faltou detalhamento em várias partes.",
+      "missing": "Faltou detalhamento em várias partes."
+    },
+    "preferred": "A",
+    "why": "Mais completo e traduz de maneira mais completa o artigo apresentado.",
+    "confidence": "alta"
+  },
+  "error_taxonomy": {
+    "A": {
+      "by_section": {},
+      "note": ""
+    },
+    "B": {
+      "by_section": {
+        "theories": {
+          "codes": [
+            "extrapolation"
+          ],
+          "other_note": ""
+        }
+      },
+      "note": ""
+    }
+  },
+  "notes": ""
+}
