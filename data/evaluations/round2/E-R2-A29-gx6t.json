@@ -1,0 +1,78 @@
+{
+  "kind": "evaluation",
+  "judge_id": "gx6t",
+  "round": 2,
+  "article_id": "A29",
+  "consent": "aceito",
+  "scores": {
+    "A": {
+      "executive_summary": 4,
+      "research_question": 5,
+      "theories": 4,
+      "key_concepts": 5,
+      "methodology": 7,
+      "main_findings": 3,
+      "contribution": 7
+    },
+    "B": {
+      "executive_summary": 5,
+      "research_question": 6,
+      "theories": 5,
+      "key_concepts": 6,
+      "methodology": 5,
+      "main_findings": 6,
+      "contribution": 7
+    }
+  },
+  "qualitative": {
+    "A": {
+      "question_would_ask": "Foi superficial em apresentar o objetivo do artigo, que é o modelo processual. Outros pontos são referentes ao referencial teórico, faltam \"teorias\" e as que lá estão apresentam falhas de classificação.",
+      "missing": "Eu reforçaria no fichamento o objetivo do artigo, o que o artigo trouxe de novo e seus impactos."
+    },
+    "B": {
+      "question_would_ask": "Melhoraria o resumo executivo e a parte do referencial teórico.",
+      "missing": "Aprofundar o modelo proposto no artigo."
+    },
+    "preferred": "B",
+    "why": "Está mais didático, completo e gera um entendimento melhor do artigo.",
+    "confidence": "alta"
+  },
+  "error_taxonomy": {
+    "A": {
+      "by_section": {
+        "executive_summary": {
+          "codes": [
+            "other"
+          ],
+          "other_note": "Poderia trazer mais sobre o foco do artigo, o modelo de 5 etapas."
+        },
+        "theories": {
+          "codes": [
+            "misattribution",
+            "terminology"
+          ],
+          "other_note": ""
+        },
+        "main_findings": {
+          "codes": [
+            "other"
+          ],
+          "other_note": "Faltam dados do foco do artigo... a validade processual."
+        }
+      },
+      "note": ""
+    },
+    "B": {
+      "by_section": {
+        "methodology": {
+          "codes": [
+            "misinterpretation"
+          ],
+          "other_note": ""
+        }
+      },
+      "note": ""
+    }
+  },
+  "notes": ""
+}
