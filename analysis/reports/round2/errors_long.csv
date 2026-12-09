@@ -1,0 +1,23 @@
+article,judge,source,section,code,note
+A20,nz4f,ai,methodology,extrapolation,extrapolação
+A20,nz4f,ai,main_findings,extrapolation,
+A21,bq8w,human,executive_summary,omission,
+A21,bq8w,human,executive_summary,misinterpretation,
+A21,bq8w,human,research_question,hallucination,
+A21,bq8w,human,key_concepts,omission,
+A21,bq8w,human,methodology,omission,
+A21,bq8w,human,main_findings,omission,
+A21,bq8w,human,contribution,omission,
+A21,bq8w,ai,key_concepts,omission,
+A22,bq8w,human,theories,hallucination,
+A22,bq8w,human,key_concepts,misinterpretation,
+A22,bq8w,human,main_findings,omission,
+A22,bq8w,ai,key_concepts,omission,
+A24,bq8w,human,contribution,hallucination,
+A29,gx6t,human,executive_summary,other,"Poderia trazer mais sobre o foco do artigo, o modelo de 5 etapas."
+A29,gx6t,human,theories,misattribution,
+A29,gx6t,human,theories,terminology,
+A29,gx6t,human,main_findings,other,Faltam dados do foco do artigo... a validade processual.
+A29,gx6t,ai,methodology,misinterpretation,
+A30,gx6t,human,methodology,other,Poderia ser mais específico e detalhado
+A31,gx6t,human,theories,extrapolation,

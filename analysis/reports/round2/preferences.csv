@@ -1,0 +1,16 @@
+article,judge,choice,preferred_source,confidence,why
+A17,nz4f,A,ai,alta,"Porque ele está mais detalhado, com mais informações. O Fichamento B é correto, mas ele está bastante sucinto."
+A18,nz4f,empate,tie,alta,"Entendo que os dois são muito parecidos nos resultados que apresentam. Enquanto um detalha melhor a metodologia, o outro detalha com mais precisão os achados. Os dois são bem completos e com falhas bem pontuais."
+A19,nz4f,empate,tie,alta,Os dois possuem falhas e se assemelham muito em relação ao que entregam.
+A20,nz4f,A,human,alta,"Porque, apesar de faltar detalhamento, ele está mais próximo das ideias centrais do trabalho."
+A21,bq8w,B,ai,alta,"O fichamento B é fiel ao artigo e ao que propus, compreendeu bem as contribuições e a forma como o estudo foi conduzido. o fichamento A não corresponde a uma leitura atenta do estudo."
+A22,bq8w,B,ai,alta,"O fichamento B compreendeu o artigo, há uma leitura profunda e fiel, bem como o entendimento das contribuições."
+A24,bq8w,A,ai,alta,"O fichamento A compreende os elementos do artigo com maior profundidade, bem como destaca elementos teóricos e conceituais de forma correta."
+A25,mv3r,A,ai,alta,"O fichamento A apresenta uma estrutura mais completa, de modo a estruturar um fichamento que permite ao leitor compreender a proposta e estrutura central do estudo."
+A26,mv3r,B,ai,alta,"O fichamento B conseguiu contemplar mais elementos que o fichamento A não conseguiu, apesar da frágil síntese dos achados principais."
+A27,mv3r,A,ai,alta,O fichamento A ficou mais completo e descritivo para a proposta de um fichamento.
+A28,mv3r,B,ai,alta,O fichamento B está mais completa e conseguiu sintetizar melhor a proposta geral do artigo analisado.
+A29,gx6t,B,ai,alta,"Está mais didático, completo e gera um entendimento melhor do artigo."
+A30,gx6t,A,ai,alta,"Ele está no conjunto mais completo, embora tenham partes do B que estão mais ajustadas / detalhadas."
+A31,gx6t,A,ai,alta,Mais completo e traduz de maneira mais completa o artigo apresentado.
+A32,gx6t,B,ai,alta,Ele apreswenta uma profundiade melhor e com detalhes importantes que refletem o artigo

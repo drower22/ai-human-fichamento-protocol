@@ -1,0 +1,9 @@
+section,n,median_diff,mean_diff,p_wilcoxon,rank_biserial
+executive_summary,9,1.0,0.93,0.0065,1.0
+research_question,8,0.0,0.87,0.0278,0.861
+theories,8,0.0,0.87,0.0226,0.889
+key_concepts,14,1.0,1.53,0.002,0.924
+methodology,13,2.0,1.47,0.0168,0.736
+main_findings,13,2.0,1.93,0.0075,0.835
+contribution,12,1.0,1.73,0.0019,1.0
+TOTAL (todas as seções),77,1.0,1.33,0.0,0.849
