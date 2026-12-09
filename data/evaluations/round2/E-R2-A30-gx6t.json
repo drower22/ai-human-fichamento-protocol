@@ -1,0 +1,58 @@
+{
+  "kind": "evaluation",
+  "judge_id": "gx6t",
+  "round": 2,
+  "article_id": "A30",
+  "consent": "aceito",
+  "scores": {
+    "A": {
+      "executive_summary": 6,
+      "research_question": 7,
+      "theories": 6,
+      "key_concepts": 6,
+      "methodology": 7,
+      "main_findings": 7,
+      "contribution": 6
+    },
+    "B": {
+      "executive_summary": 6,
+      "research_question": 7,
+      "theories": 6,
+      "key_concepts": 7,
+      "methodology": 4,
+      "main_findings": 6,
+      "contribution": 5
+    }
+  },
+  "qualitative": {
+    "A": {
+      "question_would_ask": "Creio que este fichamento ficou bem completo",
+      "missing": "Talvez falar mais sobre os resultados práticos."
+    },
+    "B": {
+      "question_would_ask": "A parte da metodologia ficou muito fraca.",
+      "missing": "Melhorar a análise metodológica empregada no artigo."
+    },
+    "preferred": "A",
+    "why": "Ele está no conjunto mais completo, embora tenham partes do B que estão mais ajustadas / detalhadas.",
+    "confidence": "alta"
+  },
+  "error_taxonomy": {
+    "A": {
+      "by_section": {},
+      "note": ""
+    },
+    "B": {
+      "by_section": {
+        "methodology": {
+          "codes": [
+            "other"
+          ],
+          "other_note": "Poderia ser mais específico e detalhado"
+        }
+      },
+      "note": ""
+    }
+  },
+  "notes": ""
+}
