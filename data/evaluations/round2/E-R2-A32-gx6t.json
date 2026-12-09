@@ -1,0 +1,51 @@
+{
+  "kind": "evaluation",
+  "judge_id": "gx6t",
+  "round": 2,
+  "article_id": "A32",
+  "consent": "aceito",
+  "scores": {
+    "A": {
+      "executive_summary": 4,
+      "research_question": 6,
+      "theories": 4,
+      "key_concepts": 5,
+      "methodology": 7,
+      "main_findings": 4,
+      "contribution": 4
+    },
+    "B": {
+      "executive_summary": 7,
+      "research_question": 7,
+      "theories": 6,
+      "key_concepts": 6,
+      "methodology": 5,
+      "main_findings": 7,
+      "contribution": 6
+    }
+  },
+  "qualitative": {
+    "A": {
+      "question_would_ask": "Faltou detalhamento nos achados e no resumo executivo",
+      "missing": "Faltou profundidade na análise"
+    },
+    "B": {
+      "question_would_ask": "A parte da metodologia poderia ser suprimida, uma vez que o artigo é teórico.",
+      "missing": "Achei o detalhamento muito bom. Alguns pontos do referencial"
+    },
+    "preferred": "B",
+    "why": "Ele apreswenta uma profundiade melhor e com detalhes importantes que refletem o artigo",
+    "confidence": "alta"
+  },
+  "error_taxonomy": {
+    "A": {
+      "by_section": {},
+      "note": ""
+    },
+    "B": {
+      "by_section": {},
+      "note": ""
+    }
+  },
+  "notes": ""
+}
