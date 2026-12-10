@@ -1,0 +1,295 @@
+{
+  "schema_version": "1.0.0",
+  "fichamento_id": "F-R1-A01-HUM",
+  "article_id": "A01",
+  "round": 1,
+  "source": "human",
+  "generator": {
+    "kind": "human",
+    "participant_id": "S15",
+    "elapsed_minutes": 120,
+    "submitted_at": "2026-12-10T12:17:01.419236Z",
+    "self_assessment": {
+      "executive_summary": 5,
+      "research_question": 6,
+      "theories": 5,
+      "key_concepts": 5,
+      "methodology": 7,
+      "main_findings": 5,
+      "contribution": 5
+    },
+    "reflection_log": {
+      "q1": "Não encontrei barreiras com o conteúdo, considero que compreendi o argumento geral do texto. Porém, o texto já se coloca como um debate e a formulação de \"contribuições práticas\" parece não encaixar com a proposta.",
+      "q2": "Referências p.N Lnnn tornam extremamente segregado um conhecimento que é extraído de forma aglutinada, isso é uma barreira que já apontei antes. O cérebro humano me parece mais próxima de uma interação geral para as especificidades, o da máquina é mais analítico (junte os pedaços e entende o todo). Isso causa desconforto gigantesco com esse referenciamento pautado em máquina. Fora isso, foi bem tranquilo. De fato, acredito que é isso mais trava o desenvolvimento do fichamento.",
+      "q3": "Sem referências. Já entraria nele com alguma proposta intencional: extrair dele achados, ampliar meus conhecimentos do objeto, confrontá-lo com evidências ou hipóteses que já possuo. Realizaria dele uma extração menos cirúrgica e mais intelectiva, ou seja, extraindo de maneira aberta o que quero do texto sem desvincular. Manteria apenas os dados mais classificatórios em uma planilha: qualitativo, estudo de caso, x entrevistados, esse tipo de dado que não precisa/admite interpretação sem agregados de uma revisão.",
+      "q4": "Nenhuma. Gostaria de ter usado, mas aproveitei a dimensão ética do artigo para exercer minha própria ética. Os erros de escrita, caso hajam, são integrais do trabalho."
+    },
+    "r2_warmup": null
+  },
+  "content": {
+    "executive_summary": "O artigo debate a dimensão ética da abertura da estratégia no contexto de eventos extremos (p. 4 L099-135). Para tal ele articula a teoria de estratégia aberta (Tavakoli et al., 2017 e Hautz et al, 2017) (p. 7 L228-249) e movimentos sociais (Alaggia & Wang, 2020 e Appleyard & Chesbrough, 2017) (p. 9 L353-364). A questão de pesquisa indaga como a abertura da estratégia, enquanto parte da pressão social às organizações, pode atuar como dimensão ética na formulação da estratégia. (p. 5 L152-156).\n\nPara explorar tal questão, o estudo se estrutura como uma pesquisa qualitativa estudando o caso extremo da Braskem em Maceió (p. 11, L434-445) a partir de coleta e análise documental de conteúdo das notícias dos jornais brasileiros Estadão e Folha S. Paulo (p. 11, L446-447; p. 12 L452-467). \n\nOs principais achados demonstram como a Braskem usou da abertura da estratégia como uma tática para diluir a pressão social e manobrar as expectativas de Stakeholders (p. 16 L654-693). Outro achado importante foi como tais ações se pautavam em uma reparação de ética instrumentalizada (p. 19 L782-821) e desprezavam condições mais profundas como questões psicológicas (p. 21 L877-885) e os riscos derivados (p. 21 L886-896). Por fim, os achados demonstram o uso de especialista para legitimação (p. 22 L922-940).\nO estudo conclui propondo que a abertura estratégia ligada às pressões sociais podem criar uma nova organização que se aproxime de uma ética não-instrumental (p. 23 L957-984) e propõe a dimensão ética como uma forma de dar seriedade aos dilemas (e limitações) da teoria de estratégia aberta (p.25 L1038-1062).",
+    "research_question": "Como a abertura da estratégia, enquanto pressão social às organizações, pode ser atuar como dimensão (ética) no contexto do desenvolvimento da estratégia? (p. 5 L152-156)",
+    "theories": [],
+    "theory_verdicts": [
+      {
+        "item_id": "T1",
+        "name": "Open strategy (estratégia aberta)",
+        "verdict": "uses",
+        "source_refs": [
+          "p.4 L108-112",
+          "p.7",
+          "L228-264",
+          "p.8",
+          "L328-350",
+          "L958-969",
+          "L928-934"
+        ],
+        "quote": "240 249 p. 7 L 269 323 p. 9 p. 23 p. 22",
+        "note": ""
+      },
+      {
+        "item_id": "T2",
+        "name": "Teoria institucional",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T3",
+        "name": "Ética das virtudes aplicada à estratégia",
+        "verdict": "uses",
+        "source_refs": [
+          "L099-101",
+          "L104-106",
+          "L201-203",
+          "L316-330",
+          "L805-807",
+          "L981-984",
+          "L1003-1010"
+        ],
+        "quote": "p. 4 p. 6 p. 8 p. 19 p. 21 874 876 p. 23 p. 24",
+        "note": ""
+      },
+      {
+        "item_id": "T4",
+        "name": "Teoria ator-rede",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T5",
+        "name": "Perspectiva prática / práticas sociais da estratégia",
+        "verdict": "uses",
+        "source_refs": [
+          "L1010-1018"
+        ],
+        "quote": "p. 6 200 203 p. 24",
+        "note": ""
+      },
+      {
+        "item_id": "T6",
+        "name": "Perspectiva dialógica da open strategy",
+        "verdict": "discusses",
+        "source_refs": [
+          "L108-116",
+          "L253-256",
+          "L421-425"
+        ],
+        "quote": "p. 4 p. 7 p. 11",
+        "note": ""
+      },
+      {
+        "item_id": "T7",
+        "name": "Teoria dos movimentos sociais",
+        "verdict": "uses",
+        "source_refs": [
+          "p.9 L356-363",
+          "L368-407",
+          "L411-432"
+        ],
+        "quote": "p. 10 p. 11",
+        "note": ""
+      },
+      {
+        "item_id": "T8",
+        "name": "Contextos extremos (extreme contexts)",
+        "verdict": "discusses",
+        "source_refs": [
+          "L132-136",
+          "L140-147",
+          "L1019-1030",
+          "L837-848"
+        ],
+        "quote": "p. 4 p. 5 p. 24 p. 20",
+        "note": ""
+      },
+      {
+        "item_id": "T9",
+        "name": "Teoria da identidade social",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T10",
+        "name": "Legitimidade organizacional e gerenciamento de impressões",
+        "verdict": "discusses",
+        "source_refs": [
+          "L127-131",
+          "L589-601",
+          "L922-929"
+        ],
+        "quote": "p. 4 p. 14 p. 22",
+        "note": ""
+      },
+      {
+        "item_id": "T11",
+        "name": "Amor mundi / ética multinível",
+        "verdict": "discusses",
+        "source_refs": [
+          "L799-805"
+        ],
+        "quote": "p. 19",
+        "note": ""
+      },
+      {
+        "item_id": "T12",
+        "name": "Desenraizamento (uprootedness)",
+        "verdict": "discusses",
+        "source_refs": [
+          "L786-794",
+          "p.18 L771-777",
+          "L782-785",
+          "L807-815"
+        ],
+        "quote": "p. 19 p. 19 p. 19",
+        "note": ""
+      },
+      {
+        "item_id": "T13",
+        "name": "Mediatização",
+        "verdict": "discusses",
+        "source_refs": [
+          "L457-460"
+        ],
+        "quote": "p. 12",
+        "note": ""
+      },
+      {
+        "item_id": "T14",
+        "name": "Teoria dos stakeholders",
+        "verdict": "discusses",
+        "source_refs": [],
+        "quote": "p. 4 L 104 108",
+        "note": ""
+      },
+      {
+        "item_id": "T15",
+        "name": "Sensemaking organizacional",
+        "verdict": "discusses",
+        "source_refs": [
+          "L198"
+        ],
+        "quote": "p. 6",
+        "note": ""
+      },
+      {
+        "item_id": "T16",
+        "name": "Deontologia kantiana / ética do cuidado",
+        "verdict": "discusses",
+        "source_refs": [
+          "L1028-1030"
+        ],
+        "quote": "p. 24",
+        "note": ""
+      },
+      {
+        "item_id": "T17",
+        "name": "Teoria de redes organizacionais",
+        "verdict": "discusses",
+        "source_refs": [
+          "L199"
+        ],
+        "quote": "p. 6",
+        "note": ""
+      },
+      {
+        "item_id": "T18",
+        "name": "Open organizing",
+        "verdict": "discusses",
+        "source_refs": [
+          "L1041-1045"
+        ],
+        "quote": "p. 25",
+        "note": ""
+      }
+    ],
+    "key_concepts": [
+      {
+        "concept": "Movimentos Sociais",
+        "definition": "As secondary stakeholders of the\norganization, the people affected gathered in their communities (Dobusch\n& Kapeller, 2018) to create what we call social movements.  p. 5 L175-177; \n\nTherefore, socialmovements, like one or more communities in society, can exert pressure on\nthe organization by demanding transparency and inclusion in strategic prac-\ntices, promoting the opening of the organization’s strategy (Ohlson & Yakis-\nDouglas, 2019).  (p.9 L339-343)",
+        "quote": "",
+        "source_refs": [
+          "L175-177",
+          "p.9 L339-343"
+        ]
+      },
+      {
+        "concept": "Estratégia Aberta",
+        "definition": "The open strategy approach proposes greater openness, with an organi-\nzation’s internal and external members participating more significantly in\nelaborating and implementing strategy (Tavakoli et al., 2017). Hautz et al.\n(2017) define it as “a dynamic bundle of practices that affords internal and\nexternal actors greater strategic transparency and/or inclusion, the balance\nand extent of which respond to evolving contingencies derived from both\nwithin and without organizational boundaries.” Including different forms of\nknowledge enables an organization to create a more robust sensemaking\nsystem, which is capable of dealing with the complexity of an organization’s\ncontext (Seidl & Werle, 2018). (p. 7 L240-249)",
+        "quote": "",
+        "source_refs": [
+          "L240-249"
+        ]
+      }
+    ],
+    "methodology": {
+      "study_type": "empírico",
+      "design": "Estudo de caso único",
+      "sample_type": "Notícias e relatórios",
+      "sample_size": 32,
+      "sector": "Jornais e Minérios",
+      "period": "Março de 2018 a Março de 2023",
+      "methods": [
+        "análise de conteúdo",
+        "análise documental"
+      ],
+      "analysis_note": "Duas triagens, primeiro direta sobre o evento e depois outra que incluía perspectivas relacionadas de afetados e reguladores, seleção de excertos ligados com movimentos sociais. Foco em sentimentos expressos nos excertos.",
+      "source_refs": []
+    },
+    "main_findings": [
+      {
+        "finding": "A inclusão da sociedade local cria uma nova forma de organização, incorporando novas vozes e prontificando-a ao diálogo que a torna mais ética. As organizações, porém, reagem para freá-la com discursos instrumentais de reparação e o contrato de especialistas para legitimar suas ações",
+        "type": "empirical",
+        "quote": "",
+        "source_refs": []
+      },
+      {
+        "finding": "Incorporação da dimensão ética com base não-utilitária na formulação de estratégia e abertura estratégica. Isso deve incluir a dimensão sociohistórica da formulação da estratégia.",
+        "type": "proposition",
+        "quote": "",
+        "source_refs": []
+      },
+      {
+        "finding": "A estratégia aberta pode ser usada como cerimonialismo para diminuir a intensidade da reação de movimentos sociais. Ademais, isso se dá de maneira instrumental, destacando os aspectos econômicos.",
+        "type": "empirical",
+        "quote": "",
+        "source_refs": []
+      }
+    ],
+    "contribution": {
+      "theoretical": "O artigo advoga pela análise ética das ações organizações, em especial,  as práticas de abertura de estratégia. Demonstrando os limites da visão instrumental para com o desenvolvimento social e o tratamento de situações alta crise (como ecocídio).",
+      "practical": "O fortalecimento de movimentos sociais, em conjunto com a abertura estratégica, pode auxiliar a tomada de decisão ética que avance o cerimonialismo sistêmico-funcional."
+    }
+  },
+  "human_review": {
+    "reviewed": false,
+    "reviewer_id": "",
+    "reviewed_at": null,
+    "changes_summary": ""
+  }
+}

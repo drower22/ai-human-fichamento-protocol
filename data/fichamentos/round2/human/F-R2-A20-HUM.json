@@ -1,231 +1,242 @@
 {
+  "schema_version": "1.0.0",
+  "fichamento_id": "F-R2-A20-HUM",
   "article_id": "A20",
-  "participant_id": "S03",
-  "consent": "aceito",
-  "elapsed_minutes": 300,
-  "full_name": "Ricardo José Dória",
-  "age": "67",
-  "gender": "Masculino",
-  "program": "Doutorado",
-  "executive_summary": "O artigo desenvolve uma proposta de agenda de pesquisa pós modernista, mais direcionada à prática, com base em teorias sociais, em contraponto com as tradições modernistas, com fortes vínculos com a ideia da imparcialidade científica quantitativa e com a teoria econômica. (p.1 L004-L008; p.2 L036-L044)\nWhittington, com base no pensamento de Toulmin (1990; 2001) cita duas transformações ocorridas com o pensamento ocidental nos últimos 100 anos em relação à racionalidade teórica (Modernismo) e à razão prática (Após o Modernismo), colocando que as ciências sociais estão mais envolvidas com a segunda. (p.3 L121-L135) (p.3 L167- L172)\nSegundo o autor, nos anos 1960, no modernismo, surgiram dois ramos antagônicos na pesquisa em estratégia. O primeiro com interesse em ferramentas de planejamento estratégico como prática desenvolvidas em experiências práticas em empresas americanas. O segundo, da Escola de Administração de Harvard, inspirada nas pesquisas de Chandler, no início do século 20, preocupados com o progresso e a performance de empresas diversificadas e multidivisionais nos Estados Unidos e no restante do mundo. (p.4 L237-L255)\nWhittington propõe uma agenda dupla de pesquisa para a estratégia, ambas ancoradas na prática. (p.5 L345-L352)\nA primeira, a agenda sociológica, pode se basear nas tradições da sociologia das elites para entender quem alcança o poder para fazer a estratégia, da sociologia do conhecimento para explicar a divisão do trabalho e as habilidades e da sociologia da ciência e da tecnologia para análises sobre as ferramentas estratégicas (p.5 L373-L381)\nA segunda, agenda gerencial, baseada nas 3 tradições sociológicas anteriores (p.6 L508-L511), buscariam responder as seguintes respectivas questões: “Como alguém se torna estrategista?” (p.6 L512-L515) “Quais são as habilidades que os estrategistas necessitam e como podem ser adquiridas?” (p.7 L541-L543) e “Como as ferramentas estratégicas podem ser utilizadas mais efetivamente na prática gerencial?” (p.7 L569-L571)",
-  "research_question": "Quais pesquisas direcionadas à prática os pesquisadores europeus podem desenvolver para a estratégia “após o modernismo?.",
-  "theory_verdicts": [
-    {
-      "item_id": "T1",
-      "name": "Estratégia como prática social (strategy-as-practice)",
-      "verdict": "uses",
-      "source_refs": [
-        "p.2 L057",
-        "L060"
-      ],
-      "quote": "\"À medida que nos aproximamos da prática mais percebemos que “estratégia” não é unicamente um atribuito das organizações mas constitui também uma atividade realizada pelas pessoas\"",
-      "note": ""
+  "round": 2,
+  "source": "human",
+  "generator": {
+    "kind": "human",
+    "participant_id": "S03",
+    "elapsed_minutes": 300,
+    "submitted_at": "2026-12-10T12:17:05.680987Z",
+    "self_assessment": {
+      "executive_summary": 5,
+      "research_question": 5,
+      "theories": 5,
+      "key_concepts": 5,
+      "methodology": 6,
+      "main_findings": 5,
+      "contribution": 5
     },
-    {
-      "item_id": "T2",
-      "name": "Modernismo e primazia da racionalidade teorética",
-      "verdict": "uses",
-      "source_refs": [
-        "p.2 L121",
-        "L125"
-      ],
-      "quote": "\"duas transformações cruciais na evolução do pensamento ocidental ... racionalidade teorética e da razão prática.\"",
-      "note": ""
+    "reflection_log": {
+      "q1": "O pouco tempo disponível para a necessária reflexão.",
+      "q2": "Identificação das teorias.",
+      "q3": "Melhorar o entendimento das teorias utilzadas.",
+      "q4": "Não"
     },
-    {
-      "item_id": "T3",
-      "name": "'Após o modernismo' e a recuperação da razão prática",
-      "verdict": "uses",
-      "source_refs": [
-        "p.3 L169",
-        "L172"
-      ],
-      "quote": "Não se trata de uma simples rejeição pós moderna às ciências racionais mas sim de sua incorporação a um contexto mais amplo de prática racional.",
-      "note": ""
-    },
-    {
-      "item_id": "T4",
-      "name": "Pós-modernismo",
-      "verdict": "uses",
-      "source_refs": [
-        "p.3 L186",
-        "L188"
-      ],
-      "quote": "O pós modernismo desafia cada vez mais a racionalidade das teorias tradicionais em Administração",
-      "note": ""
-    },
-    {
-      "item_id": "T5",
-      "name": "Sociologia das elites",
-      "verdict": "uses",
-      "source_refs": [
-        "p.5 L386",
-        "L389"
-      ],
-      "quote": "A sociologia das elites está tradicionalmente preo cupada com temas como que tipos de pessoas possuem poder como essas pessoas poderosas se conectam e influenciam a sociedade",
-      "note": ""
-    },
-    {
-      "item_id": "T6",
-      "name": "Sociologia do trabalho e do conhecimento",
-      "verdict": "uses",
-      "source_refs": [
-        "p.6 L430",
-        "L433"
-      ],
-      "quote": "O trabalho as habilidades que ele envolve e a constante mudança na divisão de tarefas também constituem fontes tradicionais de preocupação da sociologia",
-      "note": ""
-    },
-    {
-      "item_id": "T7",
-      "name": "Sociologia da ciência e da tecnologia (CTS)",
-      "verdict": "uses",
-      "source_refs": [
-        "p.6 L462",
-        "L465"
-      ],
-      "quote": "Por fim a sociologia desafiou características determinísticas da ciência e da tecnologia reconcebendo as como elementos construídos socialmente e interpretados no momento em que são utilizados.",
-      "note": ""
-    },
-    {
-      "item_id": "T8",
-      "name": "Tradição mintzberguiana e estratégia emergente",
-      "verdict": "discusses",
-      "source_refs": [
-        "p.6 L444",
-        "L447"
-      ],
-      "quote": "caminhamos de um modelo de plane jamento centralizado e profissionalizado dos anos 1960 e 1970 para um modelo contemporâneo disperso en tre a gerência média e a periferia organizacional",
-      "note": ""
-    },
-    {
-      "item_id": "T9",
-      "name": "Escola do planejamento estratégico",
-      "verdict": "does_not_use",
-      "source_refs": [],
-      "quote": "",
-      "note": ""
-    },
-    {
-      "item_id": "T10",
-      "name": "Economia industrial positivista da estratégia",
-      "verdict": "does_not_use",
-      "source_refs": [],
-      "quote": "",
-      "note": ""
-    },
-    {
-      "item_id": "T11",
-      "name": "Modo 2 de produção de conhecimento / pesquisa engajada",
-      "verdict": "does_not_use",
-      "source_refs": [],
-      "quote": "",
-      "note": ""
-    },
-    {
-      "item_id": "T12",
-      "name": "Sociologia institucional comparativa",
-      "verdict": "does_not_use",
-      "source_refs": [],
-      "quote": "",
-      "note": ""
-    },
-    {
-      "item_id": "T13",
-      "name": "Teoria ator-rede (TAR)",
-      "verdict": "does_not_use",
-      "source_refs": [],
-      "quote": "",
-      "note": ""
-    },
-    {
-      "item_id": "T14",
-      "name": "Teoria dos stakeholders",
-      "verdict": "does_not_use",
-      "source_refs": [],
-      "quote": "",
-      "note": ""
-    },
-    {
-      "item_id": "T15",
-      "name": "Teoria da estruturação (Giddens)",
-      "verdict": "does_not_use",
-      "source_refs": [],
-      "quote": "",
-      "note": ""
-    },
-    {
-      "item_id": "T16",
-      "name": "Teoria da agência",
-      "verdict": "does_not_use",
-      "source_refs": [],
-      "quote": "",
-      "note": ""
+    "r2_warmup": {
+      "r1_article": "A02",
+      "pair_preference": "A",
+      "learned": "Os conceitos chaves podem ter maior ou menor quantidade dependendo que cada pesquisador. Alguns podem entender \"chaves\" como os poucos principais e outros podem entender como os necessários para dar um entendimento mais apronfundado.",
+      "redo": "Em relação ao meu trabalho no fichamento, não faria. Mas certamente, utilizaria a IA para aprimorar o meu entendimento e o meu fichamento."
     }
-  ],
-  "theories": [],
-  "key_concepts": [
-    {
-      "concept": "racionalidade teorética",
-      "definition": "racionalidade por meio da imparcialidade, da quantificação e do elitismo científico. (p.3 L139-L141)",
-      "quote": "",
-      "source_refs": [
-        "p.3 L139",
-        "L141"
-      ]
-    },
-    {
-      "concept": "razão prática",
-      "definition": "incorporação, à racionalidade teórica, a um contexto mais amplo de prática racional. (p.3 L171-L172)",
-      "quote": "",
-      "source_refs": [
-        "p.3 L171",
-        "L172"
-      ]
-    }
-  ],
-  "methodology": {
-    "study_type": "teórico",
-    "design": "construção teórica",
-    "sample_type": "",
-    "sample_size": null,
-    "sector": "",
-    "period": "",
-    "methods": [],
-    "analysis_note": "",
-    "source_refs": []
   },
-  "main_findings": [
-    {
-      "finding": "Proposta de agenda dupla de pesquisa. A primeira, agenda sociológica,  baseada nas tradições da sociologia das elites, da sociologia do conhecimento  e da sociologia da ciência e da tecnologia (p.5 L373-L381). A segunda, agenda gerencial, baseada nessas 3 tradições sociológicas. (p.6 L508-p,7 L571)",
-      "type": "proposition",
-      "quote": "",
+  "content": {
+    "executive_summary": "O artigo desenvolve uma proposta de agenda de pesquisa pós modernista, mais direcionada à prática, com base em teorias sociais, em contraponto com as tradições modernistas, com fortes vínculos com a ideia da imparcialidade científica quantitativa e com a teoria econômica. (p.1 L004-L008; p.2 L036-L044)\nWhittington, com base no pensamento de Toulmin (1990; 2001) cita duas transformações ocorridas com o pensamento ocidental nos últimos 100 anos em relação à racionalidade teórica (Modernismo) e à razão prática (Após o Modernismo), colocando que as ciências sociais estão mais envolvidas com a segunda. (p.3 L121-L135) (p.3 L167- L172)\nSegundo o autor, nos anos 1960, no modernismo, surgiram dois ramos antagônicos na pesquisa em estratégia. O primeiro com interesse em ferramentas de planejamento estratégico como prática desenvolvidas em experiências práticas em empresas americanas. O segundo, da Escola de Administração de Harvard, inspirada nas pesquisas de Chandler, no início do século 20, preocupados com o progresso e a performance de empresas diversificadas e multidivisionais nos Estados Unidos e no restante do mundo. (p.4 L237-L255)\nWhittington propõe uma agenda dupla de pesquisa para a estratégia, ambas ancoradas na prática. (p.5 L345-L352)\nA primeira, a agenda sociológica, pode se basear nas tradições da sociologia das elites para entender quem alcança o poder para fazer a estratégia, da sociologia do conhecimento para explicar a divisão do trabalho e as habilidades e da sociologia da ciência e da tecnologia para análises sobre as ferramentas estratégicas (p.5 L373-L381)\nA segunda, agenda gerencial, baseada nas 3 tradições sociológicas anteriores (p.6 L508-L511), buscariam responder as seguintes respectivas questões: “Como alguém se torna estrategista?” (p.6 L512-L515) “Quais são as habilidades que os estrategistas necessitam e como podem ser adquiridas?” (p.7 L541-L543) e “Como as ferramentas estratégicas podem ser utilizadas mais efetivamente na prática gerencial?” (p.7 L569-L571)",
+    "research_question": "Quais pesquisas direcionadas à prática os pesquisadores europeus podem desenvolver para a estratégia “após o modernismo?.",
+    "theories": [],
+    "theory_verdicts": [
+      {
+        "item_id": "T1",
+        "name": "Estratégia como prática social (strategy-as-practice)",
+        "verdict": "uses",
+        "source_refs": [
+          "p.2 L057",
+          "L060"
+        ],
+        "quote": "\"À medida que nos aproximamos da prática mais percebemos que “estratégia” não é unicamente um atribuito das organizações mas constitui também uma atividade realizada pelas pessoas\"",
+        "note": ""
+      },
+      {
+        "item_id": "T2",
+        "name": "Modernismo e primazia da racionalidade teorética",
+        "verdict": "uses",
+        "source_refs": [
+          "p.2 L121",
+          "L125"
+        ],
+        "quote": "\"duas transformações cruciais na evolução do pensamento ocidental ... racionalidade teorética e da razão prática.\"",
+        "note": ""
+      },
+      {
+        "item_id": "T3",
+        "name": "'Após o modernismo' e a recuperação da razão prática",
+        "verdict": "uses",
+        "source_refs": [
+          "p.3 L169",
+          "L172"
+        ],
+        "quote": "Não se trata de uma simples rejeição pós moderna às ciências racionais mas sim de sua incorporação a um contexto mais amplo de prática racional.",
+        "note": ""
+      },
+      {
+        "item_id": "T4",
+        "name": "Pós-modernismo",
+        "verdict": "uses",
+        "source_refs": [
+          "p.3 L186",
+          "L188"
+        ],
+        "quote": "O pós modernismo desafia cada vez mais a racionalidade das teorias tradicionais em Administração",
+        "note": ""
+      },
+      {
+        "item_id": "T5",
+        "name": "Sociologia das elites",
+        "verdict": "uses",
+        "source_refs": [
+          "p.5 L386",
+          "L389"
+        ],
+        "quote": "A sociologia das elites está tradicionalmente preo cupada com temas como que tipos de pessoas possuem poder como essas pessoas poderosas se conectam e influenciam a sociedade",
+        "note": ""
+      },
+      {
+        "item_id": "T6",
+        "name": "Sociologia do trabalho e do conhecimento",
+        "verdict": "uses",
+        "source_refs": [
+          "p.6 L430",
+          "L433"
+        ],
+        "quote": "O trabalho as habilidades que ele envolve e a constante mudança na divisão de tarefas também constituem fontes tradicionais de preocupação da sociologia",
+        "note": ""
+      },
+      {
+        "item_id": "T7",
+        "name": "Sociologia da ciência e da tecnologia (CTS)",
+        "verdict": "uses",
+        "source_refs": [
+          "p.6 L462",
+          "L465"
+        ],
+        "quote": "Por fim a sociologia desafiou características determinísticas da ciência e da tecnologia reconcebendo as como elementos construídos socialmente e interpretados no momento em que são utilizados.",
+        "note": ""
+      },
+      {
+        "item_id": "T8",
+        "name": "Tradição mintzberguiana e estratégia emergente",
+        "verdict": "discusses",
+        "source_refs": [
+          "p.6 L444",
+          "L447"
+        ],
+        "quote": "caminhamos de um modelo de plane jamento centralizado e profissionalizado dos anos 1960 e 1970 para um modelo contemporâneo disperso en tre a gerência média e a periferia organizacional",
+        "note": ""
+      },
+      {
+        "item_id": "T9",
+        "name": "Escola do planejamento estratégico",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T10",
+        "name": "Economia industrial positivista da estratégia",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T11",
+        "name": "Modo 2 de produção de conhecimento / pesquisa engajada",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T12",
+        "name": "Sociologia institucional comparativa",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T13",
+        "name": "Teoria ator-rede (TAR)",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T14",
+        "name": "Teoria dos stakeholders",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T15",
+        "name": "Teoria da estruturação (Giddens)",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T16",
+        "name": "Teoria da agência",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      }
+    ],
+    "key_concepts": [
+      {
+        "concept": "racionalidade teorética",
+        "definition": "racionalidade por meio da imparcialidade, da quantificação e do elitismo científico. (p.3 L139-L141)",
+        "quote": "",
+        "source_refs": [
+          "p.3 L139",
+          "L141"
+        ]
+      },
+      {
+        "concept": "razão prática",
+        "definition": "incorporação, à racionalidade teórica, a um contexto mais amplo de prática racional. (p.3 L171-L172)",
+        "quote": "",
+        "source_refs": [
+          "p.3 L171",
+          "L172"
+        ]
+      }
+    ],
+    "methodology": {
+      "study_type": "teórico",
+      "design": "construção teórica",
+      "sample_type": "",
+      "sample_size": null,
+      "sector": "",
+      "period": "",
+      "methods": [],
+      "analysis_note": "",
       "source_refs": []
+    },
+    "main_findings": [
+      {
+        "finding": "Proposta de agenda dupla de pesquisa. A primeira, agenda sociológica,  baseada nas tradições da sociologia das elites, da sociologia do conhecimento  e da sociologia da ciência e da tecnologia (p.5 L373-L381). A segunda, agenda gerencial, baseada nessas 3 tradições sociológicas. (p.6 L508-p,7 L571)",
+        "type": "proposition",
+        "quote": "",
+        "source_refs": []
+      }
+    ],
+    "contribution": {
+      "theoretical": "Abertura para pesquisas em estratégia com modelos mais sociológicos em em vez de econômicos.",
+      "practical": "As práticas estratégicas são aperfeiçoadas com a sociologia."
     }
-  ],
-  "contribution": {
-    "theoretical": "Abertura para pesquisas em estratégia com modelos mais sociológicos em em vez de econômicos.",
-    "practical": "As práticas estratégicas são aperfeiçoadas com a sociologia."
   },
-  "self_assessment": {
-    "executive_summary": 5,
-    "research_question": 5,
-    "theories": 5,
-    "key_concepts": 5,
-    "methodology": 6,
-    "main_findings": 5,
-    "contribution": 5
-  },
-  "reflection_log": {
-    "q1": "O pouco tempo disponível para a necessária reflexão.",
-    "q2": "Identificação das teorias.",
-    "q3": "Melhorar o entendimento das teorias utilzadas.",
-    "q4": "Não"
-  },
-  "r2_warmup": {
-    "r1_article": "A02",
-    "pair_preference": "A",
-    "learned": "Os conceitos chaves podem ter maior ou menor quantidade dependendo que cada pesquisador. Alguns podem entender \"chaves\" como os poucos principais e outros podem entender como os necessários para dar um entendimento mais apronfundado.",
-    "redo": "Em relação ao meu trabalho no fichamento, não faria. Mas certamente, utilizaria a IA para aprimorar o meu entendimento e o meu fichamento."
+  "human_review": {
+    "reviewed": false,
+    "reviewer_id": "",
+    "reviewed_at": null,
+    "changes_summary": ""
   }
 }

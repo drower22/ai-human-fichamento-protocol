@@ -1,260 +1,271 @@
 {
+  "schema_version": "1.0.0",
+  "fichamento_id": "F-R2-A25-HUM",
   "article_id": "A25",
-  "participant_id": "S09",
-  "consent": "aceito",
-  "elapsed_minutes": 100,
-  "full_name": "Paulo Fernando Chmik",
-  "age": "46",
-  "gender": "Masculino",
-  "program": "Doutorado",
-  "executive_summary": "A pesquisa buscou compreender como líderes de três países (Brasil,  Itália  e  Estados  Unidos) lidaram com ao advento do Coronavírus em seu surgimento (encarado aqui como fato social). Para tanto, esta pesquisa se utilizou da teoria ator-rede (Latour, 2005), a partir da perspectiva da tradução, em especial considerando \"atores não humanos\" (como a Covid-19) e sua influência em um contexto desconhecido. A abordagem teórica consistiu em um recorte específico, focado na tradução, a partir do estudo seminal de Callon (1986), focado em quatro fases: (i)  problematização;  (ii)  interesse;  (iii)  engajamento;  (iv)  mobilização, onde, ao final, cada rede pode atuar como unidade única, onde os principais atores assumem a identidade do grupo. Para estudar o fenômeno, foram coletadas declarações públicas oficiais dos principais representantes destes países em sites e principais redes sociais, cuja análise foi indutiva e temática a partir de suas principais declarações. Os achados demonstraram quatro movimentos que representam as reações ao longo do tempo por estes países:   (i)  subjugação,  (ii)  domesticação,  (iii)  acomodação,  (iv)  incorporação, os quais, analisados em conjunto, evidenciam um processo de desinteresse, no qual os macroatores buscam sistematicamente desacreditar o ator não humano, independentemente dos efeitos que ele esteja causando. A pesquisa avança ao teorizar sobre desinteresse, ao mesmo tempo que evidencia a importância de atores \"não humanos\" em situações inesperadas e caóticas.",
-  "research_question": "A pesquisa não evidencia uma questão específica, mas traz um objetivo, explícito nas p.2  L073 e L074",
-  "theory_verdicts": [
-    {
-      "item_id": "T1",
-      "name": "Teoria ator-rede (TAR/ANT)",
-      "verdict": "discusses",
-      "source_refs": [
-        "p.8",
-        "L429",
-        "p.8",
-        "L442",
-        "p.6",
-        "L271"
-      ],
-      "quote": "",
-      "note": ""
+  "round": 2,
+  "source": "human",
+  "generator": {
+    "kind": "human",
+    "participant_id": "S09",
+    "elapsed_minutes": 100,
+    "submitted_at": "2026-12-10T12:17:06.683180Z",
+    "self_assessment": {
+      "executive_summary": 6,
+      "research_question": 6,
+      "theories": 5,
+      "key_concepts": 6,
+      "methodology": 7,
+      "main_findings": 6,
+      "contribution": 6
     },
-    {
-      "item_id": "T2",
-      "name": "Sociologia da tradução (os quatro momentos de Callon)",
-      "verdict": "discusses",
-      "source_refs": [
-        "p.8",
-        "L429"
-      ],
-      "quote": "",
-      "note": ""
+    "reflection_log": {
+      "q1": "A principal barreira se refere à língua do artigo ser em Inglês, o que reforça os parâmetros dominantes da literatura sobre Administração ter foco no Norte Global. Ademais, o artigo pode se mostrar com um grau de dificuldade elevado, se os estudantes não tiverem familiaridade com autores como Latour, por exemplo.",
+      "q2": "Não encontrei dificuldades",
+      "q3": "Eu leria mais sobre o tema e objeto do artigo.",
+      "q4": "Não."
     },
-    {
-      "item_id": "T3",
-      "name": "Interessement e suas imperfeições (dissidência, contra-alistamento, desemaranhamento)",
-      "verdict": "does_not_use",
-      "source_refs": [],
-      "quote": "",
-      "note": ""
-    },
-    {
-      "item_id": "T4",
-      "name": "Simetria humano/não-humano e o atuante (actant)",
-      "verdict": "discusses",
-      "source_refs": [
-        "p.11",
-        "L629",
-        "p.11",
-        "L667"
-      ],
-      "quote": "a",
-      "note": ""
-    },
-    {
-      "item_id": "T5",
-      "name": "Pós-humanismo, sociomaterialidade e agência distribuída",
-      "verdict": "does_not_use",
-      "source_refs": [],
-      "quote": "",
-      "note": ""
-    },
-    {
-      "item_id": "T6",
-      "name": "Poder, sujeição e resistência",
-      "verdict": "does_not_use",
-      "source_refs": [],
-      "quote": "",
-      "note": ""
-    },
-    {
-      "item_id": "T7",
-      "name": "Três correntes da tradução nos estudos organizacionais (TAR, knowledge-based, institucionalismo escandinavo)",
-      "verdict": "does_not_use",
-      "source_refs": [],
-      "quote": "",
-      "note": ""
-    },
-    {
-      "item_id": "T8",
-      "name": "Caso extremo como estratégia de teorização",
-      "verdict": "does_not_use",
-      "source_refs": [],
-      "quote": "",
-      "note": ""
-    },
-    {
-      "item_id": "T9",
-      "name": "Análise de narrativas/discurso como método",
-      "verdict": "does_not_use",
-      "source_refs": [],
-      "quote": "",
-      "note": ""
-    },
-    {
-      "item_id": "T10",
-      "name": "Lógicas institucionais",
-      "verdict": "does_not_use",
-      "source_refs": [],
-      "quote": "",
-      "note": ""
-    },
-    {
-      "item_id": "T11",
-      "name": "Sensemaking (Weick)",
-      "verdict": "does_not_use",
-      "source_refs": [],
-      "quote": "",
-      "note": ""
-    },
-    {
-      "item_id": "T12",
-      "name": "Teoria do framing (Goffman)",
-      "verdict": "does_not_use",
-      "source_refs": [],
-      "quote": "",
-      "note": ""
-    },
-    {
-      "item_id": "T13",
-      "name": "Gestão de crises",
-      "verdict": "does_not_use",
-      "source_refs": [],
-      "quote": "",
-      "note": ""
-    },
-    {
-      "item_id": "T14",
-      "name": "Isomorfismo institucional",
-      "verdict": "does_not_use",
-      "source_refs": [],
-      "quote": "",
-      "note": ""
-    },
-    {
-      "item_id": "T15",
-      "name": "Campos de batalha da pandemia: teoria dos jogos / estratégia militar",
-      "verdict": "does_not_use",
-      "source_refs": [],
-      "quote": "",
-      "note": ""
+    "r2_warmup": {
+      "r1_article": "A10",
+      "pair_preference": "B",
+      "learned": "A IA é mais atenta a detalhes que não consigo capturar, mas ela não é flexível (por exemplo, em relação à questão de pesquisa)",
+      "redo": "Leria com mais calma e atenção."
     }
-  ],
-  "theories": [],
-  "key_concepts": [
-    {
-      "concept": "covid-19/ coronavirus",
-      "definition": "A pandemia de COVID-19 se iniciou em dezembro de 2019 e se alastrou pelo mundo ao longo dos meses que se seguiram, afetando a rotina da população mundial dada a gravidade e letalidade dos casos, conforme p.6  L283 a p.6  L301",
-      "quote": "",
-      "source_refs": [
-        "p.6",
-        "L283",
-        "p.6",
-        "L301"
-      ]
-    },
-    {
-      "concept": "teoria ator-rede",
-      "definition": "Relações sociais entre os atores em um determinado contexto, sejam coletivos ou individuais -  p.2  L086 a p.3  L099",
-      "quote": "",
-      "source_refs": [
-        "p.2",
-        "L086",
-        "p.3",
-        "L099"
-      ]
-    },
-    {
-      "concept": "processo de tradução",
-      "definition": "Permite  uma  compreensão  mais  ampla  e  simétrica  da  organização  das  redes  e  suas  (trans)formações,  (i)  enfatizando  a  importância  da  negociação  de  papéis,  identidades  e  interesses  (por  meio  dos  processos  de  tradução)  e  (ii)  reconhecendo  os  agentes  não  humanos  como  partes  essenciais  desses  processos -  p.3  L105 a p.3  L109",
-      "quote": "",
-      "source_refs": [
-        "p.3",
-        "L105",
-        "p.3",
-        "L109"
-      ]
-    },
-    {
-      "concept": "desinteresse",
-      "definition": "\"Em  termos  teóricos,  o  processo  de  desinteresse  baseia-se  na  percepção  de  que  o  não  humano  (isto  é,  o  novo  coronavírus)  (i)  é  ativo  em  termos  de  participação  na  rede,  uma  vez  que  chega  a  alterar  planos  e  ações  humanas  no  sistema,  e  (ii)  apresenta  recalcitrância,  pois  resiste  (por  desinteresse)  aos  papéis  que  lhe  são  impostos.  - p.11  L668 a p.11  L676",
-      "quote": "",
-      "source_refs": [
-        "p.11",
-        "L668",
-        "p.11",
-        "L676"
-      ]
-    }
-  ],
-  "methodology": {
-    "study_type": "empírico",
-    "design": "estudo de caso múltiplo",
-    "sample_type": "discursos de presidentes dos EUA, BR e Itália",
-    "sample_size": null,
-    "sector": "três países",
-    "period": "janeiro de 2020 a maio de 2020",
-    "methods": [
-      "Análise foi indutiva e temática a partir das principais declarações"
+  },
+  "content": {
+    "executive_summary": "A pesquisa buscou compreender como líderes de três países (Brasil,  Itália  e  Estados  Unidos) lidaram com ao advento do Coronavírus em seu surgimento (encarado aqui como fato social). Para tanto, esta pesquisa se utilizou da teoria ator-rede (Latour, 2005), a partir da perspectiva da tradução, em especial considerando \"atores não humanos\" (como a Covid-19) e sua influência em um contexto desconhecido. A abordagem teórica consistiu em um recorte específico, focado na tradução, a partir do estudo seminal de Callon (1986), focado em quatro fases: (i)  problematização;  (ii)  interesse;  (iii)  engajamento;  (iv)  mobilização, onde, ao final, cada rede pode atuar como unidade única, onde os principais atores assumem a identidade do grupo. Para estudar o fenômeno, foram coletadas declarações públicas oficiais dos principais representantes destes países em sites e principais redes sociais, cuja análise foi indutiva e temática a partir de suas principais declarações. Os achados demonstraram quatro movimentos que representam as reações ao longo do tempo por estes países:   (i)  subjugação,  (ii)  domesticação,  (iii)  acomodação,  (iv)  incorporação, os quais, analisados em conjunto, evidenciam um processo de desinteresse, no qual os macroatores buscam sistematicamente desacreditar o ator não humano, independentemente dos efeitos que ele esteja causando. A pesquisa avança ao teorizar sobre desinteresse, ao mesmo tempo que evidencia a importância de atores \"não humanos\" em situações inesperadas e caóticas.",
+    "research_question": "A pesquisa não evidencia uma questão específica, mas traz um objetivo, explícito nas p.2  L073 e L074",
+    "theories": [],
+    "theory_verdicts": [
+      {
+        "item_id": "T1",
+        "name": "Teoria ator-rede (TAR/ANT)",
+        "verdict": "discusses",
+        "source_refs": [
+          "p.8",
+          "L429",
+          "p.8",
+          "L442",
+          "p.6",
+          "L271"
+        ],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T2",
+        "name": "Sociologia da tradução (os quatro momentos de Callon)",
+        "verdict": "discusses",
+        "source_refs": [
+          "p.8",
+          "L429"
+        ],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T3",
+        "name": "Interessement e suas imperfeições (dissidência, contra-alistamento, desemaranhamento)",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T4",
+        "name": "Simetria humano/não-humano e o atuante (actant)",
+        "verdict": "discusses",
+        "source_refs": [
+          "p.11",
+          "L629",
+          "p.11",
+          "L667"
+        ],
+        "quote": "a",
+        "note": ""
+      },
+      {
+        "item_id": "T5",
+        "name": "Pós-humanismo, sociomaterialidade e agência distribuída",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T6",
+        "name": "Poder, sujeição e resistência",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T7",
+        "name": "Três correntes da tradução nos estudos organizacionais (TAR, knowledge-based, institucionalismo escandinavo)",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T8",
+        "name": "Caso extremo como estratégia de teorização",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T9",
+        "name": "Análise de narrativas/discurso como método",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T10",
+        "name": "Lógicas institucionais",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T11",
+        "name": "Sensemaking (Weick)",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T12",
+        "name": "Teoria do framing (Goffman)",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T13",
+        "name": "Gestão de crises",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T14",
+        "name": "Isomorfismo institucional",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T15",
+        "name": "Campos de batalha da pandemia: teoria dos jogos / estratégia militar",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      }
     ],
-    "analysis_note": "",
-    "source_refs": []
-  },
-  "main_findings": [
-    {
-      "finding": "Subjugação",
-      "type": "empirical",
-      "quote": "pág. 7",
+    "key_concepts": [
+      {
+        "concept": "covid-19/ coronavirus",
+        "definition": "A pandemia de COVID-19 se iniciou em dezembro de 2019 e se alastrou pelo mundo ao longo dos meses que se seguiram, afetando a rotina da população mundial dada a gravidade e letalidade dos casos, conforme p.6  L283 a p.6  L301",
+        "quote": "",
+        "source_refs": [
+          "p.6",
+          "L283",
+          "p.6",
+          "L301"
+        ]
+      },
+      {
+        "concept": "teoria ator-rede",
+        "definition": "Relações sociais entre os atores em um determinado contexto, sejam coletivos ou individuais -  p.2  L086 a p.3  L099",
+        "quote": "",
+        "source_refs": [
+          "p.2",
+          "L086",
+          "p.3",
+          "L099"
+        ]
+      },
+      {
+        "concept": "processo de tradução",
+        "definition": "Permite  uma  compreensão  mais  ampla  e  simétrica  da  organização  das  redes  e  suas  (trans)formações,  (i)  enfatizando  a  importância  da  negociação  de  papéis,  identidades  e  interesses  (por  meio  dos  processos  de  tradução)  e  (ii)  reconhecendo  os  agentes  não  humanos  como  partes  essenciais  desses  processos -  p.3  L105 a p.3  L109",
+        "quote": "",
+        "source_refs": [
+          "p.3",
+          "L105",
+          "p.3",
+          "L109"
+        ]
+      },
+      {
+        "concept": "desinteresse",
+        "definition": "\"Em  termos  teóricos,  o  processo  de  desinteresse  baseia-se  na  percepção  de  que  o  não  humano  (isto  é,  o  novo  coronavírus)  (i)  é  ativo  em  termos  de  participação  na  rede,  uma  vez  que  chega  a  alterar  planos  e  ações  humanas  no  sistema,  e  (ii)  apresenta  recalcitrância,  pois  resiste  (por  desinteresse)  aos  papéis  que  lhe  são  impostos.  - p.11  L668 a p.11  L676",
+        "quote": "",
+        "source_refs": [
+          "p.11",
+          "L668",
+          "p.11",
+          "L676"
+        ]
+      }
+    ],
+    "methodology": {
+      "study_type": "empírico",
+      "design": "estudo de caso múltiplo",
+      "sample_type": "discursos de presidentes dos EUA, BR e Itália",
+      "sample_size": null,
+      "sector": "três países",
+      "period": "janeiro de 2020 a maio de 2020",
+      "methods": [
+        "Análise foi indutiva e temática a partir das principais declarações"
+      ],
+      "analysis_note": "",
       "source_refs": []
     },
-    {
-      "finding": "Domesticação",
-      "type": "empirical",
-      "quote": "pág. 8",
-      "source_refs": []
-    },
-    {
-      "finding": "Acomodação",
-      "type": "empirical",
-      "quote": "pág. 9",
-      "source_refs": []
-    },
-    {
-      "finding": "Incorporação",
-      "type": "empirical",
-      "quote": "pág. 10",
-      "source_refs": []
+    "main_findings": [
+      {
+        "finding": "Subjugação",
+        "type": "empirical",
+        "quote": "pág. 7",
+        "source_refs": []
+      },
+      {
+        "finding": "Domesticação",
+        "type": "empirical",
+        "quote": "pág. 8",
+        "source_refs": []
+      },
+      {
+        "finding": "Acomodação",
+        "type": "empirical",
+        "quote": "pág. 9",
+        "source_refs": []
+      },
+      {
+        "finding": "Incorporação",
+        "type": "empirical",
+        "quote": "pág. 10",
+        "source_refs": []
+      }
+    ],
+    "contribution": {
+      "theoretical": "teorização sobre  desinteresse",
+      "practical": "atuação do actante não humano"
     }
-  ],
-  "contribution": {
-    "theoretical": "teorização sobre  desinteresse",
-    "practical": "atuação do actante não humano"
   },
-  "self_assessment": {
-    "executive_summary": 6,
-    "research_question": 6,
-    "theories": 5,
-    "key_concepts": 6,
-    "methodology": 7,
-    "main_findings": 6,
-    "contribution": 6
-  },
-  "reflection_log": {
-    "q1": "A principal barreira se refere à língua do artigo ser em Inglês, o que reforça os parâmetros dominantes da literatura sobre Administração ter foco no Norte Global. Ademais, o artigo pode se mostrar com um grau de dificuldade elevado, se os estudantes não tiverem familiaridade com autores como Latour, por exemplo.",
-    "q2": "Não encontrei dificuldades",
-    "q3": "Eu leria mais sobre o tema e objeto do artigo.",
-    "q4": "Não."
-  },
-  "r2_warmup": {
-    "r1_article": "A10",
-    "pair_preference": "B",
-    "learned": "A IA é mais atenta a detalhes que não consigo capturar, mas ela não é flexível (por exemplo, em relação à questão de pesquisa)",
-    "redo": "Leria com mais calma e atenção."
+  "human_review": {
+    "reviewed": false,
+    "reviewer_id": "",
+    "reviewed_at": null,
+    "changes_summary": ""
   }
 }

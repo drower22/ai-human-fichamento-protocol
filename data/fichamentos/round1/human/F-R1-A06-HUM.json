@@ -1,0 +1,213 @@
+{
+  "schema_version": "1.0.0",
+  "fichamento_id": "F-R1-A06-HUM",
+  "article_id": "A06",
+  "round": 1,
+  "source": "human",
+  "generator": {
+    "kind": "human",
+    "participant_id": "S01",
+    "elapsed_minutes": 260,
+    "submitted_at": "2026-12-10T12:17:01.832224Z",
+    "self_assessment": {
+      "executive_summary": 3,
+      "research_question": 7,
+      "theories": 4,
+      "key_concepts": 5,
+      "methodology": 6,
+      "main_findings": 5,
+      "contribution": 4
+    },
+    "reflection_log": {
+      "q1": "dificuldade em compreender algumas teorias.",
+      "q2": "necessidade de foco por longo tempo para leitura e anotações.",
+      "q3": "separar mais espaço de tempo continuo em vez de pequenos trechos do dia para leitura e anotações.",
+      "q4": "nao."
+    },
+    "r2_warmup": null
+  },
+  "content": {
+    "executive_summary": "O paper avalia como a separação dos bacharelados em comunicacao social reconfigurou praticas educacionais em uma univ. publica brasileira, que ele chamou de alpha. Ele articula a perspectiva das logicas institucionais com a abordagem das praticas sociais, e conecta transformações no campo as atividades que sao realizadas na universidade. (p.2 L075-087; p.3 L091-109).\n\nFoi feito no formato de estudo de caso com entrevistas e documentos historicos. dos mais de 100 documentos xaminados, foram selecionados aprox. 30. As entrevistas envolveram tres professores, tres estudantes e dois tecnicos adm. Os dados foram trabalhados por analise de conteudo interpretativa, com identificacao das logicas e analises da estrutura de governanca das praticas. (p.5 L225-231; p.6 L249-262; p.7 L320-344).\n\nForam encontradas tres logicas: profissional, academica e normativa. A profisional predominou. (p.12 L656-679; p.13 L685-726; p.19 L1003-1023).\n\nA contribuição esta em mostrar como a hibridizacao se realiza nas praticas e permite responder pressoes institucionais. (p.22 L1173-1183; p.24 L1251-1270; p.24 L1277-1286).",
+    "research_question": "Como a interação entre lógicas institucionais modificou a pratica educacional em Com. Social na univ. Publica? (p.2 L075-080).",
+    "theories": [
+      {
+        "name": "(p.20 L1070-1080)",
+        "tradition": "",
+        "role": "",
+        "source_refs": [
+          "p.20 L1070-1080"
+        ]
+      }
+    ],
+    "theory_verdicts": [
+      {
+        "item_id": "T1",
+        "name": "Lógicas institucionais",
+        "verdict": "uses",
+        "source_refs": [
+          "p.2 L081-087",
+          "p.8 L398-408",
+          "p.19 L1003-1011"
+        ],
+        "quote": ".",
+        "note": ""
+      },
+      {
+        "item_id": "T2",
+        "name": "Hibridismo de lógicas institucionais",
+        "verdict": "uses",
+        "source_refs": [
+          "p.4 L149-157",
+          "p.19 L1003-1023"
+        ],
+        "quote": ".",
+        "note": ""
+      },
+      {
+        "item_id": "T3",
+        "name": "Teoria dos stakeholders",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T4",
+        "name": "Teoria das práticas sociais (estrutura de governança da prática)",
+        "verdict": "uses",
+        "source_refs": [
+          "p.5 L192-204",
+          "p.7 L369-386",
+          "p.14 L743-774"
+        ],
+        "quote": ".",
+        "note": ""
+      },
+      {
+        "item_id": "T5",
+        "name": "Tipos ideais weberianos aplicados às lógicas",
+        "verdict": "uses",
+        "source_refs": [
+          "p.8 L398-404",
+          "p.11 L553-565"
+        ],
+        "quote": ".",
+        "note": ""
+      },
+      {
+        "item_id": "T6",
+        "name": "Legitimidade organizacional",
+        "verdict": "uses",
+        "source_refs": [
+          "p.19 L1024-1033",
+          "p.20 L1037-1069"
+        ],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T7",
+        "name": "Teoria ator-rede",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T8",
+        "name": "Recursividade agência-estrutura institucional",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T9",
+        "name": "Capitalismo acadêmico / reformas neoliberais na educação superior",
+        "verdict": "discusses",
+        "source_refs": [
+          "p.9 L453-474",
+          "p.23 L1207-1234"
+        ],
+        "quote": ".",
+        "note": ""
+      },
+      {
+        "item_id": "T10",
+        "name": "Complexidade institucional e respostas organizacionais",
+        "verdict": "discusses",
+        "source_refs": [
+          "p.15 L793-808",
+          "p.17 L926-933"
+        ],
+        "quote": ".",
+        "note": ""
+      },
+      {
+        "item_id": "T11",
+        "name": "Desigualdades moldadas pelo contexto institucional",
+        "verdict": "uses",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      }
+    ],
+    "key_concepts": [
+      {
+        "concept": "Lógicas institucionais",
+        "definition": "raticas e materiais e construcoes simbolicas que orientam a interpretacao. p.3 L123)",
+        "quote": "",
+        "source_refs": [
+          "p.3 L123"
+        ]
+      },
+      {
+        "concept": "Estrutura de governança da prática",
+        "definition": "Organização da prática por entendimentos, regras e estruturas teleoafetivas. (p.14 L743-774)",
+        "quote": "",
+        "source_refs": [
+          "p.14 L743-774"
+        ]
+      }
+    ],
+    "methodology": {
+      "study_type": "empírico",
+      "design": "estudo de caso único em uma universidade federal",
+      "sample_type": "participantes envolvidos na transição dos bacharelados",
+      "sample_size": null,
+      "sector": "educacao superior pública.",
+      "period": "campo em 1995, debates de 2014, novos cursos de 2016 até 2021.",
+      "methods": [
+        "entrevistas + analise documental."
+      ],
+      "analysis_note": "analise de conteudo interpetativa.",
+      "source_refs": []
+    },
+    "main_findings": [
+      {
+        "finding": "a separacao dos bacharelados foi orientada pela valorização da formação técnica e da profissionalização.",
+        "type": "empirical",
+        "quote": "",
+        "source_refs": [
+          "p.13 L685-726"
+        ]
+      },
+      {
+        "finding": "reorganizacao envolveu reunioes por curso.",
+        "type": "proposition",
+        "quote": "",
+        "source_refs": []
+      }
+    ],
+    "contribution": {
+      "theoretical": "aproxima a logica institucional da analise das praticas. acompanha a combinacao entre elementos profissionais, academicos e normativos.",
+      "practical": "para coordenacoes e dirigentes, o caso oferece elementos para refletir sobre reformas curriculares. (p.24 L1271-1276)."
+    }
+  },
+  "human_review": {
+    "reviewed": false,
+    "reviewer_id": "",
+    "reviewed_at": null,
+    "changes_summary": ""
+  }
+}

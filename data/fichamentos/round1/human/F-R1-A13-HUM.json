@@ -1,0 +1,242 @@
+{
+  "schema_version": "1.0.0",
+  "fichamento_id": "F-R1-A13-HUM",
+  "article_id": "A13",
+  "round": 1,
+  "source": "human",
+  "generator": {
+    "kind": "human",
+    "participant_id": "S12",
+    "elapsed_minutes": 215,
+    "submitted_at": "2026-12-10T12:17:02.427954Z",
+    "self_assessment": {
+      "executive_summary": 3,
+      "research_question": 6,
+      "theories": 4,
+      "key_concepts": 2,
+      "methodology": 6,
+      "main_findings": 4,
+      "contribution": 5
+    },
+    "reflection_log": {
+      "q1": "A principal barreira nesse fichamento foi o cansaço decorrente de outras atividades combinado com a falta de motivação e falta de propósito em fichar esses textos. Com certeza deixei conceitos-chave e achados da pesquisa de fora do fichamento por já estar exausto.",
+      "q2": "Os pesquisadores usaram uma combinação de metodologias de revisão bibliográfica de artigos com a apresentação de um estudo de caso feito por um dos autores, demorei para entender isso e em classificar no formato apresentado por esse modelo de fichamento.",
+      "q3": "Usaria a IA para facilitar o trabalho mecânico.",
+      "q4": "Nesse fichamento, eu não usei IA, mas usei ferramentas como atalho de busca, digitação de nomes e palavras usando a ferramenta copiar e colar, usei computador, usei o aplicativo do drive e o Adobe para fazer as leituras, buscas e anotações.\nDiferentemente do primeiro fichamento que eu li o texto buscando entendê-lo, para poder fichá-lo (até porque eu me interessei pelo tema do primeiro texto), esse texto eu fiz as buscas das teorias por meio do atalho de busca e analisei trecho por trecho para classificar em “USA”, “DISCUTE” ou “NÃO USA”. Pois o fichamento não exige que eu entenda o texto, ele exige que eu seja capaz de separar mecanicamente algumas informações presentes no texto. As ideias de pesquisa, o aprendizado profissional, as críticas ao texto e sua estrutura, ficam ignoradas na folha de fichamento, elas pertencem somente a mim, ser humano pesquisador. Eu sou capaz de carregar comigo as impressões que tive ao ler o texto."
+    },
+    "r2_warmup": null
+  },
+  "content": {
+    "executive_summary": "Problema: “O uso da observação participante nos estudos da área de Administração da Informação (AI) no Brasil ainda é incipiente” (p.1 L019 - L020) \nabordagem teórica: Este artigo apresenta elementos essenciais do uso da observação participante, seus principais benefícios, suas dificuldades e desafios enfrentados para a sua adoção (p.1 L020 - L021) \nMétodo: “Foram analisados estudos empíricos de AI que adotaram a observação participante e uma experiência vivenciada em pesquisa com 12 meses no campo” (p.1 L021 - L023)\nAchados e contribuições: “discutindo as lições apreendidas e apresentando sugestões para fomentar a adoção da observação participante em pesquisas de AI.” (p.1 L023 - L024)",
+    "research_question": "Quais são os principais benefícios, as fragilidades e as dificuldades verificados com a adoção da observação participante e como eles influenciam a pesquisa?",
+    "theories": [],
+    "theory_verdicts": [
+      {
+        "item_id": "T1",
+        "name": "Observação participante / etnografia",
+        "verdict": "uses",
+        "source_refs": [
+          "p.4 L269",
+          "p.4 L273",
+          "L290"
+        ],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T2",
+        "name": "Tipologia de papéis de membro em pesquisa de campo",
+        "verdict": "uses",
+        "source_refs": [
+          "p.4 L272",
+          "L345"
+        ],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T3",
+        "name": "Teoria ator-rede",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T4",
+        "name": "Elementos empíricos e teóricos do método (liberdade, acesso, relacionamento, confiabilidade, especificidade, objetividade)",
+        "verdict": "uses",
+        "source_refs": [
+          "p.11 L1163",
+          "L1173"
+        ],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T5",
+        "name": "Confiabilidade e validade na pesquisa qualitativa",
+        "verdict": "uses",
+        "source_refs": [
+          "p.11 L1111",
+          "L112",
+          "p.12 L1236",
+          "L1239"
+        ],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T6",
+        "name": "Epistemologias interpretativa e crítica vs. positivista",
+        "verdict": "uses",
+        "source_refs": [
+          "p.2 L076",
+          "L081",
+          "p.3 L196",
+          "L202",
+          "p.3 L218",
+          "L224",
+          "p.3 L230",
+          "L233",
+          "p.2 L109",
+          "L118"
+        ],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T7",
+        "name": "Metodologias qualitativas e teoria fundamentada nos dados",
+        "verdict": "uses",
+        "source_refs": [
+          "p.3 L206",
+          "L217"
+        ],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T8",
+        "name": "Fenomenologia",
+        "verdict": "discusses",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T9",
+        "name": "Estudo de caso único e revelador",
+        "verdict": "uses",
+        "source_refs": [
+          "p.7 L781",
+          "L787"
+        ],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T10",
+        "name": "Alinhamento estratégico negócio-TI e sua dimensão social",
+        "verdict": "uses",
+        "source_refs": [
+          "p.7 L735",
+          "L749",
+          "p.11 L1151",
+          "L1162"
+        ],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T11",
+        "name": "Drifting da tecnologia",
+        "verdict": "uses",
+        "source_refs": [
+          "p.3 L193",
+          "L205"
+        ],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T12",
+        "name": "Estratégia como prática",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T13",
+        "name": "Dualidade da tecnologia",
+        "verdict": "uses",
+        "source_refs": [
+          "p.2 L109",
+          "L111",
+          "p.3 L193",
+          "L205"
+        ],
+        "quote": "",
+        "note": ""
+      }
+    ],
+    "key_concepts": [
+      {
+        "concept": "Observação participante",
+        "definition": "um método no qual o observador participa \ndo dia a dia das pessoas que estão sendo estu\ndadas, seja abertamente no papel de pesquisa\ndor ou secretamente em algum papel disfarçado, \nobservando como as coisas acontecem, ouvindo \no que é dito e questionado pelas pessoas duran\nte um período de tempo. (p.3 L245 -  L251)\n\nNuma definição mais operacional, Denzin (1989, p. 157\n158) apresenta a observação participante “como uma estratégia \nde campo que combina, simultaneamente, a análise de documentos, a entrevista de informantes, a participação, a observa\nção direta, e a introspecção” (p.4 L269 - L317)",
+        "quote": "",
+        "source_refs": [
+          "p.3 L245",
+          "L251",
+          "p.4 L269",
+          "L317"
+        ]
+      }
+    ],
+    "methodology": {
+      "study_type": "revisão",
+      "design": "A análise da adoção da observação participante em AI teve  como base: (i) a revisão dos artigos da área que utilizam a ob servação participante como método de coleta de dados publi cados, nos últimos 10 anos, em periódicos de qualidade do Bra sil, e (ii) o estudo de uma experiência vivenciada com a adoção  do método",
+      "sample_type": "Foram analisados 273 arti gos publicados em 12 periódicos nacionais da área de Adminis tração, dos extratos A (1 e 2) e B (1 e 2)",
+      "sample_size": null,
+      "sector": "Onze dos periódicos abrangem toda a área e  um é específico de AI",
+      "period": "O interstício de 2000-2010",
+      "methods": [
+        "Revisão bibliográfica",
+        "análise documental",
+        "observação participante",
+        "entrevistas"
+      ],
+      "analysis_note": "Foi realizada a revisão de 273 artigos combinado com o relator de uma experiência empírica de um estudo de caso punico",
+      "source_refs": []
+    },
+    "main_findings": [
+      {
+        "finding": "Baixa utilização da observação participante",
+        "type": "empirical",
+        "quote": "",
+        "source_refs": [
+          "p.6 L598-599"
+        ]
+      },
+      {
+        "finding": "Descrição metodológica com fragilidade",
+        "type": "empirical",
+        "quote": "",
+        "source_refs": [
+          "p.6 L646-654"
+        ]
+      }
+    ],
+    "contribution": {
+      "theoretical": "A principal contribuição do artigo é metodológica, com implicações teóricas. Os autores não apresentam uma nova teoria organizacional, mas sistematizam os conhecimentos sobre a observação participante, evidenciando seus benefícios, fragilidades e dificuldades de aplicação nas pesquisas em Administração da Informação",
+      "practical": "A contribuição prática está na apresentação de orientações para planejar, executar e analisar pesquisas que utilizam observação participante."
+    }
+  },
+  "human_review": {
+    "reviewed": false,
+    "reviewer_id": "",
+    "reviewed_at": null,
+    "changes_summary": ""
+  }
+}

@@ -1,230 +1,241 @@
 {
+  "schema_version": "1.0.0",
+  "fichamento_id": "F-R2-A17-HUM",
   "article_id": "A17",
-  "participant_id": "S13",
-  "consent": "aceito",
-  "elapsed_minutes": 240,
-  "full_name": "Diego Yukio Tominaga",
-  "age": "40",
-  "gender": "Masculino",
-  "program": "Mestrado",
-  "executive_summary": "O estudo analisa como o sensegiving atuou como prática estratégica nas narrativas da Samarco após o rompimento da barragem de Fundão (p.1 L021–L022). A pesquisa qualitativa baseou-se em dados secundários coletados até agosto de 2017, reunindo 307 arquivos (893 páginas) do site da Samarco, 52 vídeos (191 minutos) do YouTube da empresa e 297 arquivos (647 páginas) da Fundação Renova (p.8 L336-L366). Inferiram-se seis momentos narrativos direcionados à retomada das operações: (1) esclarecimentos e comprometimento da organização (p.10 L491–L492), (2) discurso responsivo próximo à população impactada (p.10 L492–L494), (3) narrativa de renascimento com a Fundação Renova (p.10 L494–L495), (4) narrativa defensiva sobre a magnitude do desastre para justificar a inação (p.10 L495–L496), (5) impactos da paralisação da operação (p.10 L496-L497) e (6) narrativa para voltar a operar (p.11 L499–L500). A empresa posiciona-se como vítima, herói e salvador econômico (p.19 L852–L854), e evidencia o papel performativo das narrativas no strategizing em crises (p.19 L885).",
-  "research_question": "Não há uma pergunta de pesquisa, mas o objetivo está claramente definido, então a pergunta poderia ser escrita como segue:\nPergunta: Como ocorreu o processo de sensegiving nas narrativas da Samarco, como uma prática estratégica, após o rompimento na barragem de Fundão? (p.1 L021–L022)",
-  "theory_verdicts": [
-    {
-      "item_id": "T1",
-      "name": "Estratégia como prática social (strategy-as-practice, SAP)",
-      "verdict": "uses",
-      "source_refs": [
-        "p.7 L317",
-        "L321"
-      ],
-      "quote": "A quarta característica diz respeito ao fato de que as narrativas organizacionais são parte de uma estrutura multifacetada ligando se aos níveis micro e macro de diferentes maneiras e exigindo foco em elementos específicos de análise dependendo do nível a ser apreendido. Essa característica é particularmente importante para que se possa realizar o projeto ontológico da perspectiva da estratégia como prática social trabalhando a interligação entre os diferentes níveis de análise.",
-      "note": ""
+  "round": 2,
+  "source": "human",
+  "generator": {
+    "kind": "human",
+    "participant_id": "S13",
+    "elapsed_minutes": 240,
+    "submitted_at": "2026-12-10T12:17:05.076150Z",
+    "self_assessment": {
+      "executive_summary": 4,
+      "research_question": 6,
+      "theories": 6,
+      "key_concepts": 5,
+      "methodology": 6,
+      "main_findings": 6,
+      "contribution": 5
     },
-    {
-      "item_id": "T2",
-      "name": "Strategizing",
-      "verdict": "uses",
-      "source_refs": [
-        "p.11 L514",
-        "L516"
-      ],
-      "quote": "A estratégia passa então a ser um assunto “aberto” muitos participam da sua discussão e a organização passa a investir fortemente em uma estratégia discursiva na qual a narrativa figura como uma prática de sensegiving inerente ao strategizing pós desastre.",
-      "note": ""
+    "reflection_log": {
+      "q1": "Para essa rodada não houveram tantas barreiras na leitura do artigo. (foi uma leitura agradável)",
+      "q2": "É trabalhoso e cansativo procurar as referências no formato p. L.",
+      "q3": "Iria aprimorar os conceitos encontrados, creio que isso pode ser melhor explorado.",
+      "q4": "Não usei para fazer o fichamento, mas usei o notebook LM para localizar as referências de página e linha quando fui preencher o formulário on-line."
     },
-    {
-      "item_id": "T3",
-      "name": "Sensegiving",
-      "verdict": "uses",
-      "source_refs": [
-        "p.13 L597",
-        "p.14 L663"
-      ],
-      "quote": "desastre e direcionam o processo de sensegiving que enreda uma estratégia discursiva cujo foco é conseguir Antes da notícia já existiam figuras que remetiam a um exercício de sensegiving direcionado",
-      "note": ""
-    },
-    {
-      "item_id": "T4",
-      "name": "Sensemaking",
-      "verdict": "uses",
-      "source_refs": [
-        "p.7 L300"
-      ],
-      "quote": "A primeira característica já citada neste texto como definidora do conceito de narrativas é que as narrativas organizacionais são construções discursivas temporais que proporcionam um meio para o sensemaking e o sensegiving individual social e organizacional.",
-      "note": ""
-    },
-    {
-      "item_id": "T5",
-      "name": "Narrativas organizacionais (virada narrativa)",
-      "verdict": "uses",
-      "source_refs": [
-        "p.11 L502",
-        "L503"
-      ],
-      "quote": "Os momentos narrativos constituem em uma primeira análise o enredo temporal das narrativas produzidas pela Samarco no período pós rompimento",
-      "note": ""
-    },
-    {
-      "item_id": "T6",
-      "name": "Legitimação discursiva / legitimidade organizacional",
-      "verdict": "uses",
-      "source_refs": [
-        "p.13 L596"
-      ],
-      "quote": "que enreda uma estratégia discursiva cujo foco é conseguir recuperar sua imagem organizacional e legitimidade:",
-      "note": ""
-    },
-    {
-      "item_id": "T7",
-      "name": "Open strategy (estratégia aberta)",
-      "verdict": "does_not_use",
-      "source_refs": [],
-      "quote": "",
-      "note": ""
-    },
-    {
-      "item_id": "T8",
-      "name": "Teorias da prática social",
-      "verdict": "discusses",
-      "source_refs": [
-        "p.4 L172"
-      ],
-      "quote": "No entanto não se pode tratar a práxis dissociada do entendimento que se tem da ação humana que inclusive é base para as teorias que trabalham os conceitos de práticas sociais",
-      "note": ""
-    },
-    {
-      "item_id": "T9",
-      "name": "Dimensão ético-moral da estratégia (ética das virtudes, práxis)",
-      "verdict": "does_not_use",
-      "source_refs": [],
-      "quote": "",
-      "note": ""
-    },
-    {
-      "item_id": "T10",
-      "name": "Homo narrans (paradigma narrativo)",
-      "verdict": "does_not_use",
-      "source_refs": [],
-      "quote": "",
-      "note": ""
-    },
-    {
-      "item_id": "T11",
-      "name": "Licença social para operar (social license to operate)",
-      "verdict": "discusses",
-      "source_refs": [
-        "p.2 L075"
-      ],
-      "quote": "A partir do rompimento da barragem de Fundão a Samarco tornou se inoperante e por consequência também perdeu sua licença social para operar",
-      "note": ""
-    },
-    {
-      "item_id": "T12",
-      "name": "Teoria dos stakeholders",
-      "verdict": "does_not_use",
-      "source_refs": [],
-      "quote": "",
-      "note": ""
-    },
-    {
-      "item_id": "T13",
-      "name": "Isomorfismo institucional",
-      "verdict": "does_not_use",
-      "source_refs": [],
-      "quote": "",
-      "note": ""
-    },
-    {
-      "item_id": "T14",
-      "name": "Teoria do reparo de imagem (image repair)",
-      "verdict": "does_not_use",
-      "source_refs": [],
-      "quote": "",
-      "note": ""
+    "r2_warmup": {
+      "r1_article": "A03",
+      "pair_preference": "B",
+      "learned": "O fichamento por meio da IA, captura uma maior quantidade de detalhes que acabam não sendo evidenciados pelo fichamento do aluno.",
+      "redo": "Sim, realizaria ao menos mais duas leituras do artigo completo, com o objetivo de capturar maiores detalhes."
     }
-  ],
-  "theories": [],
-  "key_concepts": [
-    {
-      "concept": "Estratégia como prática social",
-      "definition": "p.4 L148 A perspectiva da estratégia como prática social propõe-se a compreendê-la como uma realização\nhumana, imersa socialmente e fruto de um processo de construção socia",
-      "quote": "",
-      "source_refs": [
-        "p.4 L148"
-      ]
-    },
-    {
-      "concept": "Práxis",
-      "definition": "p.4 L177 A práxis humana refere-se àquilo que os sujeitos efetivamente realizam no seu cotidiano. Na filosofia,\no conceito foi inicialmente empregado como oposto à atividade de teorização, para evidenciar a realização\nprática cotidiana (Abbagnano, 1998).",
-      "quote": "",
-      "source_refs": [
-        "p.4 L177"
-      ]
-    },
-    {
-      "concept": "Praticantes",
-      "definition": "p.4 L159 os praticantes (que são muito mais amplos que somente os estrategistas\nque concebem a estratégia) realizam essa estratégia.",
-      "quote": "",
-      "source_refs": [
-        "p.4 L159"
-      ]
-    }
-  ],
-  "methodology": {
-    "study_type": "empírico",
-    "design": "estudo qualitativo com uso de dados secundários",
-    "sample_type": "Documentos, vídeos e notícias.",
-    "sample_size": null,
-    "sector": "Mineração",
-    "period": "nov/2015 - ag/2017",
-    "methods": [
-      "Análise documental"
+  },
+  "content": {
+    "executive_summary": "O estudo analisa como o sensegiving atuou como prática estratégica nas narrativas da Samarco após o rompimento da barragem de Fundão (p.1 L021–L022). A pesquisa qualitativa baseou-se em dados secundários coletados até agosto de 2017, reunindo 307 arquivos (893 páginas) do site da Samarco, 52 vídeos (191 minutos) do YouTube da empresa e 297 arquivos (647 páginas) da Fundação Renova (p.8 L336-L366). Inferiram-se seis momentos narrativos direcionados à retomada das operações: (1) esclarecimentos e comprometimento da organização (p.10 L491–L492), (2) discurso responsivo próximo à população impactada (p.10 L492–L494), (3) narrativa de renascimento com a Fundação Renova (p.10 L494–L495), (4) narrativa defensiva sobre a magnitude do desastre para justificar a inação (p.10 L495–L496), (5) impactos da paralisação da operação (p.10 L496-L497) e (6) narrativa para voltar a operar (p.11 L499–L500). A empresa posiciona-se como vítima, herói e salvador econômico (p.19 L852–L854), e evidencia o papel performativo das narrativas no strategizing em crises (p.19 L885).",
+    "research_question": "Não há uma pergunta de pesquisa, mas o objetivo está claramente definido, então a pergunta poderia ser escrita como segue:\nPergunta: Como ocorreu o processo de sensegiving nas narrativas da Samarco, como uma prática estratégica, após o rompimento na barragem de Fundão? (p.1 L021–L022)",
+    "theories": [],
+    "theory_verdicts": [
+      {
+        "item_id": "T1",
+        "name": "Estratégia como prática social (strategy-as-practice, SAP)",
+        "verdict": "uses",
+        "source_refs": [
+          "p.7 L317",
+          "L321"
+        ],
+        "quote": "A quarta característica diz respeito ao fato de que as narrativas organizacionais são parte de uma estrutura multifacetada ligando se aos níveis micro e macro de diferentes maneiras e exigindo foco em elementos específicos de análise dependendo do nível a ser apreendido. Essa característica é particularmente importante para que se possa realizar o projeto ontológico da perspectiva da estratégia como prática social trabalhando a interligação entre os diferentes níveis de análise.",
+        "note": ""
+      },
+      {
+        "item_id": "T2",
+        "name": "Strategizing",
+        "verdict": "uses",
+        "source_refs": [
+          "p.11 L514",
+          "L516"
+        ],
+        "quote": "A estratégia passa então a ser um assunto “aberto” muitos participam da sua discussão e a organização passa a investir fortemente em uma estratégia discursiva na qual a narrativa figura como uma prática de sensegiving inerente ao strategizing pós desastre.",
+        "note": ""
+      },
+      {
+        "item_id": "T3",
+        "name": "Sensegiving",
+        "verdict": "uses",
+        "source_refs": [
+          "p.13 L597",
+          "p.14 L663"
+        ],
+        "quote": "desastre e direcionam o processo de sensegiving que enreda uma estratégia discursiva cujo foco é conseguir Antes da notícia já existiam figuras que remetiam a um exercício de sensegiving direcionado",
+        "note": ""
+      },
+      {
+        "item_id": "T4",
+        "name": "Sensemaking",
+        "verdict": "uses",
+        "source_refs": [
+          "p.7 L300"
+        ],
+        "quote": "A primeira característica já citada neste texto como definidora do conceito de narrativas é que as narrativas organizacionais são construções discursivas temporais que proporcionam um meio para o sensemaking e o sensegiving individual social e organizacional.",
+        "note": ""
+      },
+      {
+        "item_id": "T5",
+        "name": "Narrativas organizacionais (virada narrativa)",
+        "verdict": "uses",
+        "source_refs": [
+          "p.11 L502",
+          "L503"
+        ],
+        "quote": "Os momentos narrativos constituem em uma primeira análise o enredo temporal das narrativas produzidas pela Samarco no período pós rompimento",
+        "note": ""
+      },
+      {
+        "item_id": "T6",
+        "name": "Legitimação discursiva / legitimidade organizacional",
+        "verdict": "uses",
+        "source_refs": [
+          "p.13 L596"
+        ],
+        "quote": "que enreda uma estratégia discursiva cujo foco é conseguir recuperar sua imagem organizacional e legitimidade:",
+        "note": ""
+      },
+      {
+        "item_id": "T7",
+        "name": "Open strategy (estratégia aberta)",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T8",
+        "name": "Teorias da prática social",
+        "verdict": "discusses",
+        "source_refs": [
+          "p.4 L172"
+        ],
+        "quote": "No entanto não se pode tratar a práxis dissociada do entendimento que se tem da ação humana que inclusive é base para as teorias que trabalham os conceitos de práticas sociais",
+        "note": ""
+      },
+      {
+        "item_id": "T9",
+        "name": "Dimensão ético-moral da estratégia (ética das virtudes, práxis)",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T10",
+        "name": "Homo narrans (paradigma narrativo)",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T11",
+        "name": "Licença social para operar (social license to operate)",
+        "verdict": "discusses",
+        "source_refs": [
+          "p.2 L075"
+        ],
+        "quote": "A partir do rompimento da barragem de Fundão a Samarco tornou se inoperante e por consequência também perdeu sua licença social para operar",
+        "note": ""
+      },
+      {
+        "item_id": "T12",
+        "name": "Teoria dos stakeholders",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T13",
+        "name": "Isomorfismo institucional",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T14",
+        "name": "Teoria do reparo de imagem (image repair)",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      }
     ],
-    "analysis_note": "",
-    "source_refs": []
-  },
-  "main_findings": [
-    {
-      "finding": "Construção da narrativa em seis momentos.",
-      "type": "empirical",
-      "quote": "p. 10",
-      "source_refs": [
-        "L491",
-        "L499"
-      ]
+    "key_concepts": [
+      {
+        "concept": "Estratégia como prática social",
+        "definition": "p.4 L148 A perspectiva da estratégia como prática social propõe-se a compreendê-la como uma realização\nhumana, imersa socialmente e fruto de um processo de construção socia",
+        "quote": "",
+        "source_refs": [
+          "p.4 L148"
+        ]
+      },
+      {
+        "concept": "Práxis",
+        "definition": "p.4 L177 A práxis humana refere-se àquilo que os sujeitos efetivamente realizam no seu cotidiano. Na filosofia,\no conceito foi inicialmente empregado como oposto à atividade de teorização, para evidenciar a realização\nprática cotidiana (Abbagnano, 1998).",
+        "quote": "",
+        "source_refs": [
+          "p.4 L177"
+        ]
+      },
+      {
+        "concept": "Praticantes",
+        "definition": "p.4 L159 os praticantes (que são muito mais amplos que somente os estrategistas\nque concebem a estratégia) realizam essa estratégia.",
+        "quote": "",
+        "source_refs": [
+          "p.4 L159"
+        ]
+      }
+    ],
+    "methodology": {
+      "study_type": "empírico",
+      "design": "estudo qualitativo com uso de dados secundários",
+      "sample_type": "Documentos, vídeos e notícias.",
+      "sample_size": null,
+      "sector": "Mineração",
+      "period": "nov/2015 - ag/2017",
+      "methods": [
+        "Análise documental"
+      ],
+      "analysis_note": "",
+      "source_refs": []
     },
-    {
-      "finding": "Posicionamento como vítima, herói e salvador",
-      "type": "empirical",
-      "quote": "",
-      "source_refs": [
-        "p.19 L852"
-      ]
+    "main_findings": [
+      {
+        "finding": "Construção da narrativa em seis momentos.",
+        "type": "empirical",
+        "quote": "p. 10",
+        "source_refs": [
+          "L491",
+          "L499"
+        ]
+      },
+      {
+        "finding": "Posicionamento como vítima, herói e salvador",
+        "type": "empirical",
+        "quote": "",
+        "source_refs": [
+          "p.19 L852"
+        ]
+      }
+    ],
+    "contribution": {
+      "theoretical": "O artigo apresenta três contribuições teóricas principais: Sensegiving como prática estratégica, pressão pela abertura da estratégia e dimesnão ético-moral das práticas.",
+      "practical": "Não está explícito. Mas fica claro a importância de analisar as narrativas das organizações e seus impactos na sociedade."
     }
-  ],
-  "contribution": {
-    "theoretical": "O artigo apresenta três contribuições teóricas principais: Sensegiving como prática estratégica, pressão pela abertura da estratégia e dimesnão ético-moral das práticas.",
-    "practical": "Não está explícito. Mas fica claro a importância de analisar as narrativas das organizações e seus impactos na sociedade."
   },
-  "self_assessment": {
-    "executive_summary": 4,
-    "research_question": 6,
-    "theories": 6,
-    "key_concepts": 5,
-    "methodology": 6,
-    "main_findings": 6,
-    "contribution": 5
-  },
-  "reflection_log": {
-    "q1": "Para essa rodada não houveram tantas barreiras na leitura do artigo. (foi uma leitura agradável)",
-    "q2": "É trabalhoso e cansativo procurar as referências no formato p. L.",
-    "q3": "Iria aprimorar os conceitos encontrados, creio que isso pode ser melhor explorado.",
-    "q4": "Não usei para fazer o fichamento, mas usei o notebook LM para localizar as referências de página e linha quando fui preencher o formulário on-line."
-  },
-  "r2_warmup": {
-    "r1_article": "A03",
-    "pair_preference": "B",
-    "learned": "O fichamento por meio da IA, captura uma maior quantidade de detalhes que acabam não sendo evidenciados pelo fichamento do aluno.",
-    "redo": "Sim, realizaria ao menos mais duas leituras do artigo completo, com o objetivo de capturar maiores detalhes."
+  "human_review": {
+    "reviewed": false,
+    "reviewer_id": "",
+    "reviewed_at": null,
+    "changes_summary": ""
   }
 }

@@ -1,313 +1,324 @@
 {
+  "schema_version": "1.0.0",
+  "fichamento_id": "F-R2-A27-HUM",
   "article_id": "A27",
-  "participant_id": "S10",
-  "consent": "aceito",
-  "elapsed_minutes": 240,
-  "full_name": "Luis Fernando de Sousa",
-  "age": "46",
-  "gender": "Masculino",
-  "program": "Mestrado",
-  "executive_summary": "O artigo avalia como a interdependência entre rotinas ajuda a conciliar padronização e flexibilidade nos serviços profissionais (p.5 L413-416). O estudo acompanhou a rotina de avaliação de contratos de resseguro contra catástrofes nos Estados Unidos (p.3 L108-110). O desafio era adaptar cada avaliação e manter os valores comparáveis (p.7 L592-597).\nUtiliza como base teórica a visão performativa da teoria das rotinas que considera o padrão da rotina e como os profissionais a executam na prática (p.3 L207-216).\nA pesquisa tem abordagem etnográfica. Os autores usaram observação não participante, entrevistas e análise de documentos (p.3 L108-110 e p.6 L513-516). O trabalho de campo acompanhou um ciclo anual em 11 resseguradoras. Para este artigo, foram analisados os dados de 24 subscritores (p.6 L517-520 e L525-529). A análise começou em campo e os autores organizaram as atividades observadas em um fluxograma (p.6 L564-574).\nForam identificadas três fases de avaliação: começava com a análise técnica, passava pela análise técnica ponderada e chegava à análise de mercado (p.7 L576-587). O encontro com outra rotina podia favorecer a padronização ou a adaptação (p.16 L1925-1931). Alguns encontros entre rotinas eram obrigatórios e em outros o subscritor decidia quando recorrer a outra rotina (p.16 L1931-1938). Na avaliação dos contratos, os subscritores levavam em conta as pressões de outras rotinas e ajustavam suas ações para equilibrar padronização e flexibilidade (p.17 L1940-1945). O equilíbrio acontecia dentro da mesma tarefa (reciprocal task interdependence) (p.17 L1945-1955).\nComo contribuição teórica, o artigo apresenta um framework que explica como os profissionais equilibram padronização e flexibilidade (p.18 L2130-2139). Eles usam seu julgamento para ajustar o trabalho dentro da mesma tarefa (p.17 L1945-1955). Como contribuição prática, os profissionais podem seguir um padrão comum e manter a liberdade para adaptar o serviço. Isso ajuda a acompanhar o trabalho e a explicar as decisões (p.21 L2416-2426).",
-  "research_question": "A questão de pesquisa aparece de forma explícita (p.5 L413-416): Como a interdependência entre rotinas influencia a coordenação das demandas concorrentes por padronização e flexibilidade no contexto de rotinas de serviços profissionais?",
-  "theory_verdicts": [
-    {
-      "item_id": "T1",
-      "name": "Dinâmica de rotinas — visão performativa (ostensive/performative)",
-      "verdict": "uses",
-      "source_refs": [
-        "p.3 L193-201",
-        "p.3 L207-216"
-      ],
-      "quote": "Base teórica para analisar rotinas e",
-      "note": ""
+  "round": 2,
+  "source": "human",
+  "generator": {
+    "kind": "human",
+    "participant_id": "S10",
+    "elapsed_minutes": 240,
+    "submitted_at": "2026-12-10T12:17:07.101775Z",
+    "self_assessment": {
+      "executive_summary": 4,
+      "research_question": 7,
+      "theories": 6,
+      "key_concepts": 6,
+      "methodology": 6,
+      "main_findings": 5,
+      "contribution": 5
     },
-    {
-      "item_id": "T2",
-      "name": "A tensão padronização–flexibilidade",
-      "verdict": "uses",
-      "source_refs": [
-        "p.2 L085-086",
-        "p.2 L097-102",
-        "p.3 L164-172"
-      ],
-      "quote": "ponto central do artigo. e",
-      "note": ""
+    "reflection_log": {
+      "q1": "Achei esse artigo de uma complexidade maior, não necessariamente pelo conteúdo mas pela linguagem. Os autores utilizam uma linguagem mais rebuscada e acabam complicando o entendimento. por exemplo: \"coordination of coexisting ostensive patterns\" ou \"reciprocal task interdependence\".\nTambém não tinha familiaridade com alguns conceitos e teorias do artigo o que me fez levar mais tempo.",
+      "q2": "Eu achei que o formulário de teorias misturou teorias com conceitos o que acabou gerando um número grande de teorias para avaliar. Algumas teorias também poderiam ter sido agrupadas.",
+      "q3": "Acredito que consegui melhorar na minha codificação usando o Atlas.ti fui lendo e codificando. Por exemplo as teorias fui codificando e anotando se usa/ discute ou não usa. Mas ainda faria pequenos ajustes para ser mais rápido.",
+      "q4": "Atlas.ti e auxílio do google tradutor."
     },
-    {
-      "item_id": "T3",
-      "name": "Padrões ostensivos coexistentes e performance seletiva",
-      "verdict": "uses",
-      "source_refs": [
-        "p.4 L250-252"
-      ],
-      "quote": "ajuda a explicar o equilíbrio padronização x flexibilidade .",
-      "note": ""
-    },
-    {
-      "item_id": "T4",
-      "name": "Interdependência, ecologias e embeddedness de rotinas",
-      "verdict": "uses",
-      "source_refs": [
-        "p.5 L341-355",
-        "p.5 L362-366",
-        "p.5 L376-381"
-      ],
-      "quote": "Explicar como uma rotina se conecta com as demais e",
-      "note": ""
-    },
-    {
-      "item_id": "T5",
-      "name": "Artefatos e representações artefatuais nas rotinas",
-      "verdict": "uses",
-      "source_refs": [
-        "p.4 L253-263",
-        "p.4 L280-286",
-        "p.4 L326-329"
-      ],
-      "quote": "Usa para mostrar como ferramentas de trabalho ajudam a seguir um padrão e",
-      "note": ""
-    },
-    {
-      "item_id": "T6",
-      "name": "Interdependência sequencial vs. recíproca (Thompson)",
-      "verdict": "uses",
-      "source_refs": [
-        "p.10 L1073-1083",
-        "p.18 L2108-2110"
-      ],
-      "quote": "Serve de base para um conceito chave e",
-      "note": ""
-    },
-    {
-      "item_id": "T7",
-      "name": "Serviços profissionais e habilidade/julgamento profissional",
-      "verdict": "discusses",
-      "source_refs": [
-        "p.2 L064-077"
-      ],
-      "quote": "justifica a escolha do campo de estudo",
-      "note": ""
-    },
-    {
-      "item_id": "T8",
-      "name": "Rotinas mindful e effortful accomplishment",
-      "verdict": "discusses",
-      "source_refs": [
-        "p.7 L608-613",
-        "p.19 L2224-2230",
-        "p.21 L2443-2447"
-      ],
-      "quote": "ajuda a sustentar os achados e",
-      "note": ""
-    },
-    {
-      "item_id": "T9",
-      "name": "Atenção sequencial a objetivos concorrentes",
-      "verdict": "discusses",
-      "source_refs": [
-        "p.3 L179-182"
-      ],
-      "quote": "ajuda a explicar os achados e depois aplica sem citar",
-      "note": ""
-    },
-    {
-      "item_id": "T10",
-      "name": "Objetos de fronteira e coordenação do conhecimento",
-      "verdict": "does_not_use",
-      "source_refs": [],
-      "quote": "",
-      "note": ""
-    },
-    {
-      "item_id": "T11",
-      "name": "Ambidestria organizacional",
-      "verdict": "does_not_use",
-      "source_refs": [],
-      "quote": "",
-      "note": ""
-    },
-    {
-      "item_id": "T12",
-      "name": "Lógicas institucionais",
-      "verdict": "does_not_use",
-      "source_refs": [],
-      "quote": "",
-      "note": ""
-    },
-    {
-      "item_id": "T13",
-      "name": "Sensemaking (Weick)",
-      "verdict": "does_not_use",
-      "source_refs": [],
-      "quote": "",
-      "note": ""
-    },
-    {
-      "item_id": "T14",
-      "name": "Teoria da contingência",
-      "verdict": "does_not_use",
-      "source_refs": [],
-      "quote": "",
-      "note": ""
-    },
-    {
-      "item_id": "T15",
-      "name": "Teoria ator-rede",
-      "verdict": "does_not_use",
-      "source_refs": [],
-      "quote": "",
-      "note": ""
+    "r2_warmup": {
+      "r1_article": "A09",
+      "pair_preference": "B",
+      "learned": "O meu fichamento foi mais dedutivo, utilizando mais os próprios textos do artigo, sem muita interpretação ou conexão com outras partes do texto. Mas é a forma como eu faria os meus fichamentos. E a parte das teorias acabou dando um pouco de diferença. mas ainda manteria minha avaliação.",
+      "redo": "Nos conceitos-chave eu entendi que deveria trazer o texto literal para o formulário mas pelo que vi a IA não fez isso e o dela ficou melhor nessa parte."
     }
-  ],
-  "theories": [
-    {
-      "name": "Criei o código T16",
-      "tradition": "Teoria das rotinas organizacionais. Na minha leitura faria mais sentido fichar essa teoria de forma abrangente. Ela é a base teórica do artigo e reúne conceitos que o formulário de fichamento apresenta em itens separados, mas que eu juntaria dentro de um mesmo guarda-chuva teórico.(p.2 L057-060), (p.3 L158-162) e (p.20 L2262-2264)",
-      "role": "",
-      "source_refs": [
-        "p.2 L057-060",
-        "p.3 L158-162",
-        "p.20 L2262-2264"
-      ]
-    }
-  ],
-  "key_concepts": [
-    {
-      "concept": "Interdependência recíproca de tarefas",
-      "definition": "(p.18 L2108-2110)",
-      "quote": "",
-      "source_refs": [
-        "p.18 L2108-2110"
-      ]
-    },
-    {
-      "concept": "Interdependência entre rotinas",
-      "definition": "(p.7 L641-649)",
-      "quote": "",
-      "source_refs": [
-        "p.7 L641-649"
-      ]
-    },
-    {
-      "concept": "aspecto ostensivo da rotina",
-      "definition": "(p.3 L210-211)",
-      "quote": "",
-      "source_refs": [
-        "p.3 L210-211"
-      ]
-    },
-    {
-      "concept": "Aspecto performativo da rotina",
-      "definition": "(p.3 L212-215)",
-      "quote": "",
-      "source_refs": [
-        "p.3 L212-215"
-      ]
-    },
-    {
-      "concept": "core artifact",
-      "definition": "(p.7 L614-616)",
-      "quote": "",
-      "source_refs": [
-        "p.7 L614-616"
-      ]
-    },
-    {
-      "concept": "supplementary artifacts",
-      "definition": "(p.7 L657-661)",
-      "quote": "",
-      "source_refs": [
-        "p.7 L657-661"
-      ]
-    }
-  ],
-  "methodology": {
-    "study_type": "empírico",
-    "design": "estudo qualitativo de abiordagem etnográfica",
-    "sample_type": "Subscritores que avaliavam contratos de resseguro contra catástrofes nos Estados Unidos",
-    "sample_size": 24,
-    "sector": "Resseguro, com foco na cobertura de imóveis comerciais e residenciais contra catástrofes",
-    "period": "Um ciclo anual (p.6 519-520)",
-    "methods": [
-      "Observação não participante",
-      "entrevistas e análise de documentos (p.6 L514-515)"
+  },
+  "content": {
+    "executive_summary": "O artigo avalia como a interdependência entre rotinas ajuda a conciliar padronização e flexibilidade nos serviços profissionais (p.5 L413-416). O estudo acompanhou a rotina de avaliação de contratos de resseguro contra catástrofes nos Estados Unidos (p.3 L108-110). O desafio era adaptar cada avaliação e manter os valores comparáveis (p.7 L592-597).\nUtiliza como base teórica a visão performativa da teoria das rotinas que considera o padrão da rotina e como os profissionais a executam na prática (p.3 L207-216).\nA pesquisa tem abordagem etnográfica. Os autores usaram observação não participante, entrevistas e análise de documentos (p.3 L108-110 e p.6 L513-516). O trabalho de campo acompanhou um ciclo anual em 11 resseguradoras. Para este artigo, foram analisados os dados de 24 subscritores (p.6 L517-520 e L525-529). A análise começou em campo e os autores organizaram as atividades observadas em um fluxograma (p.6 L564-574).\nForam identificadas três fases de avaliação: começava com a análise técnica, passava pela análise técnica ponderada e chegava à análise de mercado (p.7 L576-587). O encontro com outra rotina podia favorecer a padronização ou a adaptação (p.16 L1925-1931). Alguns encontros entre rotinas eram obrigatórios e em outros o subscritor decidia quando recorrer a outra rotina (p.16 L1931-1938). Na avaliação dos contratos, os subscritores levavam em conta as pressões de outras rotinas e ajustavam suas ações para equilibrar padronização e flexibilidade (p.17 L1940-1945). O equilíbrio acontecia dentro da mesma tarefa (reciprocal task interdependence) (p.17 L1945-1955).\nComo contribuição teórica, o artigo apresenta um framework que explica como os profissionais equilibram padronização e flexibilidade (p.18 L2130-2139). Eles usam seu julgamento para ajustar o trabalho dentro da mesma tarefa (p.17 L1945-1955). Como contribuição prática, os profissionais podem seguir um padrão comum e manter a liberdade para adaptar o serviço. Isso ajuda a acompanhar o trabalho e a explicar as decisões (p.21 L2416-2426).",
+    "research_question": "A questão de pesquisa aparece de forma explícita (p.5 L413-416): Como a interdependência entre rotinas influencia a coordenação das demandas concorrentes por padronização e flexibilidade no contexto de rotinas de serviços profissionais?",
+    "theories": [
+      {
+        "name": "Criei o código T16",
+        "tradition": "Teoria das rotinas organizacionais. Na minha leitura faria mais sentido fichar essa teoria de forma abrangente. Ela é a base teórica do artigo e reúne conceitos que o formulário de fichamento apresenta em itens separados, mas que eu juntaria dentro de um mesmo guarda-chuva teórico.(p.2 L057-060), (p.3 L158-162) e (p.20 L2262-2264)",
+        "role": "",
+        "source_refs": [
+          "p.2 L057-060",
+          "p.3 L158-162",
+          "p.20 L2262-2264"
+        ]
+      }
     ],
-    "analysis_note": "Por ser um estudo de abordagem etnográfica os dados foram sendo analisados enquanto iam sendo coletados. A análise começou em campo, enquanto os pesquisadores anotavam e discutiam o que observavam. Eles gravaram 159 observações e digitaram as anotações em até 24 horas. Depois, organizaram as ações em um fluxograma e identificaram três fases da avaliação dos contratos. Por fim, agruparam as ações de padronização e adaptação e marcaram onde outras rotinas se cruzavam com a avaliação.",
-    "source_refs": []
-  },
-  "main_findings": [
-    {
-      "finding": "A avaliação dos contratos seguia três fases: técnica, técnica ponderada e análise de mercado",
-      "type": "empirical",
-      "quote": "",
-      "source_refs": [
-        "p.7 L576-590"
-      ]
+    "theory_verdicts": [
+      {
+        "item_id": "T1",
+        "name": "Dinâmica de rotinas — visão performativa (ostensive/performative)",
+        "verdict": "uses",
+        "source_refs": [
+          "p.3 L193-201",
+          "p.3 L207-216"
+        ],
+        "quote": "Base teórica para analisar rotinas e",
+        "note": ""
+      },
+      {
+        "item_id": "T2",
+        "name": "A tensão padronização–flexibilidade",
+        "verdict": "uses",
+        "source_refs": [
+          "p.2 L085-086",
+          "p.2 L097-102",
+          "p.3 L164-172"
+        ],
+        "quote": "ponto central do artigo. e",
+        "note": ""
+      },
+      {
+        "item_id": "T3",
+        "name": "Padrões ostensivos coexistentes e performance seletiva",
+        "verdict": "uses",
+        "source_refs": [
+          "p.4 L250-252"
+        ],
+        "quote": "ajuda a explicar o equilíbrio padronização x flexibilidade .",
+        "note": ""
+      },
+      {
+        "item_id": "T4",
+        "name": "Interdependência, ecologias e embeddedness de rotinas",
+        "verdict": "uses",
+        "source_refs": [
+          "p.5 L341-355",
+          "p.5 L362-366",
+          "p.5 L376-381"
+        ],
+        "quote": "Explicar como uma rotina se conecta com as demais e",
+        "note": ""
+      },
+      {
+        "item_id": "T5",
+        "name": "Artefatos e representações artefatuais nas rotinas",
+        "verdict": "uses",
+        "source_refs": [
+          "p.4 L253-263",
+          "p.4 L280-286",
+          "p.4 L326-329"
+        ],
+        "quote": "Usa para mostrar como ferramentas de trabalho ajudam a seguir um padrão e",
+        "note": ""
+      },
+      {
+        "item_id": "T6",
+        "name": "Interdependência sequencial vs. recíproca (Thompson)",
+        "verdict": "uses",
+        "source_refs": [
+          "p.10 L1073-1083",
+          "p.18 L2108-2110"
+        ],
+        "quote": "Serve de base para um conceito chave e",
+        "note": ""
+      },
+      {
+        "item_id": "T7",
+        "name": "Serviços profissionais e habilidade/julgamento profissional",
+        "verdict": "discusses",
+        "source_refs": [
+          "p.2 L064-077"
+        ],
+        "quote": "justifica a escolha do campo de estudo",
+        "note": ""
+      },
+      {
+        "item_id": "T8",
+        "name": "Rotinas mindful e effortful accomplishment",
+        "verdict": "discusses",
+        "source_refs": [
+          "p.7 L608-613",
+          "p.19 L2224-2230",
+          "p.21 L2443-2447"
+        ],
+        "quote": "ajuda a sustentar os achados e",
+        "note": ""
+      },
+      {
+        "item_id": "T9",
+        "name": "Atenção sequencial a objetivos concorrentes",
+        "verdict": "discusses",
+        "source_refs": [
+          "p.3 L179-182"
+        ],
+        "quote": "ajuda a explicar os achados e depois aplica sem citar",
+        "note": ""
+      },
+      {
+        "item_id": "T10",
+        "name": "Objetos de fronteira e coordenação do conhecimento",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T11",
+        "name": "Ambidestria organizacional",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T12",
+        "name": "Lógicas institucionais",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T13",
+        "name": "Sensemaking (Weick)",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T14",
+        "name": "Teoria da contingência",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T15",
+        "name": "Teoria ator-rede",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      }
+    ],
+    "key_concepts": [
+      {
+        "concept": "Interdependência recíproca de tarefas",
+        "definition": "(p.18 L2108-2110)",
+        "quote": "",
+        "source_refs": [
+          "p.18 L2108-2110"
+        ]
+      },
+      {
+        "concept": "Interdependência entre rotinas",
+        "definition": "(p.7 L641-649)",
+        "quote": "",
+        "source_refs": [
+          "p.7 L641-649"
+        ]
+      },
+      {
+        "concept": "aspecto ostensivo da rotina",
+        "definition": "(p.3 L210-211)",
+        "quote": "",
+        "source_refs": [
+          "p.3 L210-211"
+        ]
+      },
+      {
+        "concept": "Aspecto performativo da rotina",
+        "definition": "(p.3 L212-215)",
+        "quote": "",
+        "source_refs": [
+          "p.3 L212-215"
+        ]
+      },
+      {
+        "concept": "core artifact",
+        "definition": "(p.7 L614-616)",
+        "quote": "",
+        "source_refs": [
+          "p.7 L614-616"
+        ]
+      },
+      {
+        "concept": "supplementary artifacts",
+        "definition": "(p.7 L657-661)",
+        "quote": "",
+        "source_refs": [
+          "p.7 L657-661"
+        ]
+      }
+    ],
+    "methodology": {
+      "study_type": "empírico",
+      "design": "estudo qualitativo de abiordagem etnográfica",
+      "sample_type": "Subscritores que avaliavam contratos de resseguro contra catástrofes nos Estados Unidos",
+      "sample_size": 24,
+      "sector": "Resseguro, com foco na cobertura de imóveis comerciais e residenciais contra catástrofes",
+      "period": "Um ciclo anual (p.6 519-520)",
+      "methods": [
+        "Observação não participante",
+        "entrevistas e análise de documentos (p.6 L514-515)"
+      ],
+      "analysis_note": "Por ser um estudo de abordagem etnográfica os dados foram sendo analisados enquanto iam sendo coletados. A análise começou em campo, enquanto os pesquisadores anotavam e discutiam o que observavam. Eles gravaram 159 observações e digitaram as anotações em até 24 horas. Depois, organizaram as ações em um fluxograma e identificaram três fases da avaliação dos contratos. Por fim, agruparam as ações de padronização e adaptação e marcaram onde outras rotinas se cruzavam com a avaliação.",
+      "source_refs": []
     },
-    {
-      "finding": "O encontro com outra rotina podia favorecer a padronização ou a adaptação",
-      "type": "empirical",
-      "quote": "",
-      "source_refs": [
-        "p.16 L1925-1931"
-      ]
-    },
-    {
-      "finding": "Alguns encontros entre rotinas eram obrigatórios e em outros o subscritor decidia quando recorrer a outra rotina",
-      "type": "empirical",
-      "quote": "",
-      "source_refs": [
-        "p.16 L1931-1938"
-      ]
-    },
-    {
-      "finding": "Na avaliação dos contratos, os subscritores levavam em conta as pressões de outras rotinas e ajustavam suas ações para equilibrar padronização e flexibilidade",
-      "type": "empirical",
-      "quote": "",
-      "source_refs": [
-        "p.17 L1940-1945"
-      ]
-    },
-    {
-      "finding": "O equilíbrio acontecia dentro da mesma tarefa (reciprocal task interdependence)",
-      "type": "empirical",
-      "quote": "",
-      "source_refs": [
-        "p.17 L1945-1955"
-      ]
-    },
-    {
-      "finding": "Apresenta um framework que explica como padronização e flexibilidade coexistem",
-      "type": "model",
-      "quote": "",
-      "source_refs": [
-        "p.18 L2130-2139"
-      ]
+    "main_findings": [
+      {
+        "finding": "A avaliação dos contratos seguia três fases: técnica, técnica ponderada e análise de mercado",
+        "type": "empirical",
+        "quote": "",
+        "source_refs": [
+          "p.7 L576-590"
+        ]
+      },
+      {
+        "finding": "O encontro com outra rotina podia favorecer a padronização ou a adaptação",
+        "type": "empirical",
+        "quote": "",
+        "source_refs": [
+          "p.16 L1925-1931"
+        ]
+      },
+      {
+        "finding": "Alguns encontros entre rotinas eram obrigatórios e em outros o subscritor decidia quando recorrer a outra rotina",
+        "type": "empirical",
+        "quote": "",
+        "source_refs": [
+          "p.16 L1931-1938"
+        ]
+      },
+      {
+        "finding": "Na avaliação dos contratos, os subscritores levavam em conta as pressões de outras rotinas e ajustavam suas ações para equilibrar padronização e flexibilidade",
+        "type": "empirical",
+        "quote": "",
+        "source_refs": [
+          "p.17 L1940-1945"
+        ]
+      },
+      {
+        "finding": "O equilíbrio acontecia dentro da mesma tarefa (reciprocal task interdependence)",
+        "type": "empirical",
+        "quote": "",
+        "source_refs": [
+          "p.17 L1945-1955"
+        ]
+      },
+      {
+        "finding": "Apresenta um framework que explica como padronização e flexibilidade coexistem",
+        "type": "model",
+        "quote": "",
+        "source_refs": [
+          "p.18 L2130-2139"
+        ]
+      }
+    ],
+    "contribution": {
+      "theoretical": "O principal avanço teório é um modelo que explica como padronização e flexibilidade podem funcionar juntos na mesma rotina (p.18 L2130-2139). Adicionalmente, os autores apontam quatro contribuições:\n1) O encontro entre duas rotinas pode dar mais peso à padronização ou adaptação, conforme o momento (p.19 L2231-2238 e p.20 L2259-2261).\n2) Como as conexões entre a rotina principal e as demais ajudam o conjunto de rotinas a funcionar de forma coerente (p.20 L2282-2283, L2297-2301 e L2304-2309).\n3) O artigo destaca o papel da habilidade dos profissionais para equilibrar padronização e flexibilidade quando as rotinas se cruzam (p.20 L2310-2314).\n4) O estudo explica como os artefatos de trabalho ajudam a coordenar as ações de padronização e adaptação (p.20 L2350-2353).",
+      "practical": "O artigo não explicita a contribuição prática mas eu avalio que o artigo mostra que os profissionais podem seguir um padrão comum e ter liberdade para adaptar o serviço a cada cliente. Eles usam informações de outras rotinas para fazer os ajustes e seguem um padrão que ajuda a acompanhar o trabalho e a explicar suas decisões a clientes e colegas (p.21 L2416-2426)."
     }
-  ],
-  "contribution": {
-    "theoretical": "O principal avanço teório é um modelo que explica como padronização e flexibilidade podem funcionar juntos na mesma rotina (p.18 L2130-2139). Adicionalmente, os autores apontam quatro contribuições:\n1) O encontro entre duas rotinas pode dar mais peso à padronização ou adaptação, conforme o momento (p.19 L2231-2238 e p.20 L2259-2261).\n2) Como as conexões entre a rotina principal e as demais ajudam o conjunto de rotinas a funcionar de forma coerente (p.20 L2282-2283, L2297-2301 e L2304-2309).\n3) O artigo destaca o papel da habilidade dos profissionais para equilibrar padronização e flexibilidade quando as rotinas se cruzam (p.20 L2310-2314).\n4) O estudo explica como os artefatos de trabalho ajudam a coordenar as ações de padronização e adaptação (p.20 L2350-2353).",
-    "practical": "O artigo não explicita a contribuição prática mas eu avalio que o artigo mostra que os profissionais podem seguir um padrão comum e ter liberdade para adaptar o serviço a cada cliente. Eles usam informações de outras rotinas para fazer os ajustes e seguem um padrão que ajuda a acompanhar o trabalho e a explicar suas decisões a clientes e colegas (p.21 L2416-2426)."
   },
-  "self_assessment": {
-    "executive_summary": 4,
-    "research_question": 7,
-    "theories": 6,
-    "key_concepts": 6,
-    "methodology": 6,
-    "main_findings": 5,
-    "contribution": 5
-  },
-  "reflection_log": {
-    "q1": "Achei esse artigo de uma complexidade maior, não necessariamente pelo conteúdo mas pela linguagem. Os autores utilizam uma linguagem mais rebuscada e acabam complicando o entendimento. por exemplo: \"coordination of coexisting ostensive patterns\" ou \"reciprocal task interdependence\".\nTambém não tinha familiaridade com alguns conceitos e teorias do artigo o que me fez levar mais tempo.",
-    "q2": "Eu achei que o formulário de teorias misturou teorias com conceitos o que acabou gerando um número grande de teorias para avaliar. Algumas teorias também poderiam ter sido agrupadas.",
-    "q3": "Acredito que consegui melhorar na minha codificação usando o Atlas.ti fui lendo e codificando. Por exemplo as teorias fui codificando e anotando se usa/ discute ou não usa. Mas ainda faria pequenos ajustes para ser mais rápido.",
-    "q4": "Atlas.ti e auxílio do google tradutor."
-  },
-  "r2_warmup": {
-    "r1_article": "A09",
-    "pair_preference": "B",
-    "learned": "O meu fichamento foi mais dedutivo, utilizando mais os próprios textos do artigo, sem muita interpretação ou conexão com outras partes do texto. Mas é a forma como eu faria os meus fichamentos. E a parte das teorias acabou dando um pouco de diferença. mas ainda manteria minha avaliação.",
-    "redo": "Nos conceitos-chave eu entendi que deveria trazer o texto literal para o formulário mas pelo que vi a IA não fez isso e o dela ficou melhor nessa parte."
+  "human_review": {
+    "reviewed": false,
+    "reviewer_id": "",
+    "reviewed_at": null,
+    "changes_summary": ""
   }
 }

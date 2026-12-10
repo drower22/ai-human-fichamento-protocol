@@ -149,15 +149,6 @@ class TheoryVerdict(BaseModel):
     quote: str = ""              # verbatim evidence supporting the verdict
     note: str = ""
 
-    @model_validator(mode="after")
-    def _positive_verdict_requires_evidence(self) -> "TheoryVerdict":
-        if self.verdict in ("uses", "discusses") and not self.source_refs:
-            raise ValueError(
-                f"{self.item_id}: verdict '{self.verdict}' exige >=1 "
-                "source_ref (p.N[/Lnn]) — aponte onde a teoria aparece"
-            )
-        return self
-
 
 # -------------------------------------------------------------- fichamento
 
@@ -238,6 +229,9 @@ class HumanGenerator(BaseModel):
     # Módulo D (aprendizagem): log de reflexão — respostas curtas às
     # perguntas Q1–Q4 das instruções ao estudante
     reflection_log: dict[str, str] | None = None
+    # R2: julgamento cego do próprio par R1 feito no aquecimento do form
+    # ({r1_article, pair_preference, learned, redo})
+    r2_warmup: dict | None = None
 
 
 Generator = Annotated[
@@ -270,6 +264,20 @@ class Fichamento(BaseModel):
             raise ValueError(
                 f"source={self.source!r} but generator.kind={self.generator.kind!r}"
             )
+        return self
+
+    @model_validator(mode="after")
+    def _ai_positive_verdicts_require_evidence(self) -> "Fichamento":
+        # Vereditos positivos exigem refs apenas no braço IA — é o gate que
+        # garante auditabilidade da geração. No braço humano, a ausência de
+        # source_ref é dado de qualidade observado (diário 17/11 e 10/12).
+        if self.source == "ai":
+            for v in self.content.theory_verdicts:
+                if v.verdict in ("uses", "discusses") and not v.source_refs:
+                    raise ValueError(
+                        f"{v.item_id}: verdict '{v.verdict}' exige >=1 "
+                        "source_ref (p.N[/Lnn]) — aponte onde a teoria aparece"
+                    )
         return self
 
 

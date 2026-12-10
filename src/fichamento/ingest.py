@@ -151,6 +151,7 @@ def import_human(
 
     self_assessment = raw.pop("self_assessment", None)
     reflection_log = raw.pop("reflection_log", None)
+    r2_warmup = raw.pop("r2_warmup", None)
     content = FichamentoContent.model_validate(raw)
 
     if re.fullmatch(r"A\d{2}", article_id) and round_ in (1, 2):
@@ -169,6 +170,7 @@ def import_human(
                 submitted_at=datetime.now(timezone.utc),
                 self_assessment=self_assessment,
                 reflection_log=reflection_log,
+                r2_warmup=r2_warmup,
             ),
             content=content,
         )

@@ -1,297 +1,308 @@
 {
+  "schema_version": "1.0.0",
+  "fichamento_id": "F-R2-A22-HUM",
   "article_id": "A22",
-  "participant_id": "S07",
-  "consent": "aceito",
-  "elapsed_minutes": 240,
-  "full_name": "Victoria Barboza de Castro Cunha",
-  "age": "30",
-  "gender": "Feminino",
-  "program": "Doutorado",
-  "executive_summary": "Problema: Dada a crescente investigação em contextos sociais complexos e a necessidade de métodos interpretativos que possam compreender a interseccionalidade entre política, cultura e economia, exige-se do cientista social moderno um olhar interdisciplinar para compreender múltiplas dimensões interconectadas que constituem a sociedade, crenças e valores socialmente compartilhados  (Barbosa, 2006; Cebalho; Pereira, 2024; Motta, 2025). (p.3 L106-p.4 L110; p.3 L082-084)\n\nAbordagem teórica: A HP, proposta por John Brookshire Thompson, baseia-se na Teoria Social Crítica e na Hermenêutica Ricoeuriana, permitindo a análise de formas simbólicas em contextos sócio-históricos complexos. (p.3 L076-079) \n\nMétodo: pesquisa documental (p.17 L632)\n\nAchados: Os resultados indicam como as formas simbólicas atuaram em um contexto institucional, incentivando a formação de um oligopólio na modalidade de ensino a distância. (p.1 L024-026)  \n\nContribuição: Demonstra-se a relevância da HP para investigar transformações institucionais e normativas, destacando a importância da contextualização sócio-histórica na compreensão do fenômeno. Além disso, enfatiza-se o papel do tensionamento interpretativo, que possibilita uma análise crítica dos achados do estudo. (p.1 L026-L031)",
-  "research_question": "Como a Hermenêutica de Profundidade pode contribuir para a compreensão das dinâmicas sociais em cenários institucionais? (p.4 L112-114)",
-  "theory_verdicts": [
-    {
-      "item_id": "T1",
-      "name": "Hermenêutica de Profundidade (enfoque tríplice)",
-      "verdict": "uses",
-      "source_refs": [
-        "p.6 L208",
-        "p.7 L230",
-        "p.7 L246-256"
-      ],
-      "quote": "",
-      "note": ""
+  "round": 2,
+  "source": "human",
+  "generator": {
+    "kind": "human",
+    "participant_id": "S07",
+    "elapsed_minutes": 240,
+    "submitted_at": "2026-12-10T12:17:06.201187Z",
+    "self_assessment": {
+      "executive_summary": 4,
+      "research_question": 7,
+      "theories": 5,
+      "key_concepts": 7,
+      "methodology": 7,
+      "main_findings": 6,
+      "contribution": 6
     },
-    {
-      "item_id": "T2",
-      "name": "Teoria Social Crítica",
-      "verdict": "discusses",
-      "source_refs": [
-        "p.7 L238-245"
-      ],
-      "quote": "",
-      "note": ""
+    "reflection_log": {
+      "q1": "Fazia tempo que não lia um artigo em português e senti muita dificuldade com a estrutura. Parece que os autores simplesmente leram alguns textos do Thompson (2001), definiram algumas categorias de análise e acreditaram que essa revisão inicial já oferecia uma contribuição teórica publicável num artigo. Além disso, não há uma análise robusta, e os \"achados\" parecem pouco expressivos para uma metodologia que supunha evadir-se do \"senso comum\" da doxa.",
+      "q2": "Novamente, a ambiguidade entre a classificação \"USA\" e \"DISCUTE\".",
+      "q3": "Nada",
+      "q4": "Não"
     },
-    {
-      "item_id": "T3",
-      "name": "Tradição hermenêutica fenomenológica",
-      "verdict": "discusses",
-      "source_refs": [
-        "p.6 L193-196",
-        "p.7 L231",
-        "L237",
-        "p.8 L260-265"
-      ],
-      "quote": "",
-      "note": ""
-    },
-    {
-      "item_id": "T4",
-      "name": "Interpretação da doxa (hermenêutica da vida cotidiana)",
-      "verdict": "uses",
-      "source_refs": [
-        "p.8 L266-273",
-        "p.8 L281",
-        "p.11 L357",
-        "p.22 L807-817"
-      ],
-      "quote": "",
-      "note": ""
-    },
-    {
-      "item_id": "T5",
-      "name": "Análise de Conteúdo e Ciclos de Codificação",
-      "verdict": "uses",
-      "source_refs": [
-        "p.17 L626-634"
-      ],
-      "quote": "",
-      "note": ""
-    },
-    {
-      "item_id": "T6",
-      "name": "Análise Axiológica",
-      "verdict": "uses",
-      "source_refs": [
-        "p.17 L635-636"
-      ],
-      "quote": "",
-      "note": ""
-    },
-    {
-      "item_id": "T7",
-      "name": "Mudança institucional endógena (desvio–sancionamento–legitimidade)",
-      "verdict": "discusses",
-      "source_refs": [
-        "p.16 L582-591"
-      ],
-      "quote": "",
-      "note": ""
-    },
-    {
-      "item_id": "T8",
-      "name": "Ideologia e estratégias de operação (legitimação)",
-      "verdict": "does_not_use",
-      "source_refs": [],
-      "quote": "",
-      "note": ""
-    },
-    {
-      "item_id": "T9",
-      "name": "Campo e estrutura social (Bourdieu)",
-      "verdict": "discusses",
-      "source_refs": [
-        "p.10 L330-336"
-      ],
-      "quote": "",
-      "note": ""
-    },
-    {
-      "item_id": "T10",
-      "name": "Análise do Discurso / Análise Crítica do Discurso",
-      "verdict": "does_not_use",
-      "source_refs": [],
-      "quote": "",
-      "note": ""
-    },
-    {
-      "item_id": "T11",
-      "name": "Financeirização e mercantilização do ensino superior",
-      "verdict": "does_not_use",
-      "source_refs": [],
-      "quote": "",
-      "note": ""
-    },
-    {
-      "item_id": "T12",
-      "name": "Isomorfismo institucional (DiMaggio & Powell)",
-      "verdict": "does_not_use",
-      "source_refs": [],
-      "quote": "",
-      "note": ""
-    },
-    {
-      "item_id": "T13",
-      "name": "Teoria ator-rede (TAR)",
-      "verdict": "does_not_use",
-      "source_refs": [],
-      "quote": "",
-      "note": ""
-    },
-    {
-      "item_id": "T14",
-      "name": "Grounded theory",
-      "verdict": "does_not_use",
-      "source_refs": [],
-      "quote": "",
-      "note": ""
-    },
-    {
-      "item_id": "T15",
-      "name": "Teoria da estruturação (Giddens)",
-      "verdict": "does_not_use",
-      "source_refs": [],
-      "quote": "",
-      "note": ""
+    "r2_warmup": {
+      "r1_article": "A08",
+      "pair_preference": "A",
+      "learned": "A IA não consegue detectar referências teóricas mais profundas que consubstanciam as principais usadas no artigo.",
+      "redo": "Incluiria \"figures and vents\" como conceitos-chave. Realmente eram conceitos importantes do framework metodológico desenvolvido pelos autores e deixei passar."
     }
-  ],
-  "theories": [],
-  "key_concepts": [
-    {
-      "concept": "Formas simbólicas",
-      "definition": "São construções significativas que demandam uma interpretação. Assim, podemos considerar que tais formas constituem um amplo espectro de ações, falas, textos e imagens, passíveis de um processo de compreensão. (p.9 L297-300)",
-      "quote": "",
-      "source_refs": [
-        "p.9 L297-300"
-      ]
-    },
-    {
-      "concept": "Intenção das formas simbólicas",
-      "definition": "Considera que as formas simbólicas são produzidas, construídas e transmitidas por um determinado sujeito que, ao empregá-las, busca um propósito, um objetivo ao expressar o que quer dizer a outrem. (p.9 L306-309)",
-      "quote": "",
-      "source_refs": [
-        "p.9 L306-309"
-      ]
-    },
-    {
-      "concept": "Convenção das formas simbólicas",
-      "definition": "Dá-se a partir de aplicações de leis, códigos, regras e convenções. Os processos de produção, circulação e interpretação das formas simbólicas ocorrem a partir da aplicação dessas regras, sejam técnicas, convenções sociais ou relacionais, que incluem questões relativas à codificação e decodificação. (p.9 L315-p.10 L324)",
-      "quote": "",
-      "source_refs": [
-        "p.9 L315",
-        "p.10 L324"
-      ]
-    },
-    {
-      "concept": "Estrutura das formas simbólicas",
-      "definition": "Diz respeito à estrutura articulada dos elementos que se inter-relacionam ao compor as formas simbólicas. (p.10 L325-327)",
-      "quote": "",
-      "source_refs": [
-        "p.10 L325-327"
-      ]
-    },
-    {
-      "concept": "Referência das formas simbólicas",
-      "definition": "Atrelada ao aspecto intencional, diz respeito à especificidade referencial que integra as formas simbólicas. Assim, entende-se que as formas simbólicas se referem a um objeto ou situação específica, conforme a ocasião em que são empregadas. (p.10 L337-344)",
-      "quote": "",
-      "source_refs": [
-        "p.10 L337-344"
-      ]
-    },
-    {
-      "concept": "Contexto das formas simbólicas",
-      "definition": "Indica que as formas simbólicas estão sempre situadas em processos e contextos sócio-históricos específicos, no interior dos quais – e por meio dos quais – são produzidas, transmitidas e recebidas. Esse aspecto diz respeito às relações sociais específicas em análise, assim como os meios pelos quais as formas simbólicas foram transmitidas, os traços que carregam e como estes motivam a sua valorização ou desvalorização. (p.10 L345-353)",
-      "quote": "",
-      "source_refs": [
-        "p.10 L345-353"
-      ]
-    },
-    {
-      "concept": "Enfoque tríplice da Hermenêutica em Profundidade (HP)",
-      "definition": "Análise Sócio-histórica (p.11 L383 p.11 L384-385), Análise Formal ou Discursiva (p.13 L448-451), Re-interpretação (p.14 L521-p.15 L532)",
-      "quote": "",
-      "source_refs": [
-        "p.11 L383",
-        "p.11 L384-385",
-        "p.13 L448-451",
-        "p.14 L521",
-        "p.15 L532"
-      ]
-    },
-    {
-      "concept": "Interpretação da Doxa",
-      "definition": "Corresponde à interpretação das opiniões, crenças e entendimentos compartilhados e sustentados pelos sujeitos que compõem o mundo social. Realiza-se na “hermenêutica da vida cotidiana”, que pode ser considerada um momento etnográfico da pesquisa, realizado com base em entrevistas, observações participantes e demais tipos de abordagens consideradas necessárias pelo pesquisador. (p.11 L361-367)",
-      "quote": "",
-      "source_refs": [
-        "p.11 L361-367"
-      ]
-    }
-  ],
-  "methodology": {
-    "study_type": "empírico",
-    "design": "pesquisa documental",
-    "sample_type": "leis, decretos, portarias, pareceres e instruções normativas",
-    "sample_size": null,
-    "sector": "N/A",
-    "period": "CF/1988 (documento mais antigo) à LDB/2012 (documento mais atual)",
-    "methods": [
-      "análise documental"
+  },
+  "content": {
+    "executive_summary": "Problema: Dada a crescente investigação em contextos sociais complexos e a necessidade de métodos interpretativos que possam compreender a interseccionalidade entre política, cultura e economia, exige-se do cientista social moderno um olhar interdisciplinar para compreender múltiplas dimensões interconectadas que constituem a sociedade, crenças e valores socialmente compartilhados  (Barbosa, 2006; Cebalho; Pereira, 2024; Motta, 2025). (p.3 L106-p.4 L110; p.3 L082-084)\n\nAbordagem teórica: A HP, proposta por John Brookshire Thompson, baseia-se na Teoria Social Crítica e na Hermenêutica Ricoeuriana, permitindo a análise de formas simbólicas em contextos sócio-históricos complexos. (p.3 L076-079) \n\nMétodo: pesquisa documental (p.17 L632)\n\nAchados: Os resultados indicam como as formas simbólicas atuaram em um contexto institucional, incentivando a formação de um oligopólio na modalidade de ensino a distância. (p.1 L024-026)  \n\nContribuição: Demonstra-se a relevância da HP para investigar transformações institucionais e normativas, destacando a importância da contextualização sócio-histórica na compreensão do fenômeno. Além disso, enfatiza-se o papel do tensionamento interpretativo, que possibilita uma análise crítica dos achados do estudo. (p.1 L026-L031)",
+    "research_question": "Como a Hermenêutica de Profundidade pode contribuir para a compreensão das dinâmicas sociais em cenários institucionais? (p.4 L112-114)",
+    "theories": [],
+    "theory_verdicts": [
+      {
+        "item_id": "T1",
+        "name": "Hermenêutica de Profundidade (enfoque tríplice)",
+        "verdict": "uses",
+        "source_refs": [
+          "p.6 L208",
+          "p.7 L230",
+          "p.7 L246-256"
+        ],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T2",
+        "name": "Teoria Social Crítica",
+        "verdict": "discusses",
+        "source_refs": [
+          "p.7 L238-245"
+        ],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T3",
+        "name": "Tradição hermenêutica fenomenológica",
+        "verdict": "discusses",
+        "source_refs": [
+          "p.6 L193-196",
+          "p.7 L231",
+          "L237",
+          "p.8 L260-265"
+        ],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T4",
+        "name": "Interpretação da doxa (hermenêutica da vida cotidiana)",
+        "verdict": "uses",
+        "source_refs": [
+          "p.8 L266-273",
+          "p.8 L281",
+          "p.11 L357",
+          "p.22 L807-817"
+        ],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T5",
+        "name": "Análise de Conteúdo e Ciclos de Codificação",
+        "verdict": "uses",
+        "source_refs": [
+          "p.17 L626-634"
+        ],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T6",
+        "name": "Análise Axiológica",
+        "verdict": "uses",
+        "source_refs": [
+          "p.17 L635-636"
+        ],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T7",
+        "name": "Mudança institucional endógena (desvio–sancionamento–legitimidade)",
+        "verdict": "discusses",
+        "source_refs": [
+          "p.16 L582-591"
+        ],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T8",
+        "name": "Ideologia e estratégias de operação (legitimação)",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T9",
+        "name": "Campo e estrutura social (Bourdieu)",
+        "verdict": "discusses",
+        "source_refs": [
+          "p.10 L330-336"
+        ],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T10",
+        "name": "Análise do Discurso / Análise Crítica do Discurso",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T11",
+        "name": "Financeirização e mercantilização do ensino superior",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T12",
+        "name": "Isomorfismo institucional (DiMaggio & Powell)",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T13",
+        "name": "Teoria ator-rede (TAR)",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T14",
+        "name": "Grounded theory",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T15",
+        "name": "Teoria da estruturação (Giddens)",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      }
     ],
-    "analysis_note": "A Análise Formal foi operacionalizada pelos Ciclos de Codificação (Saldaña, 2015) e, posteriormente, pela Análise de Conteúdo (Bardin, 2011). Nessa etapa, os autores contaram com o auxílio do software Atlas.ti para realizar a leitura flutuante do material, formação das famílias com base nas características de cada documento (...), indexação dos códigos que refletem o tema central de cada trecho e interpretação do trecho extraído dos documentos. A fase de interpretação dos achados foi realizada por meio da Análise Axiológica dos normativos (Nishiyama, 2013). (p.17 L626-636)",
-    "source_refs": [
-      "p.17 L632"
-    ]
-  },
-  "main_findings": [
-    {
-      "finding": "O ensino a distância teve início como uma tentativa de levar a educação a lugares com acesso presencial reduzido. À medida que a modalidade cresceu, obteve legitimidade – aceitação da população – e foi difundida via rádio e televisão.",
-      "type": "empirical",
-      "quote": "",
+    "key_concepts": [
+      {
+        "concept": "Formas simbólicas",
+        "definition": "São construções significativas que demandam uma interpretação. Assim, podemos considerar que tais formas constituem um amplo espectro de ações, falas, textos e imagens, passíveis de um processo de compreensão. (p.9 L297-300)",
+        "quote": "",
+        "source_refs": [
+          "p.9 L297-300"
+        ]
+      },
+      {
+        "concept": "Intenção das formas simbólicas",
+        "definition": "Considera que as formas simbólicas são produzidas, construídas e transmitidas por um determinado sujeito que, ao empregá-las, busca um propósito, um objetivo ao expressar o que quer dizer a outrem. (p.9 L306-309)",
+        "quote": "",
+        "source_refs": [
+          "p.9 L306-309"
+        ]
+      },
+      {
+        "concept": "Convenção das formas simbólicas",
+        "definition": "Dá-se a partir de aplicações de leis, códigos, regras e convenções. Os processos de produção, circulação e interpretação das formas simbólicas ocorrem a partir da aplicação dessas regras, sejam técnicas, convenções sociais ou relacionais, que incluem questões relativas à codificação e decodificação. (p.9 L315-p.10 L324)",
+        "quote": "",
+        "source_refs": [
+          "p.9 L315",
+          "p.10 L324"
+        ]
+      },
+      {
+        "concept": "Estrutura das formas simbólicas",
+        "definition": "Diz respeito à estrutura articulada dos elementos que se inter-relacionam ao compor as formas simbólicas. (p.10 L325-327)",
+        "quote": "",
+        "source_refs": [
+          "p.10 L325-327"
+        ]
+      },
+      {
+        "concept": "Referência das formas simbólicas",
+        "definition": "Atrelada ao aspecto intencional, diz respeito à especificidade referencial que integra as formas simbólicas. Assim, entende-se que as formas simbólicas se referem a um objeto ou situação específica, conforme a ocasião em que são empregadas. (p.10 L337-344)",
+        "quote": "",
+        "source_refs": [
+          "p.10 L337-344"
+        ]
+      },
+      {
+        "concept": "Contexto das formas simbólicas",
+        "definition": "Indica que as formas simbólicas estão sempre situadas em processos e contextos sócio-históricos específicos, no interior dos quais – e por meio dos quais – são produzidas, transmitidas e recebidas. Esse aspecto diz respeito às relações sociais específicas em análise, assim como os meios pelos quais as formas simbólicas foram transmitidas, os traços que carregam e como estes motivam a sua valorização ou desvalorização. (p.10 L345-353)",
+        "quote": "",
+        "source_refs": [
+          "p.10 L345-353"
+        ]
+      },
+      {
+        "concept": "Enfoque tríplice da Hermenêutica em Profundidade (HP)",
+        "definition": "Análise Sócio-histórica (p.11 L383 p.11 L384-385), Análise Formal ou Discursiva (p.13 L448-451), Re-interpretação (p.14 L521-p.15 L532)",
+        "quote": "",
+        "source_refs": [
+          "p.11 L383",
+          "p.11 L384-385",
+          "p.13 L448-451",
+          "p.14 L521",
+          "p.15 L532"
+        ]
+      },
+      {
+        "concept": "Interpretação da Doxa",
+        "definition": "Corresponde à interpretação das opiniões, crenças e entendimentos compartilhados e sustentados pelos sujeitos que compõem o mundo social. Realiza-se na “hermenêutica da vida cotidiana”, que pode ser considerada um momento etnográfico da pesquisa, realizado com base em entrevistas, observações participantes e demais tipos de abordagens consideradas necessárias pelo pesquisador. (p.11 L361-367)",
+        "quote": "",
+        "source_refs": [
+          "p.11 L361-367"
+        ]
+      }
+    ],
+    "methodology": {
+      "study_type": "empírico",
+      "design": "pesquisa documental",
+      "sample_type": "leis, decretos, portarias, pareceres e instruções normativas",
+      "sample_size": null,
+      "sector": "N/A",
+      "period": "CF/1988 (documento mais antigo) à LDB/2012 (documento mais atual)",
+      "methods": [
+        "análise documental"
+      ],
+      "analysis_note": "A Análise Formal foi operacionalizada pelos Ciclos de Codificação (Saldaña, 2015) e, posteriormente, pela Análise de Conteúdo (Bardin, 2011). Nessa etapa, os autores contaram com o auxílio do software Atlas.ti para realizar a leitura flutuante do material, formação das famílias com base nas características de cada documento (...), indexação dos códigos que refletem o tema central de cada trecho e interpretação do trecho extraído dos documentos. A fase de interpretação dos achados foi realizada por meio da Análise Axiológica dos normativos (Nishiyama, 2013). (p.17 L626-636)",
       "source_refs": [
-        "p.20 L750",
-        "p.21 L760"
+        "p.17 L632"
       ]
     },
-    {
-      "finding": "Com o aumento da conectividade por meio das Tecnologias de Informação e Comunicação (TICs), as organizações privadas observaram a possibilidade de obter rentabilidade por meio da oferta da educação no nível superior. Em consonância, o Estado possuía metas de escolarização e profissionalização para cumprir, as quais foram estipuladas da década de 1990, período em que o projeto de um país em desenvolvimento foi elaborado. Na Análise Formal, as formas simbólicas revelaram como os atos normativos foram elaborados para esse fim, reforçando o papel do Estado como facilitador e o papel das organizações privadas como operacionalizadoras da modalidade.",
-      "type": "empirical",
-      "quote": "",
-      "source_refs": [
-        "p.21 L761-771"
-      ]
-    },
-    {
-      "finding": "A legislação estudada demonstra baixo poder regulador e sua função foi legitimar a modalidade que já era aceita pela sociedade, possibilitando às organizações privadas a livre atuação. Esses efeitos são melhor compreendidos resgatando o contexto político da década de 1990, marcada pela descentralização do poder público como provedor da educação, repassando a função à iniciativa privada. Desta forma, o sancionamento da EaD só reforçou a legitimidade da modalidade, uma vez que já se observava a aceitação popular e seu crescimento acelerado.",
-      "type": "empirical",
-      "quote": "",
-      "source_refs": [
-        "p.21 L772-781"
-      ]
+    "main_findings": [
+      {
+        "finding": "O ensino a distância teve início como uma tentativa de levar a educação a lugares com acesso presencial reduzido. À medida que a modalidade cresceu, obteve legitimidade – aceitação da população – e foi difundida via rádio e televisão.",
+        "type": "empirical",
+        "quote": "",
+        "source_refs": [
+          "p.20 L750",
+          "p.21 L760"
+        ]
+      },
+      {
+        "finding": "Com o aumento da conectividade por meio das Tecnologias de Informação e Comunicação (TICs), as organizações privadas observaram a possibilidade de obter rentabilidade por meio da oferta da educação no nível superior. Em consonância, o Estado possuía metas de escolarização e profissionalização para cumprir, as quais foram estipuladas da década de 1990, período em que o projeto de um país em desenvolvimento foi elaborado. Na Análise Formal, as formas simbólicas revelaram como os atos normativos foram elaborados para esse fim, reforçando o papel do Estado como facilitador e o papel das organizações privadas como operacionalizadoras da modalidade.",
+        "type": "empirical",
+        "quote": "",
+        "source_refs": [
+          "p.21 L761-771"
+        ]
+      },
+      {
+        "finding": "A legislação estudada demonstra baixo poder regulador e sua função foi legitimar a modalidade que já era aceita pela sociedade, possibilitando às organizações privadas a livre atuação. Esses efeitos são melhor compreendidos resgatando o contexto político da década de 1990, marcada pela descentralização do poder público como provedor da educação, repassando a função à iniciativa privada. Desta forma, o sancionamento da EaD só reforçou a legitimidade da modalidade, uma vez que já se observava a aceitação popular e seu crescimento acelerado.",
+        "type": "empirical",
+        "quote": "",
+        "source_refs": [
+          "p.21 L772-781"
+        ]
+      }
+    ],
+    "contribution": {
+      "theoretical": "Aplicação da HP para compreender o fenômeno da formação do oligopólio na EaD superior no Brasil. Por meio das formas simbólicas foi possível contextualizar e compreender sócio-historicamente como a modalidade se desenvolveu. \n(p.20 L746-749)\n\nPara mitigar as limitações do internalismo e do reducionismo no uso da HP como método de pesquisa, sugerem-se abordagens complementares, a Análise Crítica do Discurso durante a Análise Formal para examinar a interação entre discurso e estrutura social. (p.22 L802-806)",
+      "practical": "N/A"
     }
-  ],
-  "contribution": {
-    "theoretical": "Aplicação da HP para compreender o fenômeno da formação do oligopólio na EaD superior no Brasil. Por meio das formas simbólicas foi possível contextualizar e compreender sócio-historicamente como a modalidade se desenvolveu. \n(p.20 L746-749)\n\nPara mitigar as limitações do internalismo e do reducionismo no uso da HP como método de pesquisa, sugerem-se abordagens complementares, a Análise Crítica do Discurso durante a Análise Formal para examinar a interação entre discurso e estrutura social. (p.22 L802-806)",
-    "practical": "N/A"
   },
-  "self_assessment": {
-    "executive_summary": 4,
-    "research_question": 7,
-    "theories": 5,
-    "key_concepts": 7,
-    "methodology": 7,
-    "main_findings": 6,
-    "contribution": 6
-  },
-  "reflection_log": {
-    "q1": "Fazia tempo que não lia um artigo em português e senti muita dificuldade com a estrutura. Parece que os autores simplesmente leram alguns textos do Thompson (2001), definiram algumas categorias de análise e acreditaram que essa revisão inicial já oferecia uma contribuição teórica publicável num artigo. Além disso, não há uma análise robusta, e os \"achados\" parecem pouco expressivos para uma metodologia que supunha evadir-se do \"senso comum\" da doxa.",
-    "q2": "Novamente, a ambiguidade entre a classificação \"USA\" e \"DISCUTE\".",
-    "q3": "Nada",
-    "q4": "Não"
-  },
-  "r2_warmup": {
-    "r1_article": "A08",
-    "pair_preference": "A",
-    "learned": "A IA não consegue detectar referências teóricas mais profundas que consubstanciam as principais usadas no artigo.",
-    "redo": "Incluiria \"figures and vents\" como conceitos-chave. Realmente eram conceitos importantes do framework metodológico desenvolvido pelos autores e deixei passar."
+  "human_review": {
+    "reviewed": false,
+    "reviewer_id": "",
+    "reviewed_at": null,
+    "changes_summary": ""
   }
 }

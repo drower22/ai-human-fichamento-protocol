@@ -1,0 +1,219 @@
+{
+  "schema_version": "1.0.0",
+  "fichamento_id": "F-R1-A12-HUM",
+  "article_id": "A12",
+  "round": 1,
+  "source": "human",
+  "generator": {
+    "kind": "human",
+    "participant_id": "S14",
+    "elapsed_minutes": 120,
+    "submitted_at": "2026-12-10T12:17:02.233814Z",
+    "self_assessment": {
+      "executive_summary": 6,
+      "research_question": 5,
+      "theories": 6,
+      "key_concepts": 7,
+      "methodology": 5,
+      "main_findings": 5,
+      "contribution": 6
+    },
+    "reflection_log": {
+      "q1": "Achei pouca dificuldade.",
+      "q2": "Achei nenhuma dificuldade.",
+      "q3": "Não mudaria em nada a abordagem, achei o fichamento muito bom.",
+      "q4": "Não usei."
+    },
+    "r2_warmup": null
+  },
+  "content": {
+    "executive_summary": "A estratégia como prática é uma área da administração que vem ganhando força nos últimos anos, sua criação ocorreu no início dos anos 2000, na qual foi necessário uma abordagem que pudessem analisar a evolução da organização e de seus funcionários com o passar do tempo (Johnson at al. 2003).  Ao contrário de outras estratégias que tem a prática como algo aprendido previamente ou como algo fixo, a SAP analisa esse fenômeno como algo que se altera e evolui com o passar dos anos, na qual a experiência e a vivência de um gestor podem alterar signitivamente sua maneira de ver o mundo e seu aprendizado em uma determinada área. Esse foco no aprendizado e em uma visão mais humana, faz com que os estudos da área tenham sido incrmentados com diversas teorias que tentam compreender e análisar o funcionamento da Estratégia como Prática (Kohtamaki et al., 2022, p. 211). Apesar de ter ganhado uma relevância muito forte nos últimos anos, seus estudos continuam dispersos e em muitas situações acabam nem conversando entre si, de maneira que acaba prejudicando a evolução da área como uma significante representação do funcionament organizacional. Observando esse fenômeno que anda ocorrendo, este artigo propoes uma análise profunda sobre as diversas teorias que sustentam a SAP, e compreender de qual maneira elas estão interligadas e podem se complementar, sendo um trabalho que visa abrir uma \"Luz\" para futuras pesquisas. Compreendendo a necessidade desse alinahmento entre as diversas teorias, iremos analisar a teoria abordada nos últimos 20 anos, compreender a metamorfose que ocorreu e de que maneira podemos observar que todas conversam entre si, compreendedo que a estratégia ela se move com o tempo, e o mesmo ocorre com a própria teoria, que é formada com o momento que vive e com os novos estudos lançados nela.",
+    "research_question": "Como a literatura se formou durante os anos e como se relaciona?",
+    "theories": [],
+    "theory_verdicts": [
+      {
+        "item_id": "T1",
+        "name": "Estratégia como prática (strategy-as-practice)",
+        "verdict": "uses",
+        "source_refs": [],
+        "quote": "Em quase todo o texto",
+        "note": ""
+      },
+      {
+        "item_id": "T2",
+        "name": "Estratégia como padrão em fluxo de ações / estratégia emergente",
+        "verdict": "discusses",
+        "source_refs": [],
+        "quote": "2014 typically refer to Mintzberg and Waters' 1985 classic conceptualization of strat gy as a pattern in a stream of actions even though the concept is used somewhat differently here.",
+        "note": ""
+      },
+      {
+        "item_id": "T3",
+        "name": "Consequencialidade das atividades estratégicas",
+        "verdict": "uses",
+        "source_refs": [],
+        "quote": "In particular in the first SAP special issue Johnson et al. 2003 p. 3",
+        "note": ""
+      },
+      {
+        "item_id": "T4",
+        "name": "Teoria da dependência de recursos",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T5",
+        "name": "Frameworks centrais de SAP: 3Ps, Who/What/How, 4Ps",
+        "verdict": "uses",
+        "source_refs": [],
+        "quote": "Discutidos em vários momentos do texto",
+        "note": ""
+      },
+      {
+        "item_id": "T6",
+        "name": "Visão nominalista: estratégia como rótulo/discurso",
+        "verdict": "uses",
+        "source_refs": [],
+        "quote": "The third view which we refer to as role based view defines strategic activities as those that are enacted by actors who are formally recognized as strategists because they are officially charged with strategy work.",
+        "note": ""
+      },
+      {
+        "item_id": "T7",
+        "name": "Ontologia da prática e conhecimento prático ('coping')",
+        "verdict": "discusses",
+        "source_refs": [],
+        "quote": "Thus in line with the widest and most basic notion of practice as \"signifying the commonsensical notion of practical activity and direct experience\" Orlikowski 2015 p. 24",
+        "note": ""
+      },
+      {
+        "item_id": "T8",
+        "name": "Visão baseada em conhecimento (KBV)",
+        "verdict": "discusses",
+        "source_refs": [],
+        "quote": "Recent studies on strategic planning have shifted attention to how strategic planning operates and what role it actually plays in organizations Grant 2003",
+        "note": ""
+      },
+      {
+        "item_id": "T9",
+        "name": "Cognição gerencial e visão baseada em atenção (ABV)",
+        "verdict": "discusses",
+        "source_refs": [],
+        "quote": "There is thus an opportunity for cross fertilization with cognition research in strategy by examining the concrete cognition related activities that bring about strategic outcomes. Similar opportunities for cross fertilization exist for connecting SAP with the ABV.",
+        "note": ""
+      },
+      {
+        "item_id": "T10",
+        "name": "Planejamento estratégico e performatividade da estratégia",
+        "verdict": "discusses",
+        "source_refs": [],
+        "quote": "In contrast to the consequentiality view the nominalist view and its associated research questions about the activities labeled strategic enable us for example to better see the con nections with the literature on strategic planning and the performativity of strategy. Strategic planning was a prominent topic in early strategy process research with its interest in understanding how the setup of strategic planning affects strategy formulation and emergence Ansoff 1980 Mintzberg 1981 1994",
+        "note": ""
+      },
+      {
+        "item_id": "T11",
+        "name": "Liderança estratégica / upper echelons",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T12",
+        "name": "Capacidades dinâmicas e capacidades gerenciais dinâmicas",
+        "verdict": "discusses",
+        "source_refs": [],
+        "quote": "strategy. This common interest in recurrent patterns of activities thus might serve as a basis for a focused dialogue and integration between these lines of inquiry e.g. Burgelman et al. 2018 . Furthermore there is an opportunity for cross fertilization with the dynamic capabilities per spective on strategy. In particular recent developments in dynamic capabilities have started to examine the micro foundations of dynamic capabilities which involve how micro activities processes or routines are patterned in a firm's capacity to sense and seize opportunities and rec onfigure resources Eisenhardt & Martin",
+        "note": ""
+      },
+      {
+        "item_id": "T13",
+        "name": "Perspectivas emic x etic",
+        "verdict": "discusses",
+        "source_refs": [],
+        "quote": "The third onto epistemological implication concerns the extent to which researchers take an emic or etic stance Morris et al. 1999 toward the identification of strategic activities that is whether the practitioners themselves emic stance or the researchers etic stance categorize the activities as strategic.",
+        "note": ""
+      },
+      {
+        "item_id": "T14",
+        "name": "Fronteiras do campo de gestão estratégica",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T15",
+        "name": "Sensemaking e sensebreaking",
+        "verdict": "discusses",
+        "source_refs": [],
+        "quote": "For example Mantere et al. 2012 revealed how sensebreaking activities related to strategic change i.e. activities directed at the symbolic destruction of an existing strategy to make room for a new strategy impacted later sensemaking around subsequent change efforts.",
+        "note": ""
+      },
+      {
+        "item_id": "T16",
+        "name": "Estratégia aberta (open strategy)",
+        "verdict": "uses",
+        "source_refs": [],
+        "quote": "This question has thus prompted SAP studies to investigate the complex and dynamic interrelations of multiple activities in shaping strategic outcomes. For example in their study of open strategizing Luedicke et al. 2017 revealed how \"radically open\" strategizing activities are complemented by \"counterbalancing\" strategizing activities to yield strategic outcomes.",
+        "note": ""
+      },
+      {
+        "item_id": "T17",
+        "name": "Dinâmica de rotinas",
+        "verdict": "discusses",
+        "source_refs": [],
+        "quote": "The authors compare this to how a person's identity is consti tuted by patterned consistency of the person's actions. Similarly Feldman 2024 speaks about how \" strategic patterns are created through strategic actions\" and accordingly she defines actions as strategic to the extent that they re produce the strategic pattern.",
+        "note": ""
+      },
+      {
+        "item_id": "T18",
+        "name": "Performatividade de gênero",
+        "verdict": "discusses",
+        "source_refs": [],
+        "quote": "This is analogous to how gender defined as a particular behavioral pattern Butler 1988 is performed through the way that people behave gender is not an outcome separate from the behaviors enacting it.This is analogous to how gender defined as a particular behavioral pattern Butler 1988 is performed through the way that people behave gender is not an outcome separate from the behaviors enacting it.",
+        "note": ""
+      }
+    ],
+    "key_concepts": [
+      {
+        "concept": "Estratégia como Prática (SAP)",
+        "definition": "Over the last two decades, strategy as practice (SAP) has established itself as a distinctive\nresearch approach in strategic management with its own Interest Group at the Strategic Man-\nagement Society and with the Strategic Management Journal as its key outlet. In contrast to\nother approaches, SAP treats strategy as a particular practice, that is, as something that people\ndo rather than something that firms have (Johnson et al., 2003). Thus, in line with the widest\nand most basic notion of practice as \"signifying the commonsensical notion of practical activity\nand direct experience\" (Orlikowski, 2015, p. 24), SAP is interested in the activities of strategy\nmaking or in \"strategy as it is done\" (Kohtamäki et al., 2022, p. 211). By foregrounding strategic\nactivities, this practice approach has significantly widened and deepened our understanding of\nstrategic management.",
+        "quote": "",
+        "source_refs": []
+      }
+    ],
+    "methodology": {
+      "study_type": "teórico",
+      "design": "Bibliográfico",
+      "sample_type": "Literatura sobre SAP",
+      "sample_size": null,
+      "sector": "SAP",
+      "period": "Mais de 20 anos",
+      "methods": [
+        "Análise documental"
+      ],
+      "analysis_note": "",
+      "source_refs": []
+    },
+    "main_findings": [
+      {
+        "finding": "A SAP estava muito dispersas em suas áreas, sem um alinhamento que pudessem auxiliar na evolução da área, muito das teorias não conversavam diretamente.",
+        "type": "model",
+        "quote": "",
+        "source_refs": []
+      }
+    ],
+    "contribution": {
+      "theoretical": "Um maior clareamenti sobre as divisões da SAP.",
+      "practical": "Auxilio na criação de futuros estudos na área."
+    }
+  },
+  "human_review": {
+    "reviewed": false,
+    "reviewer_id": "",
+    "reviewed_at": null,
+    "changes_summary": ""
+  }
+}

@@ -1,0 +1,202 @@
+{
+  "schema_version": "1.0.0",
+  "fichamento_id": "F-R1-A02-HUM",
+  "article_id": "A02",
+  "round": 1,
+  "source": "human",
+  "generator": {
+    "kind": "human",
+    "participant_id": "S03",
+    "elapsed_minutes": 360,
+    "submitted_at": "2026-12-10T12:17:01.624038Z",
+    "self_assessment": {
+      "executive_summary": 4,
+      "research_question": 5,
+      "theories": 5,
+      "key_concepts": 6,
+      "methodology": 4,
+      "main_findings": 4,
+      "contribution": 4
+    },
+    "reflection_log": {
+      "q1": "Leitura difícil e excessivamente argumentativa e intrepretativa.",
+      "q2": "Entendimento da auto-avaliação.",
+      "q3": "Aprofundar o entendimento das críticas.",
+      "q4": "não"
+    },
+    "r2_warmup": null
+  },
+  "content": {
+    "executive_summary": "O ensaio apresenta uma proposta teórica articulando rememoração e construção de sentido com base em Paul Ricœur- Fenomenologia Hermenêutica da Memória - e Michel de Certeau (p.2.L052-056)\nA proposta teórica o ensaio relaciona a memória, a história e o esquecimento com três processos de construção de sentidos nas organizações: sensemaking, que corresponde à elaboração de sentidos; sensegiving, à tentativa de orientar os sentidos construídos por outras pessoas; e sensebreaking, ao questionamento ou à ruptura de sentidos estabelecidos. (p.1 L012 - L016)\nA memória é apresentada no ensaio como um fenômeno mnemônico representado pelo ato de rememorar, inter-relacionado com a história e o esquecimento, constituindo-se uma prática social, inserida no cotidiano dos indivíduos, sujeito as pressões do contexto (Certeau, 2011) (p.1,L088-092). Estando situado em um grupo e em um contexto, cada indivíduo, não passivo, pode atribuir sentido e utilizar micropráticas de resistência (Certeau, 2011). (p.6 L286-L291)\nA história organiza os acontecimentos, épocas e estruturas elaborados com base em testemunhos (orais, escutados) e arquivos (escritos, lidos, consultados). Essa relaciona-se dialeticamente com a memória ao tentar dissolver o campo da memória no campo da história (Ricœur, 2020) (p.5 L236 - L243)\nO esquecimento, inerente da vulnerabilidade da condição histórica, tem duas formas: apagamento definitivo dos rastros históricos e o esquecimento reversível/inesquecível relacionado ao esforço do indivíduo Ricœur (2020). (p.6 L269 - L273)\nOs autores propõem pesquisas sobre: práticas de esquecimento institucional dentro e fora das organizações, incluindo o uso de narrativas para silenciar memórias e apagar rastros de crimes organizacionais; micropráticas de resistência dos indivíduos; disputas entre grupos pela construção da história organizacional; o uso estratégico da memória e da história como recursos organizacionais; e as narrativas que questionam os sentidos estabelecidos, relacionando esses movimentos aos processos de sensemaking, sensegiving e sensebreaking.",
+    "research_question": "Como são as relações teóricas entre a rememoração (memória, história e esquecimento) e construção de sentido nas organizações, com base na tríade sensemaking, sensegiving e sensebreaking.",
+    "theories": [],
+    "theory_verdicts": [
+      {
+        "item_id": "T1",
+        "name": "Fenomenologia hermenêutica da memória",
+        "verdict": "uses",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T2",
+        "name": "Práticas sociais e microrresistências",
+        "verdict": "discusses",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T3",
+        "name": "Teoria da estruturação",
+        "verdict": "discusses",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T4",
+        "name": "Sensemaking",
+        "verdict": "uses",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T5",
+        "name": "Sensegiving e sensebreaking como formas de poder",
+        "verdict": "uses",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T6",
+        "name": "Memória coletiva",
+        "verdict": "discusses",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T7",
+        "name": "Memória organizacional funcional e memória transacional",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T8",
+        "name": "Aprendizagem organizacional",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T9",
+        "name": "Perspectivas dos estudos de memória organizacional e organizational remembering",
+        "verdict": "uses",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T10",
+        "name": "Lado sombrio das organizações (dark side)",
+        "verdict": "discusses",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T11",
+        "name": "Razão instrumental / intencionalidade consequencialista",
+        "verdict": "does_not_use",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      },
+      {
+        "item_id": "T12",
+        "name": "História organizacional como recurso estratégico",
+        "verdict": "uses",
+        "source_refs": [],
+        "quote": "",
+        "note": ""
+      }
+    ],
+    "key_concepts": [
+      {
+        "concept": "Sensimaking",
+        "definition": "mobilização dos atores sociais à medida que reconhecem, articulam e compartilham sentidos",
+        "quote": "",
+        "source_refs": []
+      },
+      {
+        "concept": "Sensegiving",
+        "definition": "processo relacional e reflexivo de construção de sentido que direciona ideias de um ator social.",
+        "quote": "",
+        "source_refs": []
+      },
+      {
+        "concept": "Sensebreaking",
+        "definition": "rompimento com os sentidos construídos por algum ator ou grupo de atores.",
+        "quote": "",
+        "source_refs": []
+      },
+      {
+        "concept": "Memoria",
+        "definition": "ato de rememorar, inter-relacionado com a história e o esquecimento,",
+        "quote": "",
+        "source_refs": []
+      },
+      {
+        "concept": "história",
+        "definition": "organização dos acontecimentos, épocas e estruturas elaborados com base em testemunhos (orais, escutados) e arquivos (escritos, lidos, consultados).",
+        "quote": "",
+        "source_refs": []
+      },
+      {
+        "concept": "Esquecimento",
+        "definition": "inerente da vulnerabilidade da condição histórica, que ocorre sob as formas de apagamento definitivo dos rastros históricos e o esquecimento reversível/inesquecível.",
+        "quote": "",
+        "source_refs": []
+      }
+    ],
+    "methodology": {
+      "study_type": "teórico",
+      "design": "construção teórica",
+      "sample_type": "N/A",
+      "sample_size": null,
+      "sector": "",
+      "period": "",
+      "methods": [],
+      "analysis_note": "",
+      "source_refs": []
+    },
+    "main_findings": [
+      {
+        "finding": "Framework para investigar as relações teóricas entre memória, história e esquecimento, enquanto formas de representação (e ausência) do passado e construção de sentido organizacional (sensemaking, sensegiving e sensebreaking).",
+        "type": "model",
+        "quote": "",
+        "source_refs": [
+          "p.13 L690",
+          "L694"
+        ]
+      }
+    ],
+    "contribution": {
+      "theoretical": "Construção de framework teórico artigulando rememoração e construção de sentido nas organizações.",
+      "practical": "Não apresentada/identificada. A futura validação do framework teórico fornecerá insights de oportunidades para melhorias das práticas organizacionail."
+    }
+  },
+  "human_review": {
+    "reviewed": false,
+    "reviewer_id": "",
+    "reviewed_at": null,
+    "changes_summary": ""
+  }
+}
