@@ -220,6 +220,31 @@ A("Este relatório consolida toda a parte quantitativa das avaliações cegas "
   "dos artefatos do estudo (avaliações importadas, mapas de par e "
   "fichamentos), sem edição manual.")
 
+# ------------------------------------------------- a pesquisa, em resumo
+# mesmo texto exibido aos juízes nas páginas pessoais
+A("")
+A("## A pesquisa, em resumo")
+A("")
+A("**Pergunta de pesquisa:** numa revisão de literatura na escala de "
+  "centenas de artigos, fichamentos produzidos por estudantes ou por IA, "
+  "num processo rápido de fichamento, sustentam a qualidade necessária "
+  "para que o pesquisador revise, analise e só então defina o corpus?")
+A("")
+A("**Objetivo geral:** validar um protocolo iterativo IA–humano, "
+  "auditável, replicável e de ciência aberta, para produção de fichamentos "
+  "em escala, medindo objetivamente onde cada produtor é melhor.")
+A("")
+A("**Objetivos específicos:**")
+A("")
+A("- comparar a qualidade dos dois produtores por seção e por tipo de erro;")
+A("- medir a aprendizagem dos estudantes e o efeito da calibração entre "
+  "rodadas;")
+A("- viabilizar o desenho final \"IA ficha, humano revisa\", o mesmo "
+  "pipeline que, em escala, pode alimentar aplicações como um "
+  "*knowledge graph* do corpus;")
+A("- entregar um protocolo público e replicável, com instrumentos, dados "
+  "e código auditáveis (ciência aberta).")
+
 # ------------------------------------------------------------ 1 desenho
 A("")
 A("## 1. Desenho e dados")

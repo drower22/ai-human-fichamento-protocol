@@ -4,6 +4,19 @@
 
 Este relatório consolida toda a parte quantitativa das avaliações cegas das rodadas 1 e 2: preferência A/B, notas BARS por seção, inferência pareada, taxonomia de erros, meta-avaliação dos estudantes e análise de aprendizagem entre rodadas. Todos os números são calculados diretamente dos artefatos do estudo (avaliações importadas, mapas de par e fichamentos), sem edição manual.
 
+## A pesquisa, em resumo
+
+**Pergunta de pesquisa:** numa revisão de literatura na escala de centenas de artigos, fichamentos produzidos por estudantes ou por IA, num processo rápido de fichamento, sustentam a qualidade necessária para que o pesquisador revise, analise e só então defina o corpus?
+
+**Objetivo geral:** validar um protocolo iterativo IA–humano, auditável, replicável e de ciência aberta, para produção de fichamentos em escala, medindo objetivamente onde cada produtor é melhor.
+
+**Objetivos específicos:**
+
+- comparar a qualidade dos dois produtores por seção e por tipo de erro;
+- medir a aprendizagem dos estudantes e o efeito da calibração entre rodadas;
+- viabilizar o desenho final "IA ficha, humano revisa", o mesmo pipeline que, em escala, pode alimentar aplicações como um *knowledge graph* do corpus;
+- entregar um protocolo público e replicável, com instrumentos, dados e código auditáveis (ciência aberta).
+
 ## 1. Desenho e dados
 
 | | Rodada 1 | Rodada 2 |
